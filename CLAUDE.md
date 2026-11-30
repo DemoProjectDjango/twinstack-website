@@ -111,7 +111,7 @@ page; both always run over the whole site.
 5. `scripts/dev.js` reruns this whole build (with `--drafts`) on any change
    under `content/`, `templates/`, `styles/`, `assets/js`, `assets/img`,
    `site.config.json` or `scripts/`, and serves `dist/` with clean URLs. Every
-   root-relative `href`/`src` is written with `basePath()` from
+   root-relative `href`/`src` (and `poster`, `action`, `data-bg`, each `srcset` candidate and `url(…)`; `withBase` in `build.js`) is written with `basePath()` from
    `lib/content.js` as a prefix: `/dist` in dev (`NODE_ENV=development`),
    `BASE_PATH` otherwise (the deploy workflow passes `/<repo>` for a GitHub
    Pages project site, nothing on a custom domain). Absolute URLs (canonical,
@@ -170,8 +170,12 @@ build time.
    and any collection loops, written as HTML with any Tailwind utilities, plus
    its own `<style>` and `<script>` when it needs them. There is no design
    system or component layer; a new page matches the look of the pages the
-   site already has (`styleReference`, which shows Claude the homepage or the
-   latest designed page). `scripts/lib/scaffold-templates.js` has the
+   site already has (`styleReference`: the homepage when it states an art
+   direction (`<!-- Direction: … -->`, its first line after a redesign) or was
+   copied, else a copied page, a page with a direction, the homepage or the
+   latest designed page). A direction is passed on as THE SITE'S ART DIRECTION,
+   which every page and the header and footer follow; a copied look makes new
+   pages reuse the copied stylesheet, wrapper and `imp-` class patterns. `scripts/lib/scaffold-templates.js` has the
    starting bodies. Everything written must work from 360px wide up: mobile
    first, columns only from `md:` or `lg:` up, no fixed pixel widths.
    `scripts/lib/design-rules.js` holds the design brief (`DESIGN_RULES`), and
@@ -208,7 +212,7 @@ the search index all update on the next build. Nothing else needs touching.
 | Phone, email, address, opening hours, booking link | `site.config.json` → `contact` (`phone`, `address` and `hours` are free text; the footer shows them with the email when `showContact` is on, and `lib/schema.js` adds the phone and address to the organisation's structured data). Sites made before they existed get them, empty, from migration `0001-contact-phone-address-hours`, because the web app only saves fields a file already has |
 | Logo, icon, favicon, name | `site.config.json` → `brand`: `logo` (the full logo, in place of the icon and name in the header), `logoDark` (the dark footer's; empty uses `logo`), `logoMark` (the square icon beside `logoText` when there's no logo), `favicon` (empty uses `logoMark`). Empty means not set. The web app uploads them to `assets/img/brand/` |
 | Nav or footer structure | `content/data/navigation.json`. A page can also add itself: frontmatter `menu: header`, `footer` or `both` (optional `menuLabel`, `menuOrder`) puts it after the listed links, once (`selfListed` in `lib/content.js`); footer ones go into the column marked `"auto": true`, else the first, else a new "Pages" column. Drafts never do |
-| Header and footer look | `content/data/navigation.json` → `appearance`: `header` `theme` (`light`/`dark`/`brand`), `layout` (`right`/`center`/`left`: where the menu sits), `sticky`, `style` (`bar`/`floating`: a rounded bar with space around it), `transparent` (see-through over the top of the page until scrolled), `shrink` (lower once scrolled); `footer` `theme` (`dark`/`light`/`brand`), `layout` (`columns`/`centered`/`minimal`), `showTagline`, `showContact`, `showSocial` (icons for `site.config.json` → `social`, as `nav.social`), `cta` (`{ title, text, label, url }`: a call-to-action strip above the footer, shown with a label and a link that resolves), `copyright` (after `© <year>`; empty = site name, "All rights reserved."). `navAppearance` in `lib/content.js` checks and defaults them into `nav.appearance` (on `nav`, not `data`, because `scaffold-schedule.js` renders the partials with only `site` and `nav`), adding `tone` and the `logo` for that background. `header.html`/`footer.html` put `theme`/`tone`/`layout`/`style` in data attributes and style them with `group-data-[…]/header` variants, since templates can't compare values; `assets/js/site.js` keeps the header's `data-scrolled` up to date for `transparent` and `shrink`. The Twinstack web app detects support by `nav.appearance` in both partials and `navAppearance` in `content.js`, and the newer options by `nav.appearance.header.style` in `header.html` and `nav.appearance.footer.layout` in `footer.html`; its installer copies both partials, `content.js` and `site.js` |
+| Header and footer look | `content/data/navigation.json` → `appearance`: `header` `theme` (`light`/`dark`/`brand`), `layout` (`right`/`center`/`left`: where the menu sits), `sticky`, `style` (`bar`/`floating`: a rounded bar with space around it), `transparent` (see-through over the top of the page until scrolled), `shrink` (lower once scrolled); `footer` `theme` (`dark`/`light`/`brand`), `layout` (`columns`/`centered`/`minimal`), `showTagline`, `showContact`, `showSocial` (icons for `site.config.json` → `social`, as `nav.social`), `cta` (`{ title, text, label, url }`: a call-to-action strip above the footer, shown with a label and a link that resolves), `copyright` (after `© <year>`; empty = site name, "All rights reserved."). `navAppearance` in `lib/content.js` checks and defaults them into `nav.appearance` (on `nav`, not `data`, because `scaffold-schedule.js` renders the partials with only `site` and `nav`), adding `tone`, the `logo` for that background and `footer.hasContact` (whether any contact detail is set, for a designed footer's contact heading). `header.html`/`footer.html` put `theme`/`tone`/`layout`/`style` in data attributes and style them with `group-data-[…]/header` variants, since templates can't compare values; `assets/js/site.js` keeps the header's `data-scrolled` up to date for `transparent` and `shrink`. The Twinstack web app detects support by `nav.appearance` in both partials and `navAppearance` in `content.js`, and the newer options by `nav.appearance.header.style` in `header.html` and `nav.appearance.footer.layout` in `footer.html`; its installer copies both partials, `content.js` and `site.js` |
 | Headline stats | `content/data/company.json` |
 | FAQ entries | `content/data/faq.json` |
 | The homepage | `content/pages/home.md` (`url: /`). It's an ordinary page with the `page` layout, so its body is what it shows. Older copies have a `home` layout fed by `content/data/home.json` |
@@ -242,7 +246,7 @@ npm run page:edit -- products "Add a short section listing the 5 most recent blo
 template engine syntax and the context variables available to that file
 (collections, `content/data/` files and partials are read from the site as it
 is, so new ones reach the prompt automatically), and writes back the complete
-file. It refuses to write if Claude's reply was cut off at the token limit,
+file. A file over `PATCH_ABOVE` (24,000 characters, usually a page copied from a website) isn't written again: Claude replies with up to 40 FIND/REPLACE edits (`PATCH_OUTPUT`), applied in place by `applyPatchReply`, which asks once more for any whose FIND didn't match exactly once and then runs the same checks; rewriting 100 KB of HTML took minutes, most of a new account's free credits, and was cut off at the token limit. It refuses to write if Claude's reply was cut off at the token limit,
 looks truncated, drops a required frontmatter field, or has unbalanced
 `{{#if}}`/`{{#each}}` blocks.
 
@@ -705,6 +709,7 @@ allows the partials only with `data-designed="copied"`, detects support by the l
 `--with-header`, and puts the standard ones back with its header and footer installer.
 
 How the header and footer are found and shared (`chromeKind`/`CHROME_TOKEN` in `html-source.js`, `buildChrome`/`chromeKey`/`ownChrome` in `edit-page.js`):
+- A site's navigation box (`main-nav`, `site-navigation`, `nav-wrap`, BEM `__container`…) at the page's edges is the header with the logo it holds, not just its inner `<nav>`.
 - An outer box is part of the header or footer it holds (`#header-outer`, `.footer-wrap`, `site-footer-container`), so none stays behind as an empty bar or a second footer. A theme's slide-out or off-canvas panel (`#slide-out-widget-area`, `.offcanvas-nav`, `.side-drawer`) is taken whole, so its menu stays hidden until opened. Page numbers under a list of posts stay with the page.
 - Boxes the header sat in give the part's own wrapper their classes, ids (as `imp-id-<id>` classes, `wrapperIdClass`) and data attributes, per part, never the other part's. A box the page's content sits in too (a theme's page-wide wrapper, `shared` in `ancestorsAt`'s results) only passes styles down, like `<body>`: its z-index or size never reaches the header.
 - Rules for a part's own ids also apply when a theme's script moves the element into the page (`alsoIn`).

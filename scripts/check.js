@@ -65,7 +65,8 @@ for (const entry of all) {
 
 /* Internal links and images */
 // Either quote: an imported page or a copied header may use single quotes.
-const linkPattern = /(?:href|src)=(["'])(\/[^"'#?]*)(?:[#?][^"']*)?\1/g;
+// "//host/…" is another website's address without its scheme (a chat widget's script), never a file here.
+const linkPattern = /(?:href|src)=(["'])(\/(?!\/)[^"'#?]*)(?:[#?][^"']*)?\1/g;
 for (const entry of all) {
   const file = path.join(paths.dist, entry.url === '/' ? 'index.html' : entry.url.endsWith('.html') ? entry.url.slice(1) : `${entry.url.slice(1)}index.html`);
   if (!fs.existsSync(file)) continue;

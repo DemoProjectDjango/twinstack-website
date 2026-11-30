@@ -358,7 +358,7 @@ function knowledgeSection() {
 
 /* ------------------------------------------------------------ edit prompt */
 
-function buildEditPrompts(relFile, instruction, original, images = []) {
+function buildEditPrompts(relFile, instruction, original, images = [], { patch = false } = {}) {
   const isContent = relFile.startsWith('content/') && relFile.endsWith('.md');
 
   const contextNote = isContent
@@ -382,8 +382,8 @@ ${DESIGN_RULES}
 ${lookSection(relFile)}${HOUSE_RULES}
 - Preserve everything about the file that the instruction doesn't ask you to change: frontmatter fields and their order, unrelated sections, indentation style. When the instruction asks for a new look, a redesign or a better design, redesign freely: keep the page's content and facts, and change its design as much as it takes.
 
-${knowledgeSection()}OUTPUT
-Return only the raw contents of the new file, starting from its very first character (frontmatter's opening "---" for a content file). No commentary, no explanation, no surrounding code fence.`;
+${knowledgeSection()}${patch ? PATCH_OUTPUT : `OUTPUT
+Return only the raw contents of the new file, starting from its very first character (frontmatter's opening "---" for a content file). No commentary, no explanation, no surrounding code fence.`}`;
 
   const userPrompt = `File: ${relFile}
 
@@ -2097,6 +2097,70 @@ async function askClaude(buildPrompts, images, { cache = false, model = CLAUDE_M
   }
 }
 
+/* ------------------------------------------------------ long files: edits in place */
+
+// A file this long (a page copied from a website, mostly) isn't written again for an edit: rewriting
+// 100 KB of HTML is slow and costly, and a reply that long gets cut off at the token limit, which
+// failed the change after paying for it. Claude sends targeted FIND/REPLACE changes instead
+// (the design review's format), applied to the file in place.
+const PATCH_ABOVE = 24000;
+const MAX_PATCHES = 40;
+const PATCH_OUTPUT = `OUTPUT
+This file is long, so don't write it again: reply with only the changes, as targeted edits in exactly this format, and nothing else:
+<<<<<<< FIND
+an exact, unique piece of the file as it is now (one to a few whole lines, copied character for character, including spaces and indentation)
+=======
+what replaces it
+>>>>>>> REPLACE
+
+Repeat the block for each change (up to ${MAX_PATCHES}), in the order they appear in the file. Each FIND must appear in the file exactly once: include enough of a line (an id, a class name, its text) to make it unique, and keep it short. To add something new, FIND the line it goes after and REPLACE it with that line followed by the new part. A whole section may be replaced when it needs a new layout. Never put "..." or a summary in a FIND.`;
+
+/**
+ * Reads a FIND/REPLACE reply to a long file's edit: applies it, asks once more for the changes whose
+ * FIND didn't match (in the same conversation), and checks the result as a whole-file edit would be.
+ * Resolves to { raw, problems, warnings, checks }.
+ */
+async function applyPatchReply({ reply, original, buildPrompts, isContent, model }) {
+  if (reply.stopReason === 'max_tokens') {
+    return { raw: original, problems: [`Claude's reply was cut off at ${MAX_TOKENS} tokens, so the changes are incomplete`], warnings: [], checks: [] };
+  }
+  let fixed = applyFixes(original, reply.text, MAX_PATCHES);
+  let applied = fixed.applied;
+  if (fixed.misses.length) {
+    console.log(`  ${fixed.misses.length} change${fixed.misses.length === 1 ? '' : 's'} didn't match the page exactly; asking for ${fixed.misses.length === 1 ? 'it' : 'them'} again…`);
+    const { systemPrompt, userPrompt } = buildPrompts(reply.images);
+    const listed = fixed.misses
+      .map(({ find, found }) => `----- ${found ? 'appears more than once' : 'not in the file'} -----\n${find.slice(0, 1500)}`)
+      .join('\n');
+    const messages = [
+      { role: 'user', content: userContent(userPrompt, reply.images) },
+      { role: 'assistant', content: reply.text },
+      { role: 'user', content: `These FIND pieces didn't match the file exactly once, so those changes weren't made (the others were):\n${listed}\n\nReply with corrected FIND/REPLACE blocks for those changes only, each FIND copied character for character from the file as you were given it, and unique in it.` },
+    ];
+    try {
+      const again = await requestClaude({ apiKey, model, systemPrompt, messages, maxTokens: MAX_TOKENS, effort: EFFORT, cache: true });
+      if (again.stopReason !== 'max_tokens' && again.stopReason !== 'refusal') {
+        const second = applyFixes(fixed.text, again.text, MAX_PATCHES);
+        applied += second.applied;
+        fixed = { ...second, text: second.text, misses: second.misses };
+      }
+    } catch (error) {
+      if (error.status === 402) throw error;
+      console.log(`  ! The second request failed: ${error.message.slice(0, 160)}`);
+    }
+  }
+  const problems = [];
+  if (!applied) problems.push("none of Claude's changes matched the page, so nothing was changed");
+  else if (fixed.misses.length) problems.push(`${fixed.misses.length} of Claude's changes didn't match the page, so the change would be incomplete`);
+  const checked = editChecks(original, fixed.text, isContent);
+  return {
+    raw: fixed.text,
+    problems: [...problems, ...checked.problems],
+    warnings: checked.warnings,
+    checks: applied ? [`Changed in place with ${applied} targeted edit${applied === 1 ? '' : 's'} (the page is too long to write again whole)`] : [],
+  };
+}
+
 /* ---------------------------------------------------------- design review */
 
 const REVIEW_ASK = `Above are screenshots of the page you just wrote, built into the site and opened in a browser: one screen at a time, top to bottom, at each width. The site's header and footer around it are designed separately, so judge only the page between them, and never add a header, menu or footer to it.
@@ -2106,6 +2170,7 @@ Look at it the way a demanding senior designer would before showing it to the cl
 - Hierarchy and type: a confident heading scale, readable text, nothing too small, too faint or too crowded.
 - Spacing and alignment: even rhythm between sections, consistent gutters, nothing cramped or floating in empty space.
 - Variety: does each section have its own layout, or does the page repeat itself or look like a generic template?
+- Distinctiveness: would a visitor think "this was made for this business", or "an AI made this"? Check it against the DESIGN brief's list of generic-AI looks (a dark hero with floating cards, bento grids, rows of three icon cards in tinted squares, dot or grid patterns, glow blobs, glass panels, gradient text, pill badges, stats nobody gave you, reveal animations everywhere). Replace any of them with something built from this business's own brand, photographs and content, in the page's stated direction (its <!-- Direction: … --> line), and make sure it has one signature element only this business could have.
 - Colour, depth and contrast: does it feel finished and polished, with enough contrast everywhere?
 - Images: well sized and cropped, placed where they help.
 - Anything broken: overlapping or cut-off text, horizontal scrolling, invisible text, awkward wrapping, squashed columns or misaligned grids, especially on the phone.
@@ -2134,22 +2199,24 @@ const MAX_FIXES = 15;
 
 /**
  * `text` with the review's FIND/REPLACE fixes applied in order. A fix whose FIND isn't in the text
- * exactly once is skipped. Resolves to { text, applied, skipped }.
+ * exactly once is skipped. Resolves to { text, applied, skipped, misses }.
  */
-function applyFixes(text, fixesText) {
+function applyFixes(text, fixesText, max = MAX_FIXES) {
   let out = text;
   let applied = 0;
   let skipped = 0;
-  for (const [, find, replacement] of [...fixesText.matchAll(FIX_BLOCK)].slice(0, MAX_FIXES)) {
+  const misses = [];
+  for (const [, find, replacement] of [...fixesText.matchAll(FIX_BLOCK)].slice(0, max)) {
     const at = find ? out.indexOf(find) : -1;
     if (at < 0 || out.indexOf(find, at + 1) >= 0) {
       skipped++;
+      misses.push({ find, found: at < 0 ? 0 : 2 });
       continue;
     }
     out = out.slice(0, at) + replacement.replace(/\r?\n$/, '') + out.slice(at + find.length);
     applied++;
   }
-  return { text: out, applied, skipped };
+  return { text: out, applied, skipped, misses };
 }
 const SHOWN_EARLIER = 'Screenshots of an earlier version, no longer shown.';
 
@@ -2744,6 +2811,9 @@ async function applyEdit(relFile, instruction, imageEntries = [], mode = 'edit',
   // A page that shows shared data (the homepage's sections) is edited together with that data.
   const sources = mode === 'edit' && relFile.startsWith('content/') && relFile.endsWith('.md') ? pageSources(relFile, original) : null;
   const multi = Boolean(sources?.dataFiles.length);
+  // A long file's edit comes back as targeted changes (applyPatchReply), never the whole file again.
+  const patch = mode === 'edit' && !multi && original.length > PATCH_ABOVE;
+  if (patch) console.log(`  The file is long (${Math.round(original.length / 1000)} KB), so it's changed in place with targeted edits.`);
   if (multi) console.log(`  With: ${sources.dataFiles.join(', ')} (what the page shows)${sources.showsBody ? '' : ", its body isn't shown"}`);
   const buildPrompts = (list) =>
     generate
@@ -2752,7 +2822,7 @@ async function applyEdit(relFile, instruction, imageEntries = [], mode = 'edit',
         ? buildConvertPrompts(relFile, instruction, base, list, layout, htmlPage)
         : multi
           ? buildPageEditPrompts(relFile, instruction, original, list, sources)
-          : buildEditPrompts(relFile, instruction, original, list);
+          : buildEditPrompts(relFile, instruction, original, list, { patch });
   const { systemPrompt, userPrompt, isContent } = buildPrompts(images);
 
   if (!apiKey) {
@@ -2785,6 +2855,8 @@ async function applyEdit(relFile, instruction, imageEntries = [], mode = 'edit',
     } else if (convert) {
       ({ raw, problems, warnings, checks, missing } = await reviewConversion({ reply, buildPrompts, original: base, htmlPage, relFile, model: useModel }));
       if (dropped.length) warnings.push(`replaced the old page's content: its body and ${dropped.join(', ')}`);
+    } else if (patch) {
+      ({ raw, problems, warnings, checks } = await applyPatchReply({ reply, original, buildPrompts, isContent, model: useModel }));
     } else {
       const checked = generate ? generateChecks(original, raw, reply.images, relFile) : editChecks(original, raw, isContent);
       problems = [...checked.problems];

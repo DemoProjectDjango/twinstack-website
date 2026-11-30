@@ -249,7 +249,7 @@ function buildNavigation(navConfig, collections, site) {
     },
     footer: columns.map((column) => ({ ...column, links: withActive(column.links) })),
     legal: withActive(expand(navConfig.legal || [])),
-    appearance: navAppearance(navConfig.appearance, site.brand),
+    appearance: navAppearance(navConfig.appearance, site.brand, site.contact),
     social: socialLinks(site.social),
   };
 }
@@ -311,7 +311,7 @@ function footerCta(cta) {
  * picks its own colours, so it uses `logoOnLight` or `logoOnDark` for the
  * background it chose instead.
  */
-function navAppearance(config, brand = {}) {
+function navAppearance(config, brand = {}, contact = {}) {
   const header = config?.header || {};
   const footer = config?.footer || {};
   const headerTheme = HEADER_THEMES.includes(header.theme) ? header.theme : 'light';
@@ -340,6 +340,8 @@ function navAppearance(config, brand = {}) {
       tone: footerTone,
       showTagline: footer.showTagline !== false,
       showContact: footer.showContact !== false,
+      // Whether there's a contact detail to show: templates can't say "email or phone or …".
+      hasContact: ['email', 'phone', 'whatsapp', 'address', 'hours'].some((k) => typeof contact?.[k] === 'string' && contact[k].trim()),
       // "columns" (logo beside the link columns), "centered" (stacked in the middle) or "minimal" (one row).
       layout: FOOTER_LAYOUTS.includes(footer.layout) ? footer.layout : 'columns',
       showSocial: footer.showSocial !== false,
