@@ -111,6 +111,19 @@ scriptBodyClass: font-sans antialiased text-slate-800
 <button class="imp-filter-btn imp-px-4 imp-py-2 imp-rounded-full imp-border imp-border-slate-200 imp-transition imp-hover:border-brand-500 imp-bg-white imp-shadow-sm imp-interactive-element" onclick="filterSelection('tableau', event)">Tableau</button>
                 </div>
                 <div class="imp-grid imp-grid-cols-1 imp-md:grid-cols-2 imp-lg:grid-cols-3 imp-gap-8" id="blog-grid">
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/sfs-blog-conditional-questions.jpg" alt="Cover for Conditional Questions in Salesforce Forms: Show Fields Only When They Matter" width="400" height="225" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Forms and Surveys</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-forms-surveys/blogs/conditional-questions-salesforce-forms.html">Conditional Questions in Salesforce Forms: Show Fields Only When They Matter</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Show follow-up questions only to the visitors they apply to, and keep stray answers out of Salesforce. Set it up in five steps.</p>
+                            <a href="/products/smart-forms-surveys/blogs/conditional-questions-salesforce-forms.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Conditional Questions in Salesforce Forms: Show Fields Only When They Matter">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-tips">
                         <div class="imp-h-56 imp-overflow-hidden imp-relative">
                             <img src="https://res.cloudinary.com/du42kbmmn/image/upload/w_600,f_auto,q_auto/v1795172080/1_romo4b.png" alt="Cover for Salesforce Flow Best Practices: 12 Rules for Admins" width="400" height="225" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
