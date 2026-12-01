@@ -124,6 +124,45 @@ scriptBodyClass: font-sans antialiased text-slate-800
                             <a href="/products/smart-forms-surveys/blogs/conditional-questions-salesforce-forms.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Conditional Questions in Salesforce Forms: Show Fields Only When They Matter">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
                         </div>
                     </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-gfas">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="https://res.cloudinary.com/du42kbmmn/image/upload/w_400,f_auto,q_auto/v1788951468/how_to_gfas_fvphil.png" alt="Google Form Auto Sync overview" width="400" height="224" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Google Form Auto Sync</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html">Google Forms to Salesforce: A Pre-Flight Checklist Before Your First Response</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">What to have ready, how to confirm the first test response, and the limits worth knowing.</p>
+                            <a href="/products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Google Forms to Salesforce: A Pre-Flight Checklist Before Your First Response">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sldl">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="https://res.cloudinary.com/du42kbmmn/image/upload/w_400,f_auto,q_auto/v1789991896/SLDL_1.1_uws78x.png" alt="Smart Lookup Data Loader overview" width="400" height="224" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Lookup Data Loader</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-lookup-data-loader/blogs/salesforce-csv-import-with-lookups-walkthrough.html">Importing a CSV With Lookups in Salesforce: A Six-Step Run-Through</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">How a Smart Lookup import runs, from the target object to row-level results.</p>
+                            <a href="/products/smart-lookup-data-loader/blogs/salesforce-csv-import-with-lookups-walkthrough.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Importing a CSV With Lookups in Salesforce: A Six-Step Run-Through">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-wsw">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="https://res.cloudinary.com/du42kbmmn/image/upload/w_400,f_auto,q_auto/v1789469068/wsw1.1_gvwui4.png" alt="Who Sees What showing one Salesforce user effective access" width="400" height="224" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Who Sees What</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/who-sees-what/blogs/reading-a-who-sees-what-result.html">Reading a Who Sees What Result: A Worked Example</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">One example user, and the rule behind each object, field and record they can reach.</p>
+                            <a href="/products/who-sees-what/blogs/reading-a-who-sees-what-result.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Reading a Who Sees What Result: A Worked Example">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-tips">
                         <div class="imp-h-56 imp-overflow-hidden imp-relative">
                             <img src="https://res.cloudinary.com/du42kbmmn/image/upload/w_600,f_auto,q_auto/v1795172080/1_romo4b.png" alt="Cover for Salesforce Flow Best Practices: 12 Rules for Admins" width="400" height="225" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
