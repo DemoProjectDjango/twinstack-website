@@ -69,11 +69,48 @@ npm run seo:claude -- <page> ["<direction>"]       # Claude writes the title, de
 npm run seo:claude:preview -- <page>               # same, print only, write nothing
 npm run seo:claude -- --all ["<direction>"]        # every page without its own SEO title or description (--force: all)
 npm run seo:report                                 # seo-report.html (gitignored): every page as a search result
+npm run translate -- --add=fr [--label="Français"]  # add a language to site.config.json (--remove=fr stops building it)
+npm run translate -- --hide=fr / --show=fr          # keep a language but show it only in previews, or to visitors again
+npm run translate -- --menu=on|off --remember=on|off  # the language dropdown on every page, and keeping a visitor's choice for their tab
+npm run translate -- fr [--update]                 # Claude translates every page, menu label and content/data file missing in fr (--update: outdated ones too)
+npm run translate -- fr <page>                     # one page; npm run translate:preview prints, writes nothing
+npm run translate:status                           # every page's state per language (--json=<file> for the web app)
+npm test                                           # node --test scripts/tests/*.test.js (multilingual sites)
 ```
 
-There is no separate lint or test suite — `npm run check` (build + link/URL/SEO
-validation) is the correctness gate. There is no way to build or check a single
-page; both always run over the whole site.
+`npm run check` (build + link/URL/SEO validation) is the correctness gate; `npm test` covers
+only the multilingual code. There is no way to build or check a single page; both always run
+over the whole site.
+
+**Multilingual sites** (`scripts/lib/i18n.js`, `scripts/translate.js`, rules in
+`scripts/lib/translate-rules.js`): `site.config.json` → `languages` (`[{ code, label, locale }]`,
+besides `language`, the site's own). A page's translation is the file at the same path under
+`content/translations/<code>/` (`content/pages/about.md` → `content/translations/fr/pages/about.md`),
+built at `/<code>/…`; it takes `slug`, `url`, `layout`, `order`, `date` and `draft` from its page
+(`LOCKED_FIELDS`) and records `sourceHash`, so a page edited since shows as outdated. Translations
+stay out of the collections (listings and menus show one language) but are in `all`, the sitemap
+(with `xhtml:link` alternates) and the search and agent indexes (`lang`). On a translated page the
+build points menu links, listings, `pageUrls` and the page's own `href`s at that language's
+pages where they exist (`localiseNav`, `localiseLinks`) and takes menu wording from
+`content/translations/<code>/menu.json`; `base.html` sets `lang`, `og:locale` and hreflang links
+(x-default: the site's language) and shows `templates/partials/language-switcher.html` (a
+`<details>` dropdown; `site.js` closes it on Esc or a click outside) on every page of a multilingual
+site (`languageSwitcher`), listing every language it shows. Every page exists in every shown
+language: one not translated yet is built at `/<code>/…` with its own words (`fallbackPages` in
+`lib/content.js`: `fallback`, `contentLang` for `<html lang>`, `noindex`, canonical to the page),
+inside that language's menus, links and wording, so a language is on the site from the moment it's
+added until it's removed; hreflang, the sitemap and the indexes list only real translations. A
+language with `hidden: true` keeps its files and is translated but built only for previews
+(`--drafts`; `siteLanguages(site, { includeHidden })`). Shared wording in `content/data/<name>.json`
+(not navigation, redirects or scripts) has its translation in
+`content/translations/<code>/data/<name>.json`, merged over the file for that language's pages
+(`mergeData`: strings only, where the shape matches), with each source file's hash in
+`data/_sources.json`; `dataProblems` refuses a reply that changes keys, lists, numbers, addresses or
+template tags. `site.config.json` → `languageMenu` (`languageMenuSettings`): `show` (default on) leaves the dropdown out when false, every language's pages still built; `remember` (default off) puts `data-remember` on it, and `site.js` then keeps the language a visitor picks in `sessionStorage` (`twinstack-language`) and moves a page in another language to that one, until the tab closes. A site without `languages` builds exactly as before. Claude's translation must keep every
+HTML element, template tag and link of the page (`translationProblems`); it gets one correction and
+is never written while it fails. `check.js` warns about a translation with no page, and the SEO
+audit compares titles only within a language. The Twinstack web app's Languages tool runs these
+commands and detects support by `scripts/translate.js`.
 
 ## Architecture
 

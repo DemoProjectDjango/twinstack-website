@@ -18,6 +18,7 @@ import { buildJsonLd } from './lib/schema.js';
 import { pageSeo, seoSettings } from './lib/seo.js';
 import { buildCss } from './lib/css.js';
 import { visibleText } from './lib/agent-index.js';
+import { languageMenuSettings, languageSwitcher, localiseNav, mergeData, translatedUrl } from './lib/i18n.js';
 
 const argv = process.argv.slice(2);
 const args = new Set(argv);
@@ -180,13 +181,27 @@ function proposalCss(overrides) {
   return { input, output: path.join(outDir, '.proposal-main.css') };
 }
 
+/** `html` with each root-relative href to a page `urls` has a translation of pointed at it (keeping ?… and #…). */
+function localiseLinks(html, urls) {
+  if (!urls.size) return html;
+  return html.replace(/(\bhref=)(["'])(\/[^"'?#]*)([^"']*)\2/g, (whole, attr, quote, address, rest) =>
+    urls.has(address) ? `${attr}${quote}${urls.get(address)}${rest}${quote}` : whole);
+}
+
+/** A sitemap entry's other-language versions (xhtml:link), for a page that has any. */
+function hreflangLinks(entry) {
+  if (!entry.alternates) return '';
+  const links = entry.alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.code}" href="${a.absoluteUrl}"/>\n`);
+  return `${links.join('')}    <xhtml:link rel="alternate" hreflang="x-default" href="${entry.alternates[0].absoluteUrl}"/>\n`;
+}
+
 /* --------------------------------------------------------------------- build */
 
 function build() {
   const started = Date.now();
   const pending = proposalOption ? loadProposal(proposalOption) : null;
   const model = loadSite({ includeDrafts, includeFuture: includeDrafts, overrides: pending?.overrides });
-  const { site, data, collections, nav, all, pageExists } = model;
+  const { site, data, collections, nav, all, pageExists, languages, translations } = model;
   // Site-wide SEO settings with their defaults, for base.html (verification tags, X handle).
   site.seo = seoSettings(site);
 
@@ -212,6 +227,30 @@ function build() {
   const lists = Object.fromEntries(
     Object.entries(collections).map(([name, entries]) => [name, entries.map(pick)]),
   );
+
+  // A translated page's menus, listings and named links go to the same language's pages where
+  // they exist (lib/i18n.js), else to the site's own: per language, page address -> translation.
+  const localised = new Map(
+    languages.others.map((language) => {
+      const own = translations.filter((t) => t.lang === language.code);
+      const byOriginal = new Map(own.map((t) => [t.translationOf, t]));
+      // Every page is in every language shown (lib/content.js fallbackPages), so every page's link
+      // stays in this language.
+      const urls = new Map(Object.values(collections).flat().map((e) => [e.url, translatedUrl(e.url, language.code)]));
+      const listsHere = Object.fromEntries(
+        Object.entries(collections).map(([name, entries]) => [name, entries.map((e) => ({ ...pick(byOriginal.get(e.url) ?? e), url: urls.get(e.url) }))]),
+      );
+      const named = Object.fromEntries(Object.entries(pageUrls).map(([k, v]) => [k, v && urls.has(v) ? urls.get(v) : v]));
+      // The shared wording (content/data) in this language where it's translated.
+      const dataHere = Object.fromEntries(Object.entries(data).map(([name, value]) => [name, mergeData(value, model.dataTranslations?.[language.code]?.[name])]));
+      return [language.code, { nav: localiseNav(nav, urls, model.menuTranslations?.[language.code]), lists: listsHere, pageUrls: named, urls, data: dataHere }];
+    }),
+  );
+
+  // The language dropdown's links: on every page of a multilingual site (lib/i18n.js).
+  const switcherLinks = languageSwitcher(languages);
+  // Whether the dropdown is shown at all, and whether it remembers a visitor's choice (site.config.json → languageMenu).
+  const languageMenu = languageMenuSettings(site);
 
   // GitHub Pages serves 404.html for any address the site doesn't have. A site may write its own
   // page at /404.html; otherwise this one is built, from templates/partials/not-found.html. It's
@@ -241,6 +280,15 @@ function build() {
     };
     // Title, description, canonical, robots and social tags, with the site's defaults (lib/seo.js).
     page.seo = pageSeo(page, site);
+    // A page not translated yet shows its own words: its lang is theirs.
+    page.lang = entry.contentLang || entry.lang || languages.primary.code;
+    page.locale = entry.locale || site.locale;
+    page.languageLinks = entry.notFound || !languageMenu.show ? null : switcherLinks(entry);
+    page.languageRemember = languageMenu.remember;
+    const here = localised.get(entry.lang);
+    const pageNav = here?.nav ?? nav;
+    const pageLists = here?.lists ?? lists;
+    if (here && page.parentUrl && here.urls.has(page.parentUrl)) page.parentUrl = here.urls.get(page.parentUrl);
 
     // FAQ entries are filtered from the one shared file by topic. An imported page shows none.
     const allFaq = data.faq?.items || [];
@@ -259,22 +307,22 @@ function build() {
     // Content bodies may use template syntax, so shared values stay in one place.
     const context = {
       site,
-      data,
-      nav: { ...nav, header: { ...nav.header, items: markActive(nav.header.items, entry.url) } },
+      data: here?.data ?? data,
+      nav: { ...pageNav, header: { ...pageNav.header, items: markActive(pageNav.header.items, entry.url) } },
       page,
-      collections: lists,
-      ...lists,
+      collections: pageLists,
+      ...pageLists,
       faqItems,
-      pageUrls,
-      isHome: entry.url === '/',
-      latestPosts: (lists.blog || []).filter((p) => p.url !== entry.url).slice(0, 3),
-      recentPosts: (lists.blog || []).filter((p) => p.url !== entry.url).slice(0, 5),
+      pageUrls: here?.pageUrls ?? pageUrls,
+      isHome: entry.url === '/' || entry.translationOf === '/',
+      latestPosts: (pageLists.blog || []).filter((p) => p.url !== entry.url).slice(0, 3),
+      recentPosts: (pageLists.blog || []).filter((p) => p.url !== entry.url).slice(0, 5),
       productPosts: (collections.blog || [])
         .filter((p) => typeof p.relatedProduct === 'string' && p.relatedProduct.startsWith('/products/'))
         .slice(0, 5)
         .map(pick),
-      otherProducts: (lists.products || []).filter((p) => p.url !== entry.url),
-      otherServices: (lists.services || []).filter((p) => p.url !== entry.url).slice(0, 3),
+      otherProducts: (pageLists.products || []).filter((p) => p.url !== entry.url),
+      otherServices: (pageLists.services || []).filter((p) => p.url !== entry.url).slice(0, 3),
       relatedItems: [page.relatedProduct]
         .filter(Boolean)
         .map((url) => model.byUrl.get(url))
@@ -285,7 +333,9 @@ function build() {
     const rerendered = renderMarkdown(engine.renderString(entry.body, context));
     context.page = { ...page, content: rerendered.html, headings: rerendered.headings };
 
-    const main = engine.render(layoutName, context);
+    let main = engine.render(layoutName, context);
+    // A translated page's own links lead to the same language's pages where they exist.
+    if (here) main = localiseLinks(main, here.urls);
     lastMain = main;
     const html = engine.render('base', {
       ...context,
@@ -309,13 +359,14 @@ function build() {
       searchIndex.push({
         title: entry.title,
         url: entry.url,
+        ...(languages.multilingual && { lang: entry.lang }),
         collection: entry.collection,
         description: entry.description,
         tags: entry.tags,
         text: excerpt(entry.body, 400),
       });
       if (agentIndex && !entry.notFound) {
-        agentIndex.push({ title: entry.title, url: entry.url, description: entry.description, text: visibleText(lastMain) });
+        agentIndex.push({ title: entry.title, url: entry.url, ...(languages.multilingual && { lang: entry.lang }), description: entry.description, text: visibleText(lastMain) });
       }
     }
   }
@@ -339,12 +390,12 @@ function build() {
   // A page whose canonical points at another URL asks search engines to index that one instead.
   const indexable = all.filter((e) => e.noindex !== true && !pageSeo(e, site).canonicalElsewhere);
   const sitemap =
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${languages.multilingual ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : ''}>\n` +
     indexable
       .map((entry) => {
         const lastmod = entry.updated || entry.date || site.buildTime;
         const priority = entry.url === '/' ? '1.0' : entry.collection === 'blog' ? '0.6' : '0.8';
-        return `  <url>\n    <loc>${entry.absoluteUrl}</loc>\n    <lastmod>${new Date(lastmod).toISOString().slice(0, 10)}</lastmod>\n    <changefreq>${entry.collection === 'blog' ? 'monthly' : 'weekly'}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
+        return `  <url>\n    <loc>${entry.absoluteUrl}</loc>\n    <lastmod>${new Date(lastmod).toISOString().slice(0, 10)}</lastmod>\n    <changefreq>${entry.collection === 'blog' ? 'monthly' : 'weekly'}</changefreq>\n    <priority>${priority}</priority>\n${hreflangLinks(entry)}  </url>`;
       })
       .join('\n') +
     `\n</urlset>\n`;
@@ -424,6 +475,7 @@ function build() {
   }, {});
 
   console.log(`\n  ${site.name} — build complete in ${Date.now() - started}ms`);
+  if (languages.multilingual) console.log(`  ${translations.length} translated page${translations.length === 1 ? '' : 's'} (${languages.others.map((l) => l.code).join(', ')}), ${model.fallbacks.length} shown in their own words until translated`);
   console.log(`  ${written.length} pages, ${assetCount + staticCount} static files, ${(css.bytes / 1024).toFixed(1)}kB CSS -> ${path.relative(ROOT, outDir).split(path.sep).join('/')}/\n`);
   for (const [name, count] of Object.entries(byCollection).sort()) {
     console.log(`    ${String(count).padStart(3)}  ${name}`);

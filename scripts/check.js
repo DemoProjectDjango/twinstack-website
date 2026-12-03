@@ -21,7 +21,7 @@ if (!fs.existsSync(paths.dist)) {
   process.exit(1);
 }
 
-const { all, site, data } = loadSite();
+const { all, site, data, orphanTranslations = [] } = loadSite();
 const errors = [];
 const warnings = [];
 
@@ -101,6 +101,11 @@ for (const item of Array.isArray(data.scripts?.items) ? data.scripts.items : [])
 }
 
 /* SEO and content hygiene */
+// A translation (content/translations/<code>/…) with no page at the same path under content/ isn't built.
+for (const { file } of orphanTranslations) {
+  warnings.push(`${file}: no page at the same path under content/ to translate, so it isn't built (lib/i18n.js)`);
+}
+
 for (const { page, issues } of auditPages(all, site, ROOT)) {
   for (const issue of issues) {
     if (issue.level === 'error' || (issue.level === 'warning' && issue.field !== 'body')) warnings.push(`${page.url}: ${issue.message}`);
