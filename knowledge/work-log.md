@@ -94,3 +94,5 @@ Written automatically: one line per change Claude made to this site that was kep
   - Restyled the cards as white rounded-xl tiles with a 224px cover image, a white "Smart Forms and Surveys" pill, bold title link, grey excerpt and brand-coloured "Read More →" link.
   - Added scoped CSS inside the section: a responsive grid of 1/2/3 columns with equal-height cards, hover lift and reduced-motion handling.
   - Kept the section heading and the centered "View all Smart Forms & Surveys articles →" button as they were.
+- 2026-12-03 · assistant:edit-file · content/pages/services-salesforce-nonprofit.md · Remove Victory Disability from the nonprofit work section, since it isn't a nonprofit.
+- 2026-12-03 · assistant:edit-file · content/pages/services-salesforce-nonprofit.md · Bring Victory Disability back, clearly labelled as a business client rather than a nonprofit.
