@@ -97,3 +97,4 @@ Written automatically: one line per change Claude made to this site that was kep
 - 2026-12-03 · assistant:edit-file · content/pages/services-salesforce-nonprofit.md · Remove Victory Disability from the nonprofit work section, since it isn't a nonprofit.
 - 2026-12-03 · assistant:edit-file · content/pages/services-salesforce-nonprofit.md · Bring Victory Disability back, clearly labelled as a business client rather than a nonprofit.
 - 2026-12-03 · assistant:edit-file · content/pages/services-salesforce-nonprofit.md · Remove the Victory Disability section from the Salesforce Nonprofit page.
+- 2026-12-07 · assistant:edit-file · assets/css/imported/home.css · Hide the chat bot icon in the bottom corner of the homepage.

@@ -881,3 +881,5 @@
 .imported-page .imp-ts-scrollbtn,
 .imported-page .imp-ts-scrollbtn svg { transition:none }
 }
+
+.imported-page .imp-bot-container, #chatbot-trigger, #twinchat { display: none !important; }
