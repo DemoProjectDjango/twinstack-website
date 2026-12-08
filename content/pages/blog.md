@@ -113,6 +113,58 @@ scriptBodyClass: font-sans antialiased text-slate-800
                 <div class="imp-grid imp-grid-cols-1 imp-md:grid-cols-2 imp-lg:grid-cols-3 imp-gap-8" id="blog-grid">
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
                         <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/sfs-blog-why-salesforce-form-submission-failed-thumb.png" alt="Cover for Why Did a Salesforce Form Submission Fail? Reading the Submissions Log" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Forms and Surveys</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-forms-surveys/blogs/why-salesforce-form-submission-failed.html">Why Did a Salesforce Form Submission Fail? Reading the Submissions Log</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Read the submissions log to see what a visitor sent and why a record was not created, then fix the cause.</p>
+                            <a href="/products/smart-forms-surveys/blogs/why-salesforce-form-submission-failed.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Why Did a Salesforce Form Submission Fail? Reading the Submissions Log">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-gfas">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/gfas-blog-multiple-google-forms-one-salesforce-org-thumb.png" alt="Cover for Several Google Forms, One Salesforce Org: Keeping Responses Apart" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Google Form Auto Sync</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/google-form-auto-sync/blogs/multiple-google-forms-one-salesforce-org.html">Several Google Forms, One Salesforce Org: Keeping Responses Apart</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Connect more forms, tell their responses apart by form ID and route each one with its own Flow.</p>
+                            <a href="/products/google-form-auto-sync/blogs/multiple-google-forms-one-salesforce-org.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Several Google Forms, One Salesforce Org: Keeping Responses Apart">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sldl">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/sldl-blog-import-csv-salesforce-custom-object-thumb.png" alt="Cover for Importing Into a Salesforce Custom Object Without Record IDs" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Lookup Data Loader</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-lookup-data-loader/blogs/import-csv-salesforce-custom-object.html">Importing Into a Salesforce Custom Object Without Record IDs</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Load a custom object from a CSV and fill its lookups from names, emails or codes.</p>
+                            <a href="/products/smart-lookup-data-loader/blogs/import-csv-salesforce-custom-object.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Importing Into a Salesforce Custom Object Without Record IDs">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-wsw">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/wsw-blog-salesforce-user-access-by-app-thumb.png" alt="Cover for Checking a User&rsquo;s Salesforce Access One App at a Time" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Who Sees What</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/who-sees-what/blogs/salesforce-user-access-by-app.html">Checking a User&rsquo;s Salesforce Access One App at a Time</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Scope an access check to the app a user works in, down to the rule behind each access.</p>
+                            <a href="/products/who-sees-what/blogs/salesforce-user-access-by-app.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Checking a User&rsquo;s Salesforce Access One App at a Time">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
                             <img src="/assets/img/uploads/sfs-blog-conditional-questions.jpg" alt="Cover for Conditional Questions in Salesforce Forms: Show Fields Only When They Matter" width="400" height="225" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
                             <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Forms and Surveys</span>
                         </div>
