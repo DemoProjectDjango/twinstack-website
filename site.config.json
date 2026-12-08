@@ -112,5 +112,15 @@
   "analytics": {
     "endpoint": "https://api.twinstack.net/api/collect",
     "key": "wfevtEncBYnrOIYWPxc6uYNI"
+  },
+  "agent": {
+    "endpoint": "https://api.twinstack.net/api/agent",
+    "key": "PrB9JNS9S63WQyyO7BeueoYU",
+    "name": "Site helper",
+    "greeting": "Hi! Can I help you find something?",
+    "color": "#0d9488",
+    "icon": "image",
+    "iconImage": "/assets/img/brand/black-white-minimalist-professional-initial-logo.png",
+    "animation": "bounce"
   }
 }
