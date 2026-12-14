@@ -113,6 +113,58 @@ scriptBodyClass: font-sans antialiased text-slate-800
                 <div class="imp-grid imp-grid-cols-1 imp-md:grid-cols-2 imp-lg:grid-cols-3 imp-gap-8" id="blog-grid">
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
                         <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/sfs-blog-rename-salesforce-form-questions-thumb.png" alt="Cover for Rename Salesforce Form Questions and Set Required Fields Per Form" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Forms and Surveys</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-forms-surveys/blogs/rename-salesforce-form-questions.html">Rename Salesforce Form Questions and Set Required Fields Per Form</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Change a question’s wording, placeholder and required setting on one form, and leave the field on your object unchanged.</p>
+                            <a href="/products/smart-forms-surveys/blogs/rename-salesforce-form-questions.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Rename Salesforce Form Questions and Set Required Fields Per Form">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-gfas">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/gfas-blog-google-form-response-missing-salesforce-thumb.png" alt="Cover for Google Form Response Missing in Salesforce? How to Spot and Fill the Gap" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Google Form Auto Sync</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/google-form-auto-sync/blogs/google-form-response-missing-salesforce.html">Google Form Response Missing in Salesforce? How to Spot and Fill the Gap</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">If Salesforce was unavailable when someone submitted, find the gap with the dashboard and add the missing response.</p>
+                            <a href="/products/google-form-auto-sync/blogs/google-form-response-missing-salesforce.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Google Form Response Missing in Salesforce? How to Spot and Fill the Gap">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sldl">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/sldl-blog-salesforce-import-csv-template-thumb.png" alt="Cover for Salesforce Import CSV Template: Start From the Sample File" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Lookup Data Loader</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-lookup-data-loader/blogs/salesforce-import-csv-template.html">Salesforce Import CSV Template: Start From the Sample File</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Download the sample CSV for your object, fill it in, and let the headers map automatically.</p>
+                            <a href="/products/smart-lookup-data-loader/blogs/salesforce-import-csv-template.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Salesforce Import CSV Template: Start From the Sample File">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-wsw">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/wsw-blog-salesforce-access-check-without-setup-thumb.png" alt="Cover for Salesforce Access Check Without Setup: Sharing Answers Beyond the Admin Team" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Who Sees What</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/who-sees-what/blogs/salesforce-access-check-without-setup.html">Salesforce Access Check Without Setup: Sharing Answers Beyond the Admin Team</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">A read-only app lets support leads, reviewers and managers answer access questions without Setup.</p>
+                            <a href="/products/who-sees-what/blogs/salesforce-access-check-without-setup.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Salesforce Access Check Without Setup: Sharing Answers Beyond the Admin Team">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
                             <img src="/assets/img/uploads/sfs-blog-why-salesforce-form-submission-failed-thumb.png" alt="Cover for Why Did a Salesforce Form Submission Fail? Reading the Submissions Log" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
                             <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Forms and Surveys</span>
                         </div>
