@@ -113,6 +113,58 @@ scriptBodyClass: font-sans antialiased text-slate-800
                 <div class="imp-grid imp-grid-cols-1 imp-md:grid-cols-2 imp-lg:grid-cols-3 imp-gap-8" id="blog-grid">
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
                         <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/sfs-blog-share-salesforce-form-link-thumb.png" alt="Cover for Share a Salesforce Form Link by Email, Chat, Website or Print" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Forms and Surveys</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-forms-surveys/blogs/share-salesforce-form-link.html">Share a Salesforce Form Link by Email, Chat, Website or Print</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Find the form’s public link, check it as a visitor, then share it by email, chat, on your website or on paper.</p>
+                            <a href="/products/smart-forms-surveys/blogs/share-salesforce-form-link.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Share a Salesforce Form Link by Email, Chat, Website or Print">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-gfas">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/gfas-blog-who-can-see-google-form-responses-salesforce-thumb.png" alt="Cover for Who Can See Google Form Responses in Salesforce? Configure and View-Only Access" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Google Form Auto Sync</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/google-form-auto-sync/blogs/who-can-see-google-form-responses-salesforce.html">Who Can See Google Form Responses in Salesforce? Configure and View-Only Access</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Separate the people who set up forms from the people who only read responses, on both the Salesforce and Google side.</p>
+                            <a href="/products/google-form-auto-sync/blogs/who-can-see-google-form-responses-salesforce.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Who Can See Google Form Responses in Salesforce? Configure and View-Only Access">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sldl">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/sldl-blog-salesforce-import-permissions-thumb.png" alt="Cover for Salesforce Import Permissions: What Your User Needs Before a CSV Import" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Lookup Data Loader</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/smart-lookup-data-loader/blogs/salesforce-import-permissions.html">Salesforce Import Permissions: What Your User Needs Before a CSV Import</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Imports run as you, so check Create, Edit, field access and lookup visibility before the first row is read.</p>
+                            <a href="/products/smart-lookup-data-loader/blogs/salesforce-import-permissions.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Salesforce Import Permissions: What Your User Needs Before a CSV Import">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-wsw">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
+                            <img src="/assets/img/uploads/wsw-blog-salesforce-user-cannot-see-record-thumb.png" alt="Cover for Why Can’t a Salesforce User See a Record? Check Object, Record and Field Access in Order" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
+                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Who Sees What</span>
+                        </div>
+                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
+                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
+                                <a href="/products/who-sees-what/blogs/salesforce-user-cannot-see-record.html">Why Can’t a Salesforce User See a Record? Check Object, Record and Field Access in Order</a>
+                            </h3>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Work through object, record and field access in order to find why a user cannot see a record or a value.</p>
+                            <a href="/products/who-sees-what/blogs/salesforce-user-cannot-see-record.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Why Can’t a Salesforce User See a Record? Check Object, Record and Field Access in Order">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                        </div>
+                    </article>
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
+                        <div class="imp-h-56 imp-overflow-hidden imp-relative">
                             <img src="/assets/img/uploads/sfs-blog-rename-salesforce-form-questions-thumb.png" alt="Cover for Rename Salesforce Form Questions and Set Required Fields Per Form" width="400" height="210" loading="lazy" class="imp-w-full imp-h-full imp-object-cover">
                             <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Smart Forms and Surveys</span>
                         </div>
