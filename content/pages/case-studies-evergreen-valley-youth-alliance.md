@@ -5,7 +5,7 @@ url: /case-studies/evergreen-valley-youth-alliance.html
 order: 50
 date: 2026-11-11
 description: A regional nonprofit replaced spreadsheet re-keying with Smart Forms & Surveys and now reviews every scholarship application the day it arrives.
-metaTitle: How Evergreen Valley Youth Alliance Took Re-Keying Out of Scholarship Season | Smart Forms & Surveys
+metaTitle: "Scholarship applications with Smart Forms & Surveys"
 metaDescription: A regional nonprofit replaced spreadsheet re-keying with Smart Forms & Surveys and now reviews every scholarship application the day it arrives.
 ogImage: /assets/img/uploads/sfs-case-hero.png
 image: /assets/img/uploads/sfs-case-hero.png

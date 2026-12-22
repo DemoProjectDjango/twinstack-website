@@ -31,9 +31,7 @@
 <link rel="icon" href="{{# if site.brand.favicon }}{{ site.brand.favicon }}{{ else }}{{ site.brand.logoMark }}{{/ if }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.shortName }} blog" href="{{ site.url }}/rss.xml">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap">
+<link rel="preload" href="/assets/fonts/geist/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/main.css">
 {{# each page.fonts }}<link rel="stylesheet" href="{{ this }}">{{/ each }}
 {{# if page.stylesheet }}<link rel="stylesheet" href="{{ page.stylesheet }}">{{/ if }}
@@ -42,6 +40,7 @@
 
 <script type="application/ld+json">{{{ jsonLd }}}</script>
 {{{ customHead }}}
+{{# unless page.ownChrome }}<link rel="stylesheet" href="/assets/css/twinstack.css">{{/ unless }}
 </head>
 <body>
 {{# if page.scripts }}<script>window.TwinstackImported && TwinstackImported.body()</script>{{/ if }}

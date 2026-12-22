@@ -1,8 +1,8 @@
 ---
 title: "The Definitive Feature Guide: Salesforce Voice with Amazon Connect"
 description: "What Salesforce Voice with Amazon Connect does: smart phone menus, screen pops, live transcripts, call recording, voicemail, surveys, Agentforce and reports."
-metaTitle: "Salesforce Voice with Amazon Connect: Feature Guide"
-metaDescription: "What Salesforce Voice with Amazon Connect does: smart phone menus, screen pops, live transcripts, call recording, voicemail, surveys, Agentforce and reports."
+metaTitle: "Salesforce Voice features with Amazon Connect"
+metaDescription: "Explore Salesforce Voice features with Amazon Connect, including call routing, screen pops, live transcripts, recording and reporting."
 focusKeyword: Salesforce Voice features
 slug: blog-salesforce-voice-amazon-connect-features
 url: /blog/salesforce-voice-amazon-connect-features.html

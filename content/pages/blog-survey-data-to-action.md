@@ -5,8 +5,8 @@ url: /blog/survey-data-to-action.html
 order: 50
 description: How a family-engagement program kept survey answers in Salesforce and used Tableau dashboards to turn feedback into clear decisions.
 date: 2026-11-17
-metaTitle: "Survey Data to Action: Salesforce and Tableau | TwinStack"
-metaDescription: See how Salesforce holds survey answers and Tableau turns them into six dashboards that show leaders where to act first, from headline results to school comparison.
+metaTitle: "Survey dashboards in Salesforce and Tableau"
+metaDescription: "Explore six Tableau dashboards built from Salesforce survey data to help school leaders compare feedback and decide where to act."
 focusKeyword: Salesforce Tableau survey dashboards
 tags:
   - Tableau

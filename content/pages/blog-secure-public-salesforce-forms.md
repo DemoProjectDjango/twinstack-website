@@ -5,7 +5,7 @@ url: /products/smart-forms-surveys/blogs/secure-public-salesforce-forms.html
 order: 50
 date: 2026-11-11
 description: "A public form is open to everyone. Here are the layers that protect your Salesforce org: spam checks, upload limits, create-only access and permission sets."
-metaTitle: "Public Salesforce Forms Without the Anxiety: Spam, Uploads and Guest Access | Smart Forms & Surveys"
+metaTitle: "Secure Salesforce forms, uploads and guest access"
 metaDescription: "A public form is open to everyone. Here are the layers that protect your Salesforce org: spam checks, upload limits, create-only access and permission sets."
 ogImage: /assets/img/uploads/sfs-blog3-hero.png
 image: /assets/img/uploads/sfs-blog3-hero.png

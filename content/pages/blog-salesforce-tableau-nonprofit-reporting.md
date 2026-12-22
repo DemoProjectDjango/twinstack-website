@@ -1,8 +1,8 @@
 ---
 title: "Salesforce and Tableau for Nonprofits: Find Missed Students"
 description: "How we used Salesforce and Tableau to show a family engagement programme which students it reached and which it missed, with seven dashboards on one data model."
-metaTitle: "Salesforce and Tableau for Nonprofits: Find Missed Students"
-metaDescription: "How we used Salesforce and Tableau to show a family engagement programme which students it reached and which it missed, with seven dashboards on one data model."
+metaTitle: "Nonprofit reporting with Salesforce and Tableau"
+metaDescription: "See how a nonprofit used Salesforce and Tableau to compare student participation across schools and find families it had missed."
 focusKeyword: Salesforce Tableau nonprofit reporting
 slug: blog-salesforce-tableau-nonprofit-reporting
 url: /blog/salesforce-tableau-nonprofit-reporting.html
