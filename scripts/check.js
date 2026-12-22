@@ -63,14 +63,35 @@ for (const entry of all) {
   seen.set(address, entry.sourceFile);
 }
 
+// Validate the files Pages will publish, even if the build and check shared
+// the same incorrect SITE_URL. Ignore external links and local preview URLs.
+function checkHttps(source, value) {
+  if (!/^http:\/\//i.test(value)) return;
+  try {
+    if (new URL(value).hostname === site.deploy?.cname) {
+      errors.push(`${source} uses HTTP for the custom domain: ${value}`);
+    }
+  } catch {
+    errors.push(`${source} has an invalid URL: ${value}`);
+  }
+}
+const sitemap = fs.readFileSync(path.join(paths.dist, 'sitemap.xml'), 'utf8');
+for (const [, loc] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  checkHttps('sitemap.xml', loc.trim());
+}
+
 /* Internal links and images */
 // Either quote: an imported page or a copied header may use single quotes.
 // "//host/…" is another website's address without its scheme (a chat widget's script), never a file here.
 const linkPattern = /(?:href|src)=(["'])(\/(?!\/)[^"'#?]*)(?:[#?][^"']*)?\1/g;
+const seoUrlPattern = /<(?:link\s+rel|meta\s+property)=["'](canonical|og:url)["']\s+(?:href|content)=["']([^"']+)["']/gi;
 for (const entry of all) {
   const file = path.join(paths.dist, entry.url === '/' ? 'index.html' : entry.url.endsWith('.html') ? entry.url.slice(1) : `${entry.url.slice(1)}index.html`);
   if (!fs.existsSync(file)) continue;
   const html = fs.readFileSync(file, 'utf8');
+  for (const [, field, value] of html.matchAll(seoUrlPattern)) {
+    checkHttps(`${entry.url} ${field}`, value.trim());
+  }
 
   for (const [, , href] of html.matchAll(linkPattern)) {
     const bare = stripBase(href);
