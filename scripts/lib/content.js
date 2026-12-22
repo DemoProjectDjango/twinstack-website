@@ -370,7 +370,16 @@ export function loadSite({ includeDrafts = false, includeFuture = false, overrid
   const site = readJson(path.join(ROOT, 'site.config.json'));
   // The deploy workflow passes the address it publishes to (a github.io URL
   // until a custom domain is set), for canonical links, the sitemap and RSS.
-  if (process.env.SITE_URL) site.url = process.env.SITE_URL.replace(/\/+$/, '');
+  if (process.env.SITE_URL) {
+    const published = new URL(process.env.SITE_URL);
+    // Pages can report HTTP even when the custom domain already serves HTTPS.
+    // Preserve the deployment path and leave project sites and local previews alone.
+    if (published.protocol === 'http:' && published.host === site.deploy?.cname &&
+        new URL(site.url).origin === `https://${published.host}`) {
+      published.protocol = 'https:';
+    }
+    site.url = published.href.replace(/\/+$/, '');
+  }
   site.domain = site.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
   site.year = new Date().getFullYear();
   site.buildTime = new Date().toISOString();
