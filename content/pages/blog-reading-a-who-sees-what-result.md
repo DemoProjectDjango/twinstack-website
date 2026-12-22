@@ -1,5 +1,6 @@
 ---
 title: "Reading a Who Sees What Result: A Worked Example"
+author: TwinStack Team
 slug: blog-reading-a-who-sees-what-result
 url: /products/who-sees-what/blogs/reading-a-who-sees-what-result.html
 order: 50
@@ -31,7 +32,7 @@ tags:
 
 <section class="bg-white">
   <div class="mx-auto max-w-3xl px-5 py-14 sm:px-8 md:py-20">
-    <div class="border-l-4 border-brand pl-5 sm:pl-6"><p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">Who Sees What starts with a user, not a permission set. You pick a person, and the result tells you what they can reach and which rule gave it to them.</p></div>
+    <div class="border-l-4 border-brand pl-5 sm:pl-6"><p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed"><a href="/products/who-sees-what/" class="font-medium underline underline-offset-4">Who Sees What</a> starts with a user, not a permission set. You pick a person, and the result tells you what they can reach and which rule gave it to them.</p></div>
     <p class="mt-8 text-lg leading-relaxed text-slate-700">The example below follows the one on the Who Sees What product page. It is an example, not a real person or org.</p>
   </div>
 </section>

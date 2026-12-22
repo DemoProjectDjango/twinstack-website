@@ -1,5 +1,8 @@
 ---
 title: "How One Program Used Survey Data to Decide Which Schools Need Support First"
+author: TwinStack Team
+ogImage: "https://res.cloudinary.com/du42kbmmn/image/upload/w_1200,f_auto,q_auto/v1795012069/survey-school-comparison-which-schools-need-support_x9evae.png"
+ogImageAlt: "Using survey data to decide which schools need support first"
 slug: blog-survey-school-comparison
 url: /blog/survey-school-comparison.html
 order: 55
@@ -159,7 +162,7 @@ tags:
   <div class="relative mx-auto flex max-w-4xl flex-col gap-8 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between md:py-20">
     <div class="max-w-xl">
       <h2 class="text-3xl font-semibold tracking-tight text-balance text-white sm:text-4xl">Want your survey results to drive decisions?</h2>
-      <p class="mt-3 text-lg leading-relaxed text-zinc-300">Talk to us about Salesforce and Tableau survey dashboards.</p>
+      <p class="mt-3 text-lg leading-relaxed text-zinc-300">Explore our <a href="/services/tableau.html" class="text-white underline underline-offset-4">Tableau consulting services</a> for Salesforce survey data.</p>
     </div>
     <a href="/contact.html" class="inline-flex min-h-12 items-center justify-center rounded-xl bg-white px-6 py-3 text-base font-semibold text-zinc-950 shadow-lg ring-1 ring-white/20 transition hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Contact TwinStack</a>
   </div>

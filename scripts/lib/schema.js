@@ -25,14 +25,17 @@ export function buildJsonLd({ site, page, faqItems = [] }) {
     isPartOf: { '@id': `${site.url}/#organization` },
   }];
 
-  if (page.collection === 'blog') {
+  if (page.article && !page.article.embedded) {
     graph.push({
       '@type': 'BlogPosting',
+      '@id': `${page.absoluteUrl}#article`,
+      url: page.absoluteUrl,
       headline: page.title,
+      ...(page.seo?.imageOwn && { image: page.seo.image }),
       description: page.description,
       datePublished: page.date,
       dateModified: page.updated || page.date,
-      author: { '@type': 'Organization', name: page.author || site.name },
+      author: { '@type': 'Organization', name: page.author || site.name, url: site.url },
       publisher: { '@id': `${site.url}/#organization` },
       mainEntityOfPage: page.absoluteUrl,
       keywords: (page.tags || []).join(', '),

@@ -1,5 +1,6 @@
 ---
 title: Why Native Salesforce Forms Beat a Form Tool Plus a Connector
+author: TwinStack Team
 slug: blog-native-salesforce-forms
 url: /products/smart-forms-surveys/blogs/native-salesforce-forms.html
 order: 50
@@ -81,7 +82,7 @@ tags:
   <div class="mx-auto max-w-3xl px-5 py-12 sm:px-8 md:py-16">
     <h2 class="text-3xl font-semibold tracking-tight text-balance text-zinc-950 sm:text-4xl">What “native” actually means</h2>
     <div class="prose prose-zinc prose-lg mt-6 max-w-none prose-a:text-brand">
-      <p>Smart Forms &amp; Surveys is built on the Salesforce platform. You design the form inside Salesforce, choose what each response should create (a Lead, a Contact, a Case or a custom object) and publish it through a Salesforce Site. When a visitor submits, the app creates that record directly in your org. There is no external database to keep in sync and no second login to manage.</p>
+      <p><a href="/products/smart-forms-surveys/" class="font-medium underline underline-offset-4">Smart Forms &amp; Surveys</a> is built on the Salesforce platform. You design the form inside Salesforce, choose what each response should create (a Lead, a Contact, a Case or a custom object) and publish it through a Salesforce Site. When a visitor submits, the app creates that record directly in your org. There is no external database to keep in sync and no second login to manage.</p>
     </div>
 
     <figure class="mt-10">

@@ -1,5 +1,8 @@
 ---
 title: "FormAssembly in the Real World: Lessons from Live Salesforce Projects"
+author: TwinStack Team
+ogImage: "https://res.cloudinary.com/du42kbmmn/image/upload/w_1200,f_auto,q_auto/v1795012073/formassembly-salesforce-honest-pros-and-cons_sxmxqh.png"
+ogImageAlt: "FormAssembly and Salesforce: honest pros and cons"
 slug: blog-formassembly-in-the-real-world
 url: /products/smart-forms-surveys/blogs/formassembly-in-the-real-world.html
 order: 50
@@ -279,7 +282,7 @@ tags:
   <div class="relative mx-auto flex max-w-4xl flex-col gap-8 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between md:py-20">
     <div class="max-w-xl">
       <h2 class="text-3xl font-semibold tracking-tight text-balance text-white sm:text-4xl">Choosing a form tool for Salesforce?</h2>
-      <p class="mt-3 text-lg leading-relaxed text-zinc-300">Talk to us about the right setup for your org.</p>
+      <p class="mt-3 text-lg leading-relaxed text-zinc-300">Compare your needs with <a href="/products/smart-forms-surveys/" class="text-white underline underline-offset-4">Smart Forms &amp; Surveys</a>, our native Salesforce form builder.</p>
     </div>
     <a href="/contact.html" class="inline-flex min-h-12 items-center justify-center rounded-xl bg-white px-6 py-3 text-base font-semibold text-zinc-950 shadow-lg ring-1 ring-white/20 transition hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Contact TwinStack</a>
   </div>

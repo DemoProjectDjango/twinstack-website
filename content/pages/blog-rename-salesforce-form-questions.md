@@ -1,5 +1,6 @@
 ---
 title: "Rename Salesforce Form Questions and Set Required Fields Per Form"
+author: TwinStack Team
 slug: blog-rename-salesforce-form-questions
 url: /products/smart-forms-surveys/blogs/rename-salesforce-form-questions.html
 order: 50

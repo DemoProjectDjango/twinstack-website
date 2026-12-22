@@ -1,5 +1,6 @@
 ---
 title: "Checking a User's Salesforce Access One App at a Time"
+author: TwinStack Team
 slug: blog-salesforce-user-access-by-app
 url: /products/who-sees-what/blogs/salesforce-user-access-by-app.html
 order: 50

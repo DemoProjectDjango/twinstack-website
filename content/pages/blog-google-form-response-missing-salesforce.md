@@ -1,5 +1,6 @@
 ---
 title: "Google Form Response Missing in Salesforce? How to Spot and Fill the Gap"
+author: TwinStack Team
 slug: blog-google-form-response-missing-salesforce
 url: /products/google-form-auto-sync/blogs/google-form-response-missing-salesforce.html
 order: 50

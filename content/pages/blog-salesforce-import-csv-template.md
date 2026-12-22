@@ -1,5 +1,6 @@
 ---
 title: "Salesforce Import CSV Template: Start From the Sample File"
+author: TwinStack Team
 slug: blog-salesforce-import-csv-template
 url: /products/smart-lookup-data-loader/blogs/salesforce-import-csv-template.html
 order: 50

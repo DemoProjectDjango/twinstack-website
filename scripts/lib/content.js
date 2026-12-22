@@ -13,6 +13,7 @@
  * No build code needs to change.
  */
 
+import { articleInfo } from './articles.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -164,6 +165,7 @@ function loadEntry({ file, dir, collection, config, site, overrides }) {
 
   return {
     ...data,
+    article: articleInfo({ collection, url, body, date: data.date, updated: data.updated }),
     collection,
     sourceFile: path.relative(ROOT, path.join(dir, file)),
     slug,

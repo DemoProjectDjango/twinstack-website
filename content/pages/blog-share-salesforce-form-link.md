@@ -1,5 +1,6 @@
 ---
 title: "Share a Salesforce Form Link by Email, Chat, Website or Print"
+author: TwinStack Team
 slug: blog-share-salesforce-form-link
 url: /products/smart-forms-surveys/blogs/share-salesforce-form-link.html
 order: 50

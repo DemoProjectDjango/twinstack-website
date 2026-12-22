@@ -1,5 +1,8 @@
 ---
 title: "Did Things Get Better This Year? How to Measure Survey Growth from Start to End"
+author: TwinStack Team
+ogImage: "https://res.cloudinary.com/du42kbmmn/image/upload/w_1200,f_auto,q_auto/v1795012081/survey-growth-during-the-year-fall-to-spring_xlgszy.png"
+ogImageAlt: "Measuring survey growth from fall to spring"
 slug: blog-survey-growth-during-the-year
 url: /blog/survey-growth-during-the-year.html
 order: 53
@@ -146,7 +149,7 @@ tags:
   <div class="relative mx-auto flex max-w-4xl flex-col gap-8 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between md:py-20">
     <div class="max-w-xl">
       <h2 class="text-3xl font-semibold tracking-tight text-balance text-white sm:text-4xl">Want your survey results to drive decisions?</h2>
-      <p class="mt-3 text-lg leading-relaxed text-zinc-300">Talk to us about Salesforce and Tableau survey dashboards.</p>
+      <p class="mt-3 text-lg leading-relaxed text-zinc-300">Explore our <a href="/services/tableau.html" class="text-white underline underline-offset-4">Tableau consulting services</a> for Salesforce survey data.</p>
     </div>
     <a href="/contact.html" class="inline-flex min-h-12 items-center justify-center rounded-xl bg-white px-6 py-3 text-base font-semibold text-zinc-950 shadow-lg ring-1 ring-white/20 transition hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Contact TwinStack</a>
   </div>

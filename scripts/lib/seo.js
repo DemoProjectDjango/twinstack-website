@@ -141,6 +141,7 @@ export function pageSeo(page, site) {
   const defaultDescription = str(page.description);
   const description = str(page.metaDescription) || defaultDescription;
   const descriptionSource = str(page.metaDescription) ? 'seo' : page.descriptionAuto ? 'body' : 'page';
+  const published = page.article?.date || page.date;
   const imagePath = str(page.ogImage) || str(page.image) || str(site.brand?.defaultOgImage);
   const canonicalField = str(page.canonical);
   const canonical = canonicalField && validCanonical(canonicalField) ? absolute(site, canonicalField) : page.absoluteUrl;
@@ -158,8 +159,8 @@ export function pageSeo(page, site) {
     canonical,
     canonicalElsewhere: canonical !== page.absoluteUrl,
     robots: page.noindex === true ? 'noindex, follow' : '',
-    type: page.date ? 'article' : 'website',
-    published: page.date ? new Date(page.date).toISOString() : '',
+    type: published ? 'article' : 'website',
+    published: published ? new Date(published).toISOString() : '',
     keyword: str(page.focusKeyword),
   };
 }

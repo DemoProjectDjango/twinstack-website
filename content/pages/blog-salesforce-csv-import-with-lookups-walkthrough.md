@@ -1,5 +1,6 @@
 ---
 title: "Importing a CSV With Lookups in Salesforce: A Six-Step Run-Through"
+author: TwinStack Team
 slug: blog-salesforce-csv-import-with-lookups-walkthrough
 url: /products/smart-lookup-data-loader/blogs/salesforce-csv-import-with-lookups-walkthrough.html
 order: 50
@@ -32,7 +33,7 @@ tags:
 <section class="bg-white">
   <div class="mx-auto max-w-3xl px-5 py-14 sm:px-8 md:py-20">
     <div class="border-l-4 border-brand pl-5 sm:pl-6"><p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">A bulk import usually stalls on one column: the file has an account name or an email address, and Salesforce wants a record ID.</p></div>
-    <p class="mt-8 text-lg leading-relaxed text-slate-700">Smart Lookup Data Loader resolves related records during the import, so the file can reference names, emails or external codes. Here is how a run goes from start to finish.</p>
+    <p class="mt-8 text-lg leading-relaxed text-slate-700"><a href="/products/smart-lookup-data-loader/" class="font-medium underline underline-offset-4">Smart Lookup Data Loader</a> resolves related records during the import, so the file can reference names, emails or external codes. Here is how a run goes from start to finish.</p>
   </div>
 </section>
 
