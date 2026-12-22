@@ -41,6 +41,7 @@
 <script type="application/ld+json">{{{ jsonLd }}}</script>
 {{{ customHead }}}
 {{# unless page.ownChrome }}<link rel="stylesheet" href="/assets/css/twinstack.css">{{/ unless }}
+{{# if page.appPage }}<link rel="stylesheet" href="/assets/css/apps.css">{{/ if }}
 </head>
 <body>
 {{# if page.scripts }}<script>window.TwinstackImported && TwinstackImported.body()</script>{{/ if }}

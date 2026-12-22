@@ -1,5 +1,6 @@
 ---
 title: "Who Can See Google Form Responses in Salesforce? Configure and View-Only Access"
+author: TwinStack Team
 slug: blog-who-can-see-google-form-responses-salesforce
 url: /products/google-form-auto-sync/blogs/who-can-see-google-form-responses-salesforce.html
 order: 50

@@ -1,5 +1,6 @@
 ---
 title: "Salesforce Access Check Without Setup: Sharing Answers Beyond the Admin Team"
+author: TwinStack Team
 slug: blog-salesforce-access-check-without-setup
 url: /products/who-sees-what/blogs/salesforce-access-check-without-setup.html
 order: 50

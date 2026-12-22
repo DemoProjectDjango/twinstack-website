@@ -10,10 +10,8 @@ metaTitle: "Free Salesforce Form Builder: Smart Forms | TwinStack"
 metaDescription: Build public web forms and surveys on Salesforce Sites with a free, native, no-code builder. Each submission creates or updates a record in your org.
 focusKeyword: Salesforce form builder
 stylesheet: /assets/css/imported/products-smart-forms-surveys.css
-fonts:
-  - "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
 hideCta: true
-ownChrome: true
+appPage: true
 scripts:
   - src: "/assets/js/imported/products-smart-forms-surveys/inline-1.js"
     head: true
@@ -27,15 +25,9 @@ scripts:
     nomodule: false
     defer: true
     async: false
-  - src: "/assets/js/imported/products-smart-forms-surveys/inline-2.js"
-    head: false
-    module: false
-    nomodule: false
-    defer: false
-    async: false
 ---
 
-<div class="imported-page" data-reveal="imp-rv" data-reveal-root="imp-js" data-reveal-state="imp-in" data-reveal-margin="0px 0px -8% 0px" data-reveal-threshold=".06" data-reveal-stagger="3x70">
+<div class="imported-page ts-app" data-reveal="imp-rv" data-reveal-root="imp-js" data-reveal-state="imp-in" data-reveal-margin="0px 0px -8% 0px" data-reveal-threshold=".06" data-reveal-stagger="3x70">
 <style>
 .imp-fx{margin:0;max-width:100%}
 .imp-fx a{display:block;border-radius:inherit}
@@ -51,23 +43,20 @@ scripts:
 .imp-s3-partb .imp-lead{margin-top:0}
 .imp-s6-fig{max-width:960px;margin:40px auto 0}
 </style>
-<header class="imp-nav" id="nav"><div class="imp-nav-in">
-<a class="imp-brand" href="#top"><span class="imp-brand-mark"><img src="https://res.cloudinary.com/du42kbmmn/image/upload/f_auto,q_auto,w_140/v1793101300/Smart_Forms_Surveys_Tr_cln7sv.png" alt="Smart Forms &amp; Surveys logo" width="140" height="140" fetchpriority="high" decoding="async"></span>
-<span><b>Smart Forms</b><small>by TwinStack</small></span></a>
-<nav class="imp-nav-mid"><a class="imp-pill imp-home" href="/">Twinstack</a><a class="imp-pill" href="/pricing.html">Pricing</a><div class="imp-ts-dd"><a class="imp-pill" href="/services.html" aria-haspopup="true">Products &amp; Services<svg class="imp-ts-dd-car" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></a><div class="imp-ts-dd-menu"><a href="/products.html" aria-current="page">Products<small>Free native AppExchange apps</small></a><a href="/services.html">Services<small>Consulting, nonprofits, Tableau and more</small></a><a href="/#pdo-journey">Expertise<small>Our path from strategy to AppExchange</small></a></div></div><a class="imp-pill" href="/case-studies.html">Case Studies</a><a class="imp-pill" href="/blog.html">Blog</a><a class="imp-pill" href="/cost-estimator.html">Cost Estimator</a><a class="imp-pill" href="#faq">FAQ</a></nav>
-<a class="imp-nav-cta" href="https://appexchange.salesforce.com/appxListingDetail?listingId=852a8a41-e28c-4dac-a90a-9c8a16a1054d" target="_blank" rel="noopener">Install free</a></div></header>
+
 <section class="imp-hero" id="top"><div class="imp-wrap imp-hero-grid"><div>
-<img width="320" height="320" class="imp-hero-logo" src="https://res.cloudinary.com/du42kbmmn/image/upload/f_auto,q_auto,w_320/v1793101300/Smart_Forms_Surveys_Tr_cln7sv.png" alt="Smart Forms &amp; Surveys logo" fetchpriority="high" decoding="async">
-<span class="imp-badge"><span class="imp-dot"></span>New on AppExchange · Security reviewed · Free</span>
-<h1>Build Salesforce web forms and surveys. <span class="imp-hl">100% native</span>, free to use.</h1>
-<p class="imp-sub">Smart Forms &amp; Surveys lets Salesforce admins build public web forms and surveys by ticking fields in a no-code builder, publish them on a Salesforce Site, and turn every submission into a new or updated record in your org. No code, no external callouts and no third-party servers.</p>
-<div class="imp-cta-row"><a class="imp-btn imp-btn-p" href="https://appexchange.salesforce.com/appxListingDetail?listingId=852a8a41-e28c-4dac-a90a-9c8a16a1054d" target="_blank" rel="noopener">Get it on AppExchange</a>
-<a class="imp-btn imp-btn-s" href="#how">How it works</a></div>
-<div class="imp-stats"><div class="imp-st"><b>$0</b><span>Never requires payment</span></div><div class="imp-st"><b>Any object</b><span>Standard or custom</span></div><div class="imp-st"><b>Zero</b><span>External callouts</span></div></div></div>
+<div class="app-name"><img width="48" height="48" src="/assets/img/showcase/app-smart-forms-surveys.png" alt="">Smart Forms &amp; Surveys</div>
+<h1>Turn forms into Salesforce records.</h1>
+<p class="imp-sub">Build forms and surveys from Salesforce fields. Publish on a Salesforce Site and let each response create or update a record.</p>
+<div class="imp-cta-row">
+  <a class="imp-btn imp-btn-p" href="https://appexchange.salesforce.com/appxListingDetail?listingId=852a8a41-e28c-4dac-a90a-9c8a16a1054d" target="_blank" rel="noopener">Free on AppExchange <svg aria-hidden="true" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+  <a class="imp-btn imp-btn-s" href="#how">How it works</a>
+</div>
+</div>
 <div class="imp-stage">
 <figure class="imp-fx"><div class="imp-fig imp-fig-wide"><div class="imp-fig-body"><a href="/assets/img/uploads/sf-01-hero-form-to-record.png" target="_blank" rel="noopener"><img width="1500" height="1000" src="/assets/img/uploads/sf-01-hero-form-to-record.png" alt="Public web form on a Salesforce Site beside the Lead record its submission created" loading="eager" fetchpriority="high" decoding="async"></a></div></div>
 <figcaption>A public form on a Salesforce Site, and the Lead record its submission creates in your org.</figcaption></figure></div></div></section>
-<div class="imp-strip"><div class="imp-strip-in"><span class="imp-si"><i></i>No code</span><span class="imp-si"><i></i>100% native</span><span class="imp-si"><i></i>No external callouts</span><span class="imp-si"><i></i>No OAuth tokens</span><span class="imp-si"><i></i>Public forms on Salesforce Sites</span><span class="imp-si"><i></i>Any standard or custom object</span><span class="imp-si"><i></i>Least-privilege guest access</span><span class="imp-si"><i></i>No login for visitors</span><span class="imp-si"><i></i>Conditional questions</span><span class="imp-si"><i></i>Free</span><span class="imp-si"><i></i>No code</span><span class="imp-si"><i></i>100% native</span><span class="imp-si"><i></i>No external callouts</span><span class="imp-si"><i></i>No OAuth tokens</span><span class="imp-si"><i></i>Public forms on Salesforce Sites</span><span class="imp-si"><i></i>Any standard or custom object</span><span class="imp-si"><i></i>Least-privilege guest access</span><span class="imp-si"><i></i>No login for visitors</span><span class="imp-si"><i></i>Conditional questions</span><span class="imp-si"><i></i>Free</span></div></div>
+<nav class="app-sections" aria-label="Product sections"><div class="imp-wrap"><a href="#what">Overview</a><a href="#how">Setup</a><a href="#features">Features</a><a href="#security">Security</a><a href="#faq">FAQ</a><a href="#blog">Guides</a></div></nav>
 <section style="background:#FDF1EF"><div class="imp-wrap"><div class="imp-sec-head imp-rv"><div class="imp-idx"><b>01</b> The problem</div>
 <h2>Collecting data from outside Salesforce should not need another tool.</h2><p class="imp-lead">Registrations, applications, feedback and enquiries all start with someone outside your org filling in a form. Getting those answers into the right Salesforce record is where most teams end up compromising.</p></div>
 <div class="imp-g3"><div class="imp-card imp-rv"><div class="imp-xm">&#10005;</div><h3 class="imp-h4s">Web-to-Lead and Web-to-Case</h3><p>Free and built in, but limited to Leads or Cases, with basic generated HTML and no builder for surveys or multi-step forms.</p></div><div class="imp-card imp-rv"><div class="imp-xm">&#10005;</div><h3 class="imp-h4s">Third-party form builders</h3><p>Polished builders, but usually paid, and every submission passes through the vendor's servers before it reaches Salesforce.</p></div><div class="imp-card imp-rv"><div class="imp-xm">&#10005;</div><h3 class="imp-h4s">Custom-coded forms</h3><p>A developer builds a Visualforce or Lightning page for each form, and every new question becomes another change request.</p></div></div><p class="imp-pull imp-rv">The result is forms that are hard to change, data that travels further than it needs to, and answers that still have to be copied into the record where they belong.</p></div></section>
@@ -142,12 +131,7 @@ scripts:
 </style><div class="imp-wrap"><div class="imp-sec-head imp-rv"><div class="imp-idx"><b>12</b> Related reading</div>
 <h2>More on forms and Salesforce.</h2><p class="imp-lead">Guides from our team on getting form data into Salesforce the right way.</p></div>
 <div class="imp-sfs-grid"><article class="imp-sfs imp-rv"><a class="imp-sfs-media" href="/products/smart-forms-surveys/blogs/native-salesforce-forms.html" tabindex="-1" aria-hidden="true"><img width="1200" height="800" src="/assets/img/uploads/sfs-blog1-hero.png" alt="Native Salesforce forms built and hosted inside your org" loading="lazy" decoding="async"><span class="imp-sfs-pill">Smart Forms and Surveys</span></a><div class="imp-sfs-body"><h3 class="imp-sfs-title"><a href="/products/smart-forms-surveys/blogs/native-salesforce-forms.html">Native Salesforce forms: why the form should live in your org</a></h3><p class="imp-sfs-ex">How forms built and hosted inside Salesforce compare with Web-to-Lead and third-party form builders.</p><a class="imp-sfs-more" href="/products/smart-forms-surveys/blogs/native-salesforce-forms.html">Read More &rarr;</a></div></article><article class="imp-sfs imp-rv"><a class="imp-sfs-media" href="/products/smart-forms-surveys/blogs/build-public-salesforce-form.html" tabindex="-1" aria-hidden="true"><img width="1200" height="800" src="/assets/img/uploads/sfs-blog2-hero.png" alt="Building a public form on a Salesforce Site" loading="lazy" decoding="async"><span class="imp-sfs-pill">Smart Forms and Surveys</span></a><div class="imp-sfs-body"><h3 class="imp-sfs-title"><a href="/products/smart-forms-surveys/blogs/build-public-salesforce-form.html">How to build a public Salesforce form</a></h3><p class="imp-sfs-ex">From choosing the object to sharing the public link, a step-by-step guide to your first form on a Salesforce Site.</p><a class="imp-sfs-more" href="/products/smart-forms-surveys/blogs/build-public-salesforce-form.html">Read More &rarr;</a></div></article><article class="imp-sfs imp-rv"><a class="imp-sfs-media" href="/products/smart-forms-surveys/blogs/secure-public-salesforce-forms.html" tabindex="-1" aria-hidden="true"><img width="1200" height="800" src="/assets/img/uploads/sfs-blog3-hero.png" alt="Keeping public Salesforce forms secure" loading="lazy" decoding="async"><span class="imp-sfs-pill">Smart Forms and Surveys</span></a><div class="imp-sfs-body"><h3 class="imp-sfs-title"><a href="/products/smart-forms-surveys/blogs/secure-public-salesforce-forms.html">How to keep public Salesforce forms secure</a></h3><p class="imp-sfs-ex">Guest access, least-privilege permission sets and field-level security for forms anyone can open.</p><a class="imp-sfs-more" href="/products/smart-forms-surveys/blogs/secure-public-salesforce-forms.html">Read More &rarr;</a></div></article></div><div class="imp-ts-more-posts" style="display:flex;justify-content:center;margin-top:2.25rem"><a class="imp-btn imp-btn-s" href="/blog.html?filter=smart-forms-surveys">View all Smart Forms &amp; Surveys articles &rarr;</a></div></div></section>
-<footer><div class="imp-wrap imp-ft"><div class="imp-ft-l">
-<img width="96" height="96" src="https://res.cloudinary.com/du42kbmmn/image/upload/f_auto,q_auto,w_96/v1793101300/Smart_Forms_Surveys_Tr_cln7sv.png" alt="Smart Forms &amp; Surveys logo" loading="lazy" decoding="async">
-<span>Smart Forms &amp; Surveys by TwinStack Solutions</span></div>
-<div class="imp-ft-links"><a href="https://twinstack.net">Twinstack</a><a href="/about.html">About</a><a href="/blog.html">Blogs</a><a href="https://twinstack.net/case-studies">Case Studies</a><a href="/pricing.html">Pricing</a><a href="/contact.html">Contact</a><a href="/privacy-policy.html">Privacy Policy</a>
-<a href="/trust-center.html">Trust Center</a>
-</div><span class="imp-ft-c">&copy; 2026 TwinStack Solutions</span></div></footer>
+
 </div>
 
-<script type="application/ld+json" id="ts-schema">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Smart Forms & Surveys","alternateName":"Smart Forms & Surveys (native)","description":"Smart Forms & Surveys is a free, native Salesforce app for building public web forms and surveys on Salesforce Sites. Each submission creates or updates a record in your org, with no external callouts or third-party servers.","applicationCategory":"BusinessApplication","operatingSystem":"Salesforce","url":"https://twinstack.net/products/smart-forms-surveys/","installUrl":"https://appexchange.salesforce.com/appxListingDetail?listingId=852a8a41-e28c-4dac-a90a-9c8a16a1054d","image":"https://res.cloudinary.com/du42kbmmn/image/upload/f_auto,q_auto,w_320/v1793101300/Smart_Forms_Surveys_Tr_cln7sv.png","softwareVersion":"0.4.0","datePublished":"2026-10-26","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://twinstack.net/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://twinstack.net/products"},{"@type":"ListItem","position":3,"name":"Smart Forms & Surveys","item":"https://twinstack.net/products/smart-forms-surveys/"}]}]}</script>
+<script type="application/ld+json" id="ts-schema">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Smart Forms & Surveys","alternateName":"Smart Forms & Surveys (native)","description":"Smart Forms & Surveys is a free, native Salesforce app for building public web forms and surveys on Salesforce Sites. Each submission creates or updates a record in your org, with no external callouts or third-party servers.","applicationCategory":"BusinessApplication","operatingSystem":"Salesforce","url":"https://twinstack.net/products/smart-forms-surveys/","installUrl":"https://appexchange.salesforce.com/appxListingDetail?listingId=852a8a41-e28c-4dac-a90a-9c8a16a1054d","image":"https://twinstack.net/assets/img/showcase/app-smart-forms-surveys.png","softwareVersion":"0.4.0","datePublished":"2026-10-26","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://twinstack.net/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://twinstack.net/products"},{"@type":"ListItem","position":3,"name":"Smart Forms & Surveys","item":"https://twinstack.net/products/smart-forms-surveys/"}]}]}</script>

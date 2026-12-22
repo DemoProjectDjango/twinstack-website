@@ -1,4 +1,4 @@
-/* Corporate pages share one masthead and footer. Individual apps keep their own navigation. */
+/* Corporate and product pages share one masthead and footer. */
 :root {
   --ts-ink: #111821;
   --ts-blue: #0066d4;

@@ -1,5 +1,6 @@
 ---
 title: "Why Did a Salesforce Form Submission Fail? Reading the Submissions Log"
+author: TwinStack Team
 slug: blog-why-salesforce-form-submission-failed
 url: /products/smart-forms-surveys/blogs/why-salesforce-form-submission-failed.html
 order: 50

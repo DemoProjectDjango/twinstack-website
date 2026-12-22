@@ -1,5 +1,6 @@
 ---
 title: How to Build a Public Salesforce Form in Five Steps (No Code)
+author: TwinStack Team
 slug: blog-build-public-salesforce-form
 url: /products/smart-forms-surveys/blogs/build-public-salesforce-form.html
 order: 50
@@ -32,7 +33,7 @@ tags:
 
 <section class="bg-white">
   <div class="mx-auto max-w-3xl px-5 pt-14 sm:px-8 md:pt-20">
-    <p class="border-l-4 border-teal-500 pl-5 text-lg leading-relaxed text-slate-700 sm:text-xl">You don’t need a developer, a connector or a third-party subscription to put a form on the web and have the answers land in Salesforce. Here is the whole process with Smart Forms &amp; Surveys, from first-time setup to the first submission.</p>
+    <p class="border-l-4 border-teal-500 pl-5 text-lg leading-relaxed text-slate-700 sm:text-xl">You don’t need a developer, a connector or a third-party subscription to put a form on the web and have the answers land in Salesforce. Here is the whole process with <a href="/products/smart-forms-surveys/" class="font-medium underline underline-offset-4">Smart Forms &amp; Surveys</a>, from first-time setup to the first submission.</p>
   </div>
 </section>
 

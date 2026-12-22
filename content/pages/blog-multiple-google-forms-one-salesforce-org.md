@@ -1,5 +1,6 @@
 ---
 title: "Several Google Forms, One Salesforce Org: Keeping Responses Apart"
+author: TwinStack Team
 slug: blog-multiple-google-forms-one-salesforce-org
 url: /products/google-form-auto-sync/blogs/multiple-google-forms-one-salesforce-org.html
 order: 50

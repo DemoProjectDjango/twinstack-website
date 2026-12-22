@@ -1,5 +1,6 @@
 ---
 title: "Importing Into a Salesforce Custom Object Without Record IDs"
+author: TwinStack Team
 slug: blog-import-csv-salesforce-custom-object
 url: /products/smart-lookup-data-loader/blogs/import-csv-salesforce-custom-object.html
 order: 50

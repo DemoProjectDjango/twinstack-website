@@ -1,5 +1,6 @@
 ---
 title: "Conditional Questions in Salesforce Forms: Show Fields Only When They Matter"
+author: TwinStack Team
 slug: blog-conditional-questions-salesforce-forms
 url: /products/smart-forms-surveys/blogs/conditional-questions-salesforce-forms.html
 order: 50
@@ -46,7 +47,7 @@ tags:
     <div class="border-l-4 border-brand pl-5 sm:pl-6">
       <p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">If a question only applies to some visitors, such as &ldquo;Which partner referred you?&rdquo;, it should only appear for them. Everyone else gets a shorter form, and your records stay free of answers nobody meant to give.</p>
     </div>
-    <p class="mt-8 text-lg leading-relaxed text-slate-700">Smart Forms &amp; Surveys does this with conditional questions, set up in the Form Builder without code. The follow-up question stays hidden until a visitor gives the answer that makes it relevant.</p>
+    <p class="mt-8 text-lg leading-relaxed text-slate-700"><a href="/products/smart-forms-surveys/" class="font-medium underline underline-offset-4">Smart Forms &amp; Surveys</a> does this with conditional questions, set up in the Form Builder without code. The follow-up question stays hidden until a visitor gives the answer that makes it relevant.</p>
   </div>
 </section>
 

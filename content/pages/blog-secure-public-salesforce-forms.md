@@ -1,5 +1,6 @@
 ---
 title: "Public Salesforce Forms Without the Anxiety: Spam, Uploads and Guest Access"
+author: TwinStack Team
 slug: blog-secure-public-salesforce-forms
 url: /products/smart-forms-surveys/blogs/secure-public-salesforce-forms.html
 order: 50
@@ -46,7 +47,7 @@ tags:
     <div class="border-l-4 border-brand pl-5 sm:pl-6">
       <p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">A public form is, by definition, open to everyone. That is the point, and it is also why admins feel a little nervous the first time they publish one. Bots will find it. Someone will try to upload something odd. The question is what stands between those things and your data.</p>
     </div>
-    <p class="mt-8 text-lg leading-relaxed text-slate-700">Smart Forms &amp; Surveys answers with layers rather than a single lock. Some are on from the start, and some you switch on per form.</p>
+    <p class="mt-8 text-lg leading-relaxed text-slate-700"><a href="/products/smart-forms-surveys/" class="font-medium underline underline-offset-4">Smart Forms &amp; Surveys</a> answers with layers rather than a single lock. Some are on from the start, and some you switch on per form.</p>
   </div>
 </section>
 

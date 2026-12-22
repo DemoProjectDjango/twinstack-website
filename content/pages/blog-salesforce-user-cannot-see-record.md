@@ -1,5 +1,6 @@
 ---
 title: "Why Can’t a Salesforce User See a Record? Check Object, Record and Field Access in Order"
+author: TwinStack Team
 slug: blog-salesforce-user-cannot-see-record
 url: /products/who-sees-what/blogs/salesforce-user-cannot-see-record.html
 order: 50

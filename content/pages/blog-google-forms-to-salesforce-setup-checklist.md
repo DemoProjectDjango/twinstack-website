@@ -1,5 +1,6 @@
 ---
 title: "Google Forms to Salesforce: A Pre-Flight Checklist Before Your First Response"
+author: TwinStack Team
 slug: blog-google-forms-to-salesforce-setup-checklist
 url: /products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html
 order: 50
@@ -32,7 +33,7 @@ tags:
 <section class="bg-white">
   <div class="mx-auto max-w-3xl px-5 py-14 sm:px-8 md:py-20">
     <div class="border-l-4 border-brand pl-5 sm:pl-6"><p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">Most stalled integrations stall for the same reason: someone starts the setup without the right access. A few minutes of checking first saves the back and forth.</p></div>
-    <p class="mt-8 text-lg leading-relaxed text-slate-700">This checklist covers what Google Form Auto Sync needs from you, what to look for after the first test response, and the limits TwinStack publishes for the app.</p>
+    <p class="mt-8 text-lg leading-relaxed text-slate-700">This checklist covers what <a href="/products/google-form-auto-sync/" class="font-medium underline underline-offset-4">Google Form Auto Sync</a> needs from you, what to look for after the first test response, and the limits TwinStack publishes for the app.</p>
   </div>
 </section>
 

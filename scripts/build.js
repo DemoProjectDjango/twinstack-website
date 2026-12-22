@@ -14,6 +14,7 @@ import path from 'node:path';
 import { TemplateEngine, escapeHtml } from './lib/template.js';
 import { basePath, loadSite, paths, outputPathFor, pageScripts, pick, markActive, ROOT } from './lib/content.js';
 import { renderMarkdown, excerpt } from './lib/markdown.js';
+import { feedPosts } from './lib/articles.js';
 import { buildJsonLd } from './lib/schema.js';
 import { pageSeo, seoSettings } from './lib/seo.js';
 import { buildCss } from './lib/css.js';
@@ -393,15 +394,16 @@ function build() {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${languages.multilingual ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : ''}>\n` +
     indexable
       .map((entry) => {
-        const lastmod = entry.updated || entry.date || site.buildTime;
-        const priority = entry.url === '/' ? '1.0' : entry.collection === 'blog' ? '0.6' : '0.8';
-        return `  <url>\n    <loc>${entry.absoluteUrl}</loc>\n    <lastmod>${new Date(lastmod).toISOString().slice(0, 10)}</lastmod>\n    <changefreq>${entry.collection === 'blog' ? 'monthly' : 'weekly'}</changefreq>\n    <priority>${priority}</priority>\n${hreflangLinks(entry)}  </url>`;
+        const modified = entry.updated || entry.article?.updated || entry.article?.date || entry.date;
+        const lastmod = modified ? `    <lastmod>${new Date(modified).toISOString().slice(0, 10)}</lastmod>\n` : '';
+        const priority = entry.url === '/' ? '1.0' : entry.article ? '0.6' : '0.8';
+        return `  <url>\n    <loc>${entry.absoluteUrl}</loc>\n${lastmod}    <changefreq>${entry.article ? 'monthly' : 'weekly'}</changefreq>\n    <priority>${priority}</priority>\n${hreflangLinks(entry)}  </url>`;
       })
       .join('\n') +
     `\n</urlset>\n`;
   write('sitemap.xml', sitemap);
 
-  const posts = (collections.blog || []).slice(0, 25);
+  const posts = feedPosts(indexable);
   const rss =
     `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n` +
     `  <title>${escapeHtml(site.name)} Blog</title>\n  <link>${site.url}</link>\n` +
@@ -410,7 +412,7 @@ function build() {
     posts
       .map(
         (post) =>
-          `  <item>\n    <title>${escapeHtml(post.title)}</title>\n    <link>${post.absoluteUrl}</link>\n    <guid isPermaLink="true">${post.absoluteUrl}</guid>\n    <pubDate>${new Date(post.date || site.buildTime).toUTCString()}</pubDate>\n    <description>${escapeHtml(post.excerpt)}</description>\n  </item>`,
+          `  <item>\n    <title>${escapeHtml(post.article.headline || post.title)}</title>\n    <link>${escapeHtml(post.absoluteUrl)}</link>\n    <guid isPermaLink="true">${escapeHtml(post.absoluteUrl)}</guid>\n    <pubDate>${new Date(post.article.date).toUTCString()}</pubDate>\n    <description>${escapeHtml(post.description || post.excerpt)}</description>\n  </item>`,
       )
       .join('\n') +
     `\n</channel>\n</rss>\n`;

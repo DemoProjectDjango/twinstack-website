@@ -1,5 +1,6 @@
 ---
 title: "Salesforce Import Permissions: What Your User Needs Before a CSV Import"
+author: TwinStack Team
 slug: blog-salesforce-import-permissions
 url: /products/smart-lookup-data-loader/blogs/salesforce-import-permissions.html
 order: 50

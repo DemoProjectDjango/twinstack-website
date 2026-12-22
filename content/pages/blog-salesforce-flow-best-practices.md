@@ -1,5 +1,8 @@
 ---
 title: "Salesforce Flow Best Practices: 12 Rules for Admins"
+author: TwinStack Team
+ogImage: "https://res.cloudinary.com/du42kbmmn/image/upload/v1795172080/1_romo4b.png"
+ogImageAlt: "Cover graphic for Salesforce Flow Best Practices, 12 rules for admins, showing a Flow that runs Get Records once, loops through each record to add it to a collection, then runs Update Records once for one query and one update"
 slug: blog-salesforce-flow-best-practices
 url: /blog/salesforce-flow-best-practices.html
 order: 50

@@ -1,0 +1,91 @@
+/* Keep each product's own screenshots and walkthroughs inside a shared layout. */
+.ts-app.imported-page {
+  --disp: var(--ts-face);
+  --sans: var(--ts-face);
+  --ink: var(--ts-ink);
+  --ink2: var(--ts-muted);
+  --ink3: #566274;
+  padding-top: var(--ts-bar);
+  color: var(--ink);
+  font-family: var(--sans);
+  overflow-wrap: anywhere;
+}
+.ts-app > section { scroll-margin-top: var(--ts-bar); padding-block: clamp(3.5rem,7vw,7rem); }
+.ts-app > section[style*="background"]:not(.imp-band) { background: white !important; }
+.ts-app > section[style*="background"]:nth-of-type(even):not(.imp-band) { background: var(--ts-soft) !important; }
+.ts-app .imp-wrap { width: min(86%,76rem); max-width: none; margin-inline: auto; padding-inline: 0; }
+.ts-app .imp-hero {
+  background: radial-gradient(ellipse at 80% 45%,#d6eaff,transparent 54%),linear-gradient(110deg,#f7fbff,#ecf5ff);
+  padding: clamp(4rem,7.6vw,8rem) 0;
+}
+.ts-app .imp-hero::before { display: none; }
+.ts-app .imp-hero-grid { grid-template-columns: 1fr 1fr; gap: 6%; }
+.ts-app .imp-hero-grid > * { min-width: 0; }
+.ts-app .app-name, .ts-app .imp-cta-row, .ts-app .app-sections div { display: flex; align-items: center; }
+.ts-app .app-name { gap: .75rem; font-weight: 600; letter-spacing: -.03em; font-size: 1.18rem; margin-bottom: 1.55rem; }
+.ts-app .app-name img { width: 2.85rem; height: 2.85rem; object-fit: contain; }
+.ts-app .imp-hero h1 { font-size: clamp(2.8rem,4.8vw,4.65rem); line-height: 1.02; font-weight: 630; letter-spacing: -.065em; max-width: none; text-wrap: balance; }
+.ts-app .imp-hero .imp-sub { margin-top: 1.5rem; line-height: 1.53; font-size: clamp(1.06rem,1.4vw,1.3rem); max-width: 43ch; }
+.ts-app .imp-cta-row { gap: 1.5rem; margin-top: 2rem; flex-wrap: wrap; }
+.ts-app .imp-btn { border-radius: 3rem; font-size: .99rem; font-weight: 540; padding: .95rem 1.5rem; line-height: 1.25; box-shadow: none; }
+.ts-app .imp-hero .imp-btn-p { background: var(--ts-blue); color: white; }
+.ts-app .imp-hero .imp-btn-p svg { width: 1em; height: 1em; }
+.ts-app .imp-hero .imp-btn-p:hover { background: #0059bd; }
+.ts-app .imp-hero .imp-btn-s { background: transparent; color: #005bbd; border: none; padding-inline: 0; }
+.ts-app .imp-hero .imp-btn-s:hover, .ts-app .app-sections a:hover { text-decoration: underline; text-underline-offset: .25em; }
+.ts-app .imp-stage > :is(.imp-pipe,.imp-expl,.app-sample), .ts-app .imp-hero .imp-fig {
+  box-shadow: 0 1.6rem 3.8rem -1.6rem #27558752, 0 0 0 1px #162f5010;
+  border: 0; border-radius: 1.3rem; background: white;
+}
+.ts-app .imp-hero .imp-fig-body { background: white; padding: 0; }
+.ts-app .imp-hero figcaption { text-align: center; font-size: .86rem; margin: 1.2rem auto 0; max-width: 52ch; }
+.ts-app .app-sections { border-block: 1px solid var(--ts-line); }
+.ts-app .app-sections div { flex-wrap: wrap; gap: 0 clamp(1.2rem,4vw,4rem); justify-content: center; padding-block: .6rem; }
+.ts-app .app-sections a { font: 510 .95rem/1.4 var(--sans); padding-block: .8rem; color: var(--ink); text-decoration: none; }
+.ts-app :is(a,button,summary,input):focus-visible { outline: .18rem solid #086acf; outline-offset: .22rem; }
+.ts-app .imp-sec-head { max-width: 49rem; margin-bottom: 2.55rem; }
+.ts-app .imp-sec-head h2 { font-size: clamp(2rem,3.4vw,3.35rem); font-weight: 620; line-height: 1.09; letter-spacing: -.05em; text-wrap: balance; }
+.ts-app .imp-idx { font: 540 .94rem/1.35 var(--sans); text-transform: none; letter-spacing: -.01em; color: var(--ts-blue); }
+.ts-app .imp-idx::after, .ts-app .imp-idx b { display: none; }
+.ts-app .imp-band .imp-idx { color: #9ccbff; }
+.ts-app .imp-card { border-radius: 1.3rem; }
+.ts-app .app-sample { padding: clamp(1.3rem,3vw,2.5rem); line-height: 1.45; }
+.ts-app .sample-source, .ts-app .sample-record div { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+.ts-app .sample-source { color: #6635b3; font-weight: 620; }
+.ts-app .app-sample span { color: var(--ink2); font-size: .86rem; font-weight: 430; }
+.ts-app .app-sample p { font-size: clamp(1.35rem,2vw,1.9rem); font-weight: 560; margin: 1.6rem 0 .35rem; color: var(--ink); letter-spacing: -.04em; }
+.ts-app .app-sample fieldset { border: 0; padding: 0; min-width: 0; }
+.ts-app .app-sample legend { font-size: .94rem; color: var(--ink2); padding: 0; }
+.ts-app .app-sample label { display: inline-flex; align-items: center; cursor: pointer; gap: .55rem; min-height: 2.85rem; margin: .6rem 1rem 0 0; }
+.ts-app .app-sample input { accent-color: #6635b3; width: 1.1rem; height: 1.1rem; }
+.ts-app .sample-record { padding: 1.25rem; background: #eef6ff; border-radius: 1rem; margin-top: 1.35rem; }
+.ts-app .sample-record b { color: #005eb8; margin-right: .7rem; }
+.ts-app .sample-record div { padding-top: .9rem; border-top: 1px solid #cedff0; margin-top: .8rem; }
+.ts-app .sample-record output { font-weight: 600; }
+.ts-app .app-screens { margin-top: 2rem; }
+.ts-app .app-screens summary { cursor: pointer; color: #005bbd; font-weight: 550; }
+.ts-app .app-screens .imp-stage { max-width: 38rem; margin: 2rem auto 0; }
+@media (max-width: 64rem) {
+  .ts-app .imp-wrap { width: 90%; }
+  .ts-app .imp-hero-grid { grid-template-columns: 1fr; gap: 3rem; max-width: 39rem; }
+  .ts-app .imp-hero { padding-block: 3.25rem 4rem; }
+  .ts-app .imp-hero h1 { font-size: clamp(2.6rem,7.7vw,3.85rem); }
+  .ts-app .app-sections div { gap: 0 1.4rem; }
+}
+@media (max-width: 33rem) {
+  .ts-app .imp-hero { padding-block: 2.4rem 3.2rem; }
+  .ts-app .app-name { font-size: 1.08rem; margin-bottom: 1.15rem; }
+  .ts-app .imp-hero .imp-sub { margin-top: 1rem; }
+  .ts-app .imp-hero .imp-cta-row { gap: .35rem .85rem; margin-top: 1.4rem; }
+  .ts-app .imp-hero .imp-btn { font-size: .87rem; }
+  .ts-app .imp-hero .imp-btn-p { padding-inline: .82rem; }
+  .ts-app .imp-stage { max-width: 100%; }
+  .ts-app .imp-pl { grid-template-columns: 1fr 1rem 1.26fr; gap: .25rem; padding: .75rem .55rem; font-size: .7rem; }
+  .ts-app .imp-ex, .ts-app .imp-pipe-h { flex-wrap: wrap; gap: .4rem; }
+  .ts-app .imp-pipe, .ts-app .imp-expl-b { padding: 1rem; }
+  .ts-app .app-sample label { margin-right: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ts-app *, .ts-app *::before, .ts-app *::after { animation: none !important; transition: none !important; }
+  .ts-app .imp-rv { opacity: 1 !important; transform: none !important; }
+}
