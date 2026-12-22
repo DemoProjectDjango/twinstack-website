@@ -1,8 +1,8 @@
 ---
 title: "Unreached Students: Find Engagement Gaps with Tableau"
 description: "A Tableau dashboard that turns \"who have we not reached?\" into a named list. How to define reached, count students not rows, and where Salesforce reports fit."
-metaTitle: "Unreached Students: Find Engagement Gaps with Tableau"
-metaDescription: "A Tableau dashboard that turns \"who have we not reached?\" into a named list. How to define reached, count students not rows, and where Salesforce reports fit."
+metaTitle: "Tableau dashboard for finding unreached students"
+metaDescription: "Learn how to build a Tableau dashboard that counts individual students, defines engagement and shows who still needs follow-up."
 focusKeyword: unreached students dashboard
 slug: blog-tableau-unreached-students-dashboard
 url: /blog/tableau-unreached-students-dashboard.html

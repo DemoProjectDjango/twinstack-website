@@ -8,17 +8,23 @@
   var nav = document.getElementById('primary-nav');
 
   if (toggle && nav) {
+    nav.setAttribute('data-ready', 'true');
+    document.addEventListener('click', function (event) {
+      if (nav.dataset.open === 'true' && !toggle.contains(event.target)) toggle.click();
+    });
     toggle.addEventListener('click', function () {
       var open = nav.getAttribute('data-open') === 'true';
       nav.setAttribute('data-open', String(!open));
       toggle.setAttribute('aria-expanded', String(!open));
       toggle.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+      if (!open) nav.querySelector('a')?.focus();
     });
 
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && nav.getAttribute('data-open') === 'true') {
         nav.setAttribute('data-open', 'false');
         toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open menu');
         toggle.focus();
       }
     });

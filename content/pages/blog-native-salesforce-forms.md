@@ -5,7 +5,7 @@ url: /products/smart-forms-surveys/blogs/native-salesforce-forms.html
 order: 50
 description: Form tools plus connectors add hops between visitors and your CRM. See how Smart Forms & Surveys creates Salesforce records directly from public forms.
 date: 2026-11-11
-metaTitle: Why Native Salesforce Forms Beat a Form Tool Plus a Connector | Smart Forms & Surveys
+metaTitle: "Native Salesforce forms or an external connector?"
 metaDescription: Form tools plus connectors add hops between visitors and your CRM. See how Smart Forms & Surveys creates Salesforce records directly from public forms.
 ogImage: /assets/img/uploads/sfs-blog1-hero.png
 image: /assets/img/uploads/sfs-blog1-hero.png

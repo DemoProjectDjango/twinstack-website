@@ -1,7 +1,7 @@
 ---
 title: "Academic Partnering in Tableau: Track Reach by School Year"
 description: "Why counting activities misleads, and how a Tableau dashboard tracks academic partnering reach across school-year windows, using a stable denominator."
-metaTitle: "Academic Partnering in Tableau: Track Reach by School Year"
+metaTitle: "Academic partnering dashboard in Tableau"
 metaDescription: "Why counting activities misleads, and how a Tableau dashboard tracks academic partnering reach across school-year windows, using a stable denominator."
 focusKeyword: academic partnering dashboard
 slug: blog-tableau-academic-partnering-dashboard

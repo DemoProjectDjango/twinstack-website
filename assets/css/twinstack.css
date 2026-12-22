@@ -1,0 +1,105 @@
+/* Corporate pages share one masthead and footer. Individual apps keep their own navigation. */
+:root {
+  --ts-ink: #111821;
+  --ts-blue: #0066d4;
+  --ts-soft: #f5f6f8;
+  --ts-muted: #495665;
+  --ts-line: #dce1e7;
+  --ts-face: Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --ts-bar: 4.6rem;
+}
+.ts-wrap { width: min(86%, 76rem); margin-inline: auto; }
+.ts-bar, .ts-foot, .ts-home { font-family: var(--ts-face); color: var(--ts-ink); letter-spacing: -.016em; }
+.ts-bar {
+  position: fixed; inset: 0 0 auto; z-index: 90;
+  background: rgba(255,255,255,.94); backdrop-filter: saturate(160%) blur(20px);
+  box-shadow: 0 1px 0 rgb(22 47 82 / 6%);
+}
+.ts-bar-inner, .ts-mark, #primary-nav, .ts-contact, .ts-legal { display: flex; align-items: center; }
+.ts-bar-inner { min-height: var(--ts-bar); justify-content: space-between; gap: 1rem; }
+.ts-mark { gap: .45rem; color: #171c30; font-size: 1.3rem; letter-spacing: -.045em; font-weight: 680; line-height: 1; width: max-content; }
+.ts-mark img { width: 2.75rem; margin-left: -.27rem; height: auto; }
+.ts-mark small { display: block; font-size: .59rem; text-transform: uppercase; letter-spacing: .285em; font-weight: 580; margin: .21rem 0 0 .08rem; }
+#primary-nav { gap: clamp(1.2rem, 2.13vw, 2.25rem); font-size: .91rem; font-weight: 490; white-space: nowrap; }
+#primary-nav a { padding-block: .8rem; }
+.ts-bar a, .ts-foot a { transition: color .18s, background .18s; }
+#primary-nav a:hover, #primary-nav [aria-current], .ts-foot a:hover { color: var(--ts-blue); }
+.ts-contact { gap: .43rem; font-size: .9rem; line-height: 1; padding: .81rem 1.2rem; background: var(--ts-ink); color: white; font-weight: 520; border-radius: 2rem; }
+.ts-contact svg { width: .92em; height: .92em; }
+.ts-contact:hover { background: var(--ts-blue); }
+.ts-bar button { display: none; }
+.ts-foot { background: var(--ts-soft); font-size: .91rem; color: var(--ts-muted); }
+.ts-columns { display: grid; grid-template-columns: 1.35fr 1fr 1.25fr 1fr; gap: 2rem; padding-block: clamp(3rem,6vw,5rem); }
+.ts-columns > div { display: flex; align-items: flex-start; flex-direction: column; gap: .72rem; }
+.ts-columns .ts-mark { margin-bottom: .85rem; }
+.ts-foot h2 { font-size: .97rem; font-weight: 620; color: var(--ts-ink); margin-bottom: .4rem; }
+.ts-legal { border-top: 1px solid var(--ts-line); padding-block: 1.5rem; gap: 1.35rem; font-size: .84rem; flex-wrap: wrap; }
+.ts-legal span { margin-right: auto; }
+@media (max-width: 64rem) {
+  .ts-wrap { width: 90%; }
+  #primary-nav { gap: 1.14rem; font-size: .85rem; }
+}
+@media (max-width: 60rem) {
+  :root { --ts-bar: 4rem; }
+  .ts-bar-inner { flex-wrap: wrap; gap: .6rem; }
+  .ts-mark { font-size: 1.1rem; gap: .25rem; }
+  .ts-mark img { width: 2.3rem; }
+  .ts-mark small { font-size: .48rem; }
+  .ts-contact { margin-left: auto; font-size: .82rem; padding: .72rem .92rem; }
+  .ts-bar [data-ready] ~ button { display: grid; place-content: center; gap: .37rem; height: 2.75rem; width: 2.75rem; margin-right: -.55rem; cursor: pointer; }
+  .ts-bar button span { width: 1.3rem; height: 2px; background: currentColor; transition: transform .2s; }
+  .ts-bar button[aria-expanded=true] span:first-child { transform: translateY(calc(.185rem + 1px)) rotate(45deg); }
+  .ts-bar button[aria-expanded=true] span:last-child { transform: translateY(calc(-.185rem - 1px)) rotate(-45deg); }
+  #primary-nav { order: 3; width: 100%; flex-wrap: wrap; justify-content: space-between; gap: .4rem; }
+  #primary-nav[data-ready] { position: absolute; inset: 100% 0 auto; display: grid; grid-template-columns: 1fr; background: white; font-size: 1.35rem; padding: 1rem 5% 2rem; max-height: calc(100dvh - var(--ts-bar)); overflow-y: auto; box-shadow: 0 18px 26px #13284912; }
+  #primary-nav[data-ready] a { border-bottom: 1px solid var(--ts-line); }
+  #primary-nav[data-ready][data-open=false] { display: none; }
+  .ts-columns { grid-template-columns: 1fr 1fr; gap: 2rem 1rem; overflow-wrap: anywhere; }
+  .ts-legal span { width: 100%; }
+}
+@media (max-width: 38rem) {
+  .ts-columns { font-size: .84rem; }
+  .ts-columns > div:first-child, .ts-columns > div:last-child { grid-column: 1/-1; }
+}
+/* Shared section openings on the catalogue, work, company and journal pages. */
+#main .imported-page header.imp-pt-40 {
+  background: linear-gradient(130deg,#f9fbfd,#e8f3ff);
+  padding: calc(var(--ts-bar) + clamp(3.5rem,6vw,6rem)) 0 clamp(3rem,5vw,5.5rem);
+  font-family: var(--ts-face);
+}
+#main .imported-page header.imp-pt-40 > .imp-absolute { display: none; }
+#main .imported-page header.imp-pt-40 h1 {
+  color: var(--ts-ink); letter-spacing: -.049em; font-weight: 625;
+  font-size: clamp(2.38rem,5.4vw,5.1rem); line-height: 1.06; text-wrap: balance; margin-bottom: 1.25rem;
+}
+#main .imported-page header.imp-pt-40 h1 span { color: var(--ts-blue); background: none; -webkit-text-fill-color: currentColor; }
+#main .imported-page header.imp-pt-40 p { color: var(--ts-muted); line-height: 1.5; text-wrap: balance; }
+#main .imported-page header.imp-pt-40 > div > span.imp-inline-block {
+  color: var(--ts-blue); background: transparent; border: none; padding: 0; font-size: .83rem;
+  letter-spacing: .075em; font-weight: 620; text-transform: uppercase; margin-bottom: 1rem;
+}
+#main .imported-page header.imp-pt-40 + section.imp-bg-slate-50 { background: #fff; }
+#main .imported-page header.imp-pt-40 + section article { box-shadow: none; border-radius: 1.3rem; border: 1px solid #e3e7ec; }
+#main .imported-page header.imp-pt-40 + section article:hover { box-shadow: 0 10px 35px #153c6610; }
+#main .imported-page :is(h1,h2,h3) { text-wrap: balance; }
+#main .imported-page :is(h1,h2) { letter-spacing: -.043em; font-family: var(--ts-face); }
+#main .imported-page :is(h3,h4) { letter-spacing: -.025em; font-family: var(--ts-face); }
+/* Both consent choices stay equally accessible on small screens. */
+#tscc.tscc { background: #fff; color: #344254; border: 1px solid #d7e0e8; border-radius: 1.2rem; font: 400 .83rem/1.45 var(--ts-face); box-shadow: 0 6px 32px #102f501c; }
+#tscc.tscc a { color: #005dbf; }
+#tscc.tscc button { color: var(--ts-ink); border-color: #c9d2dc; border-radius: 2rem; }
+#tscc.tscc button.tscc-ok { background: var(--ts-blue); border-color: var(--ts-blue); color: #fff; }
+#tscc.tscc button:hover { border-color: var(--ts-blue); }
+#main .imported-page header.imp-pt-40 .imp-max-w-4xl h1 { font-size: clamp(2rem,4vw,4rem); }
+#main .imported-page header.imp-pt-40 .imp-text-slate-400,
+#main .imported-page header.imp-pt-40 .imp-text-slate-300 { color: #46586c; }
+#main .imported-page header.imp-pt-40 .imp-text-slate-400 a { color: #0055aa; }
+#main .imported-page header.imp-pt-40 .imp-inline-flex.imp-rounded-full { background: transparent; color: var(--ts-blue); border: none; }
+#main .imported-page header.imp-pt-40 .imp-inline-flex.imp-rounded-full > span { display: none; }
+#main .imported-page header.imp-pt-40 .imp-ts-get-app { background: var(--ts-blue); color: #fff; box-shadow: none; }
+@media (max-width: 60rem) {
+  .ts-bar:has(#primary-nav:not([data-ready])) { position: relative; }
+  .ts-bar:has(#primary-nav:not([data-ready])) + main .ts-home { padding-top: 0; }
+}
+/* Imported templates already include the clearance for a fixed masthead. */
+.ts-bar + #main:not(:has(> .imported-page, > .ts-home)) { padding-top: var(--ts-bar); }

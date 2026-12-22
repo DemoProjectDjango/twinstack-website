@@ -2,7 +2,7 @@
 title: "Salesforce Voice on Mobile: Calls on iPhone and Android"
 description: "How we got Salesforce Voice with Amazon Connect working on iPhone and Android for field agents, with cases still created automatically and nothing extra to buy."
 metaTitle: "Salesforce Voice on Mobile: Calls on iPhone and Android"
-metaDescription: "How we got Salesforce Voice with Amazon Connect working on iPhone and Android for field agents, with cases still created automatically and nothing extra to buy."
+metaDescription: "Learn how field agents can use Salesforce Voice with Amazon Connect on iPhone and Android while keeping automatic case creation."
 focusKeyword: Salesforce Voice mobile
 slug: blog-salesforce-voice-mobile-iphone-android
 url: /blog/salesforce-voice-mobile-iphone-android.html

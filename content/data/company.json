@@ -1,4 +1,90 @@
 {
   "_comment": "Shared proof points used across many pages. Change a number here and every page that shows it updates.",
-  "stats": []
+  "stats": [],
+  "showcase": {
+    "clients": [
+      {
+        "name": "Bear Robotics",
+        "logo": "/assets/img/showcase/bear.png"
+      },
+      {
+        "name": "AgVantage",
+        "logo": "/assets/img/showcase/agvantage.png"
+      },
+      {
+        "name": "Travel Raro",
+        "logo": "/assets/img/showcase/raro.png"
+      },
+      {
+        "name": "Flash Funding Mortgage",
+        "logo": "/assets/img/showcase/flash.jpg"
+      },
+      {
+        "name": "Victory Disability",
+        "logo": "/assets/img/showcase/victory.png"
+      },
+      {
+        "name": "Rouxbe Online Culinary",
+        "logo": "/assets/img/showcase/rouxbe.png"
+      }
+    ],
+    "apps": [
+      {
+        "name": "Smart Forms & Surveys",
+        "summary": "Build a public form or survey. Each response creates or updates a Salesforce record.",
+        "url": "/products/smart-forms-surveys/",
+        "logo": "/assets/img/showcase/app-smart-forms-surveys.png"
+      },
+      {
+        "name": "Google Form Auto Sync",
+        "summary": "Send responses from the Google Forms you already use straight into Salesforce.",
+        "url": "/products/google-form-auto-sync/",
+        "logo": "/assets/img/showcase/app-google-form-auto-sync.png"
+      },
+      {
+        "name": "Smart Lookup Data Loader",
+        "summary": "Import a CSV and match related records by name without looking up Salesforce IDs.",
+        "url": "/products/smart-lookup-data-loader/",
+        "logo": "/assets/img/showcase/app-smart-lookup-data-loader.png"
+      },
+      {
+        "name": "Who Sees What",
+        "summary": "See which profile, permission set or sharing rule gives someone access to a record.",
+        "url": "/products/who-sees-what/",
+        "logo": "/assets/img/showcase/app-who-sees-what.png"
+      }
+    ],
+    "services": [
+      {
+        "title": "Implement Salesforce",
+        "description": "Give your sales and service teams one place to work. We configure your Salesforce org, migrate your records and train the people who will use it.",
+        "label": "Salesforce implementation",
+        "url": "/services/salesforce-implementation.html"
+      },
+      {
+        "title": "Manage fundraising and programmes",
+        "description": "Bring donor history, recurring gifts and programme participation together. We work with Nonprofit Cloud and the Nonprofit Success Pack (NPSP).",
+        "label": "Salesforce for nonprofits",
+        "url": "/services/salesforce-nonprofit.html"
+      },
+      {
+        "title": "Connect the tools you use",
+        "description": "Connect Salesforce to your finance, payments and marketing systems. We map the records, build the integration and show your team how to spot sync errors.",
+        "label": "Explore integrations",
+        "url": "/services/salesforce-integrations.html"
+      },
+      {
+        "title": "Migrate your data",
+        "description": "Moving from spreadsheets, HubSpot or another Salesforce org? We clean and match records, run a test import and check the results with your team.",
+        "label": "Plan a migration",
+        "url": "/services/salesforce-data-migration.html"
+      },
+      {
+        "title": "Launch an AppExchange product",
+        "description": "Work with our Salesforce product development team on architecture, Apex and Lightning components, packaging, security review and listing your app.",
+        "label": "AppExchange development",
+        "url": "/services/appexchange-app-development.html"
+      }
+    ]
+  }
 }

@@ -5,7 +5,7 @@ url: /blog/survey-overview-dashboard.html
 order: 51
 description: How a single Survey Overview dashboard gives leaders a clear, honest answer about survey results in about five minutes.
 date: 2026-11-17
-metaTitle: "Survey Overview Dashboard: Read Results in 5 Minutes | TwinStack"
+metaTitle: "Read a survey overview dashboard in five minutes"
 metaDescription: Learn how a scorecard, topic bars and an answer mix on one Survey Overview dashboard turn hundreds of survey answers into a clear, trustworthy headline.
 focusKeyword: survey overview dashboard
 tags:

@@ -5,7 +5,7 @@ url: /products/smart-forms-surveys/blogs/build-public-salesforce-form.html
 order: 50
 date: 2026-11-11
 description: A step-by-step guide to building a public Salesforce form with Smart Forms & Surveys, from first-time setup to your first submission.
-metaTitle: How to Build a Public Salesforce Form in Five Steps (No Code) | Smart Forms & Surveys
+metaTitle: "Build a public Salesforce form in five steps"
 metaDescription: A step-by-step guide to building a public Salesforce form with Smart Forms & Surveys: setup, fields, conditional questions, sharing and reviewing submissions.
 ogImage: /assets/img/uploads/sfs-blog2-hero.png
 image: /assets/img/uploads/sfs-blog2-hero.png

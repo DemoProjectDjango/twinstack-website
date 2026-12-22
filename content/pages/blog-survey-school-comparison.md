@@ -5,7 +5,7 @@ url: /blog/survey-school-comparison.html
 order: 55
 description: A case study of how a family-engagement program used School Comparison and Respondent Profile dashboards to decide which schools need support first.
 date: 2026-11-17
-metaTitle: "Survey School Comparison: Which Schools Need Help First | TwinStack"
+metaTitle: "School survey comparison for fairer decisions"
 metaDescription: See how benchmark gaps, a topic grid and a respondent check helped a program rank eight schools fairly and send support where it matters most.
 focusKeyword: survey school comparison
 tags:

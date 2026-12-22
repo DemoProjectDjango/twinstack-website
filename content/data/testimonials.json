@@ -1,3 +1,16 @@
 {
-  "items": []
+  "items": [
+    {
+      "text": "Saiful was very professional, personable and helped with our needs within our time constraints. I would recommend him for more projects.",
+      "client": "Education"
+    },
+    {
+      "text": "Saiful & Tushar have been great to work with. Can't say enough good things about them. Very happy and want to continue our relationship.",
+      "client": "Financial services"
+    },
+    {
+      "text": "Saiful and his team are amazing! They are my go-to team... always responsive and great at execution. HIGHLY RECOMMEND!",
+      "client": "Healthcare and life sciences"
+    }
+  ]
 }

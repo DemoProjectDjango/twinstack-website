@@ -2,7 +2,7 @@
 title: "Salesforce Voice Partner Telephony: Feature Comparison"
 description: "Compare Salesforce Voice telephony side by side: Amazon Connect, Zoom, NICE, Talkdesk, Five9, RingCX and Twilio, by routing, AI, set-up, support and limits."
 metaTitle: "Salesforce Voice Partner Telephony: Feature Comparison"
-metaDescription: "Compare Salesforce Voice telephony side by side: Amazon Connect, Zoom, NICE, Talkdesk, Five9, RingCX and Twilio, by routing, AI, set-up, support and limits."
+metaDescription: "Compare Amazon Connect, Zoom, NICE, Talkdesk, Five9, RingCX and Twilio for Salesforce Voice, from call routing to reporting."
 focusKeyword: Salesforce Voice partner telephony
 slug: blog-salesforce-voice-partner-telephony-comparison
 url: /blog/salesforce-voice-partner-telephony-comparison.html

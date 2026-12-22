@@ -6,7 +6,7 @@ order: 50
 date: 2026-11-16
 description: Four real problems hit while building a voice contact center inside Salesforce with Amazon Connect, and how each one was resolved.
 metaTitle: Salesforce Voice with Amazon Connect Case Study | TwinStack
-metaDescription: Routing profiles, iPhone softphone limits, cookie sessions and voicemail playback: four problems from a Salesforce Voice and Amazon Connect build, and the fixes.
+metaDescription: "How the team resolved routing, iPhone, session and voicemail issues during a Salesforce Voice rollout with Amazon Connect."
 focusKeyword: Salesforce Voice Amazon Connect
 tagline: Four problems, four resolutions
 ---
