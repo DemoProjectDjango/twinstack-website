@@ -250,10 +250,10 @@ scriptBodyClass: font-sans antialiased text-slate-800
                         </div>
                         <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
                             <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-                                <a href="/products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html">Google Forms to Salesforce: A Pre-Flight Checklist Before Your First Response</a>
+                                <a href="/products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html">Google Forms to Salesforce setup checklist</a>
                             </h3>
-                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">What to have ready, how to confirm the first test response, and the limits worth knowing.</p>
-                            <a href="/products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Google Forms to Salesforce: A Pre-Flight Checklist Before Your First Response">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Use this Google Forms to Salesforce setup checklist to confirm access, connect the form and find your first test response in Google Form Auto Sync.</p>
+                            <a href="/products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Google Forms to Salesforce setup checklist">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
                         </div>
                     </article>
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sldl">
@@ -380,10 +380,10 @@ scriptBodyClass: font-sans antialiased text-slate-800
                         </div>
                         <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
                             <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-                                <a href="/products/smart-forms-surveys/blogs/formassembly-in-the-real-world.html">FormAssembly in the Real World: Lessons from Live Salesforce Projects</a>
+                                <a href="/products/smart-forms-surveys/blogs/formassembly-in-the-real-world.html">When should you use FormAssembly for Salesforce?</a>
                             </h3>
-                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">A practical look at the form platform that connects web forms to Salesforce: how it works, where it shines, and where it falls short.</p>
-                            <a href="/products/smart-forms-surveys/blogs/formassembly-in-the-real-world.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read FormAssembly in the Real World">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">See how FormAssembly for Salesforce handles prefill and record updates. Test duplicate matches and compare a native form for new submissions.</p>
+                            <a href="/products/smart-forms-surveys/blogs/formassembly-in-the-real-world.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read When should you use FormAssembly for Salesforce?">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
                         </div>
                     </article>
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-guide imp-sfs">
@@ -458,10 +458,10 @@ scriptBodyClass: font-sans antialiased text-slate-800
 </div>
 <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
 <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-<a href="/blog/salesforce-voice-partner-telephony-comparison.html">Salesforce Voice Partner Telephony: How Amazon Connect, Zoom, NICE, Talkdesk, Five9, RingCX and Twilio Compare</a>
+<a href="/blog/salesforce-voice-partner-telephony-comparison.html">Salesforce Voice partner telephony and Amazon Connect compared</a>
 </h3>
-<p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Compare Salesforce Voice telephony side by side: Amazon Connect, Zoom, NICE, Talkdesk, Five9, RingCX and Twilio, by routing, AI, set-up, support and limits.</p>
-<a href="/blog/salesforce-voice-partner-telephony-comparison.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Salesforce Voice Partner Telephony: How Amazon Connect, Zoom, NICE, Talkdesk, Five9, RingCX and Twilio Compare">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+<p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Compare Salesforce Voice partner telephony options with Amazon Connect. Test call transfers, routing and reporting before choosing a provider.</p>
+<a href="/blog/salesforce-voice-partner-telephony-comparison.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Salesforce Voice partner telephony and Amazon Connect compared">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
 </div>
 </article>
 <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-voice imp-guide">
@@ -861,10 +861,10 @@ scriptBodyClass: font-sans antialiased text-slate-800
                         </div>
                         <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
                             <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-                                <a href="/blog/salesforce-pricing-for-small-business.html">Salesforce Pricing for Small Business: What a 5 to 10 Person Team Really Pays</a>
+                                <a href="/blog/salesforce-pricing-for-small-business.html">Salesforce pricing for small business teams of 5 or 10</a>
                             </h3>
-                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">At 5 users, licences are about 5% of year one. A realistic look at Starter Suite and Pro Suite costs for small teams, and the signs you need Core.</p>
-                            <a href="/blog/salesforce-pricing-for-small-business.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Salesforce Pricing for Small Business: What a 5 to 10 Person Team Really Pays">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
+                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Compare Salesforce pricing for small business teams of 5 or 10. Starter Suite costs US$25 per user a month. See setup, migration and support costs.</p>
+                            <a href="/blog/salesforce-pricing-for-small-business.html" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-hover:text-brand-800 imp-transition" aria-label="Read Salesforce pricing for small business teams of 5 or 10">Read More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
                         </div>
                     </article>
                     <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-filter-item imp-sldl imp-guide">

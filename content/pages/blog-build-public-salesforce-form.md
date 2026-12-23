@@ -4,6 +4,7 @@ author: TwinStack Team
 slug: blog-build-public-salesforce-form
 url: /products/smart-forms-surveys/blogs/build-public-salesforce-form.html
 order: 50
+updated: 2026-12-23
 date: 2026-11-11
 description: A step-by-step guide to building a public Salesforce form with Smart Forms & Surveys, from first-time setup to your first submission.
 metaTitle: "Build a public Salesforce form in five steps"
@@ -57,7 +58,7 @@ tags:
         <span class="absolute top-0 left-0 flex size-11 items-center justify-center rounded-full bg-slate-900 text-lg font-semibold text-white shadow-md ring-4 ring-white" aria-hidden="true">3</span>
         <span class="absolute top-11 bottom-0 left-[21px] w-0.5 bg-slate-200" aria-hidden="true"></span>
         <h2 class="pt-1.5 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">Step 3: Pick and arrange the questions</h2>
-        <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">Tick the fields you want and arrange them with the arrows. Text, email, phone, website, numbers, currency, percent, picklists, multi-select picklists, dates, date and time, checkboxes and long text are all supported. You can rename any label to suit your audience.</p>
+        <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">Tick the fields you want and arrange them with the arrows. Text, email, phone, website, numbers, currency, percent, picklists, multi-select picklists, dates, date and time, checkboxes and long text are all supported. You can <a href="/products/smart-forms-surveys/blogs/rename-salesforce-form-questions.html" class="font-medium underline underline-offset-4">rename a question for this form</a> so a field such as Mobile reads “Which number can we reach you on?”</p>
         <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">Lookup fields such as Owner stay hidden from visitors until you configure them, because visitors can’t know record Ids. You can apply a <strong>fixed record</strong> automatically (optionally showing its name) or let visitors <strong>choose from up to 25 records</strong> you select. Visitors never see or send a record Id.</p>
       </li>
       <li class="relative pb-14 pl-16">
@@ -74,7 +75,7 @@ tags:
         <span class="absolute top-0 left-0 flex size-11 items-center justify-center rounded-full bg-teal-700 text-lg font-semibold text-white shadow-md ring-4 ring-white" aria-hidden="true">5</span>
         <h2 class="pt-1.5 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">Step 5: Save, share and review</h2>
         <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">Click <strong>Save &amp; generate form</strong>. That is what publishes your changes, so visitors only see an edit after you save. Each save of an existing form raises its version number by one.</p>
-        <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">Copy the public link, or use <strong>Visitor view</strong> to see exactly what people will see, then paste the link into an email, a chat message or a button on your website.</p>
+        <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">Check the questions in <strong>Visitor view</strong>. Before you <a href="/products/smart-forms-surveys/blogs/share-salesforce-form-link.html" class="font-medium underline underline-offset-4">share the public form link</a>, open it in a signed-out browser and submit a sample response.</p>
         <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">Open <strong>Submissions</strong> to see what arrived. Select any entry to see what the visitor sent and the record it created, and use the <strong>Has error</strong> filter to find anything Salesforce rejected. The error message says what to fix.</p>
       </li>
     </ol>
