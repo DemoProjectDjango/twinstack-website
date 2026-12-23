@@ -1,4 +1,13 @@
 ---
+updated: 2026-12-23
+serviceOrder: 9
+serviceLabel: "Tableau dashboards"
+serviceSummary: "Build Salesforce reports for pipeline reviews, fundraising, programme delivery and survey analysis."
+projectQuestion: "Why does a dashboard disagree with the finance report?"
+projectExample: "Fundraising counts pledges when donors commit. Finance counts receipts when payments arrive. Define both measures and the date used for each before building the dashboard."
+projectCheck: "Enter a pledge in March and its payment in April. Filter each month and trace the two totals back to the same gift."
+projectLink: "/blog/nonprofit-performance-dashboard-tableau.html"
+projectLinkLabel: "Plan a nonprofit performance dashboard"
 slug: services-tableau
 url: /services/tableau.html
 order: 50
@@ -60,7 +69,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
 <div class="imported-page imp-scroll-smooth imp-font-sans imp-antialiased imp-text-slate-800">
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 512 512"><path d="M280 96l160 160-160 160-45-45 83-83H64v-64h254l-83-83z" /></symbol><symbol id="i-times" viewBox="0 0 512 512"><path d="M312 256l142 142-56 56-142-142-142 142-56-56 142-142L58 114l56-56 142 142L398 58l56 56z" /></symbol><symbol id="i-bars" viewBox="0 0 512 512"><path d="M48 96h416v56H48zm0 132h416v56H48zm0 132h416v56H48z" /></symbol><symbol id="i-youtube" viewBox="0 0 512 512"><path d="M488 176c-6-34-26-54-60-58C376 112 256 112 256 112s-120 0-172 6c-34 4-54 24-60 58-6 40-6 80-6 80s0 40 6 80c6 34 26 54 60 58 52 6 172 6 172 6s120 0 172-6c34-4 54-24 60-58 6-40 6-80 6-80s0-40-6-80zM208 336V176l144 80z" /></symbol><symbol id="i-linkedin-in" viewBox="0 0 512 512"><path d="M56 168v312h94V168zm47-136a54 54 0 100 108 54 54 0 000-108zm139 136v312h94V318c0-48 24-72 60-72s54 24 54 72v162h94V300c0-90-48-138-118-138-54 0-78 30-92 51v-45z" /></symbol></svg>
 
-    <main>
+    <div>
         <header class="imp-pt-40 imp-pb-20 imp-bg-slate-900 imp-relative imp-overflow-hidden">
             <div class="imp-absolute imp-inset-0 imp-opacity-20">
                 <div class="imp-absolute imp--top-24 imp--left-24 imp-w-96 imp-h-96 imp-bg-brand-500 imp-rounded-full imp-blur-3xl imp-animate-pulse"></div>
@@ -77,7 +86,8 @@ scriptBodyClass: font-sans antialiased text-slate-800
                 </div>
             </div>
         </header>
-        <section class="imp-py-24 imp-bg-slate-50 imp-relative" id="dashboard">
+        {{> consulting-example }}
+<section class="imp-py-24 imp-bg-slate-50 imp-relative" id="dashboard">
             <div class="imp-ts-sec-head">
                 <span class="imp-ts-kicker">Live Example</span>
                 <h2>Sales Cloud Dashboards</h2>
@@ -156,8 +166,8 @@ scriptBodyClass: font-sans antialiased text-slate-800
             <p>Tell us what you need to track and we will scope the dashboards, the data connection and how your team will access them.</p>
             <a href="/contact.html" class="imp-ts-cta-btn">Talk to Us <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
         </section>
-    </main>
+    </div>
 
 </div>
 
-<script type="application/ld+json" id="ts-schema">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Tableau Dashboards for Salesforce","serviceType":"Tableau dashboard development","provider":{"@id":"https://twinstack.net/#organization"},"url":"https://twinstack.net/services/tableau","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://twinstack.net/services"},{"@type":"ListItem","position":3,"name":"Tableau","item":"https://twinstack.net/services/tableau"}]},"areaServed":["United States","Australia","Canada","Europe"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://twinstack.net/services"},{"@type":"ListItem","position":3,"name":"Tableau Dashboards for Salesforce","item":"https://twinstack.net/services/tableau"}]}]}</script>
+<script type="application/ld+json" id="ts-schema">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://twinstack.net/services/tableau.html#service","name":"Tableau Dashboards for Salesforce","serviceType":"Tableau dashboard development","provider":{"@id":"https://twinstack.net/#organization"},"url":"https://twinstack.net/services/tableau","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://twinstack.net/services"},{"@type":"ListItem","position":3,"name":"Tableau","item":"https://twinstack.net/services/tableau"}]},"areaServed":["United States","Australia","Canada","Europe"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://twinstack.net/services"},{"@type":"ListItem","position":3,"name":"Tableau Dashboards for Salesforce","item":"https://twinstack.net/services/tableau"}]}]}</script>

@@ -1,4 +1,14 @@
 ---
+updated: 2026-12-23
+serviceOrder: 2
+directoryAnchor: nonprofits
+serviceLabel: "Nonprofit Cloud and NPSP"
+serviceSummary: "Plan fundraising, grant and programme reporting around the people you serve. Compare improving NPSP with moving to Nonprofit Cloud."
+projectQuestion: "Can the team trace a gift back to the right donor?"
+projectExample: "Two people in one household share an email address. Before importing gifts, decide how to identify each donor, which gifts belong to the household and who can resolve a doubtful match."
+projectCheck: "Import sample gifts for both people. Compare the household total with the individual histories and check the names on the acknowledgements."
+projectLink: "/blog/nonprofit-cloud-gift-entry.html"
+projectLinkLabel: "Explore gift entry in Nonprofit Cloud"
 title: Salesforce Nonprofit Consulting
 slug: services-salesforce-nonprofit
 url: /services/salesforce-nonprofit.html
@@ -51,7 +61,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
 <div class="imported-page imp-scroll-smooth imp-font-sans imp-antialiased imp-text-slate-800">
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-arrow-left" viewBox="0 0 512 512"><path d="M232 96L72 256l160 160 45-45-83-83h254v-64H194l83-83z" /></symbol><symbol id="i-arrow-right" viewBox="0 0 512 512"><path d="M280 96l160 160-160 160-45-45 83-83H64v-64h254l-83-83z" /></symbol><symbol id="i-times" viewBox="0 0 512 512"><path d="M312 256l142 142-56 56-142-142-142 142-56-56 142-142L58 114l56-56 142 142L398 58l56 56z" /></symbol><symbol id="i-bars" viewBox="0 0 512 512"><path d="M48 96h416v56H48zm0 132h416v56H48zm0 132h416v56H48z" /></symbol><symbol id="i-calendar" viewBox="0 0 512 512"><path d="M144 40h48v56h128V40h48v56h64a24 24 0 0124 24v328a24 24 0 01-24 24H80a24 24 0 01-24-24V120a24 24 0 0124-24h64zM104 208v216h304V208z" /></symbol><symbol id="i-user" viewBox="0 0 512 512"><path d="M256 64a96 96 0 110 192 96 96 0 010-192zm0 240c88 0 160 48 160 108v36H96v-36c0-60 72-108 160-108z" /></symbol><symbol id="i-youtube" viewBox="0 0 512 512"><path d="M488 176c-6-34-26-54-60-58C376 112 256 112 256 112s-120 0-172 6c-34 4-54 24-60 58-6 40-6 80-6 80s0 40 6 80c6 34 26 54 60 58 52 6 172 6 172 6s120 0 172-6c34-4 54-24 60-58 6-40 6-80 6-80s0-40-6-80zM208 336V176l144 80z" /></symbol><symbol id="i-linkedin-in" viewBox="0 0 512 512"><path d="M56 168v312h94V168zm47-136a54 54 0 100 108 54 54 0 000-108zm139 136v312h94V318c0-48 24-72 60-72s54 24 54 72v162h94V300c0-90-48-138-118-138-54 0-78 30-92 51v-45z" /></symbol></svg>
 
-    <main class="imp-np" id="main-content">
+    <div class="imp-np" id="main-content">
 <section class="imp-np-hero"><div class="imp-w imp-g"><div>
 <h1>Salesforce consulting for nonprofits</h1>
 <p class="imp-def">We help charities track donations, manage programmes and report to funders. TwinStack can improve your existing NPSP setup, implement Salesforce Nonprofit Cloud or plan a migration between the two.</p>
@@ -65,6 +75,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
 </figure></div></section>
 <section class="imp-sec imp-tint" id="video" style="padding-top:5rem;padding-bottom:5rem"><div class="imp-w imp-np-vid"><div><div class="imp-np-player" id="np-player"><img src="https://i.ytimg.com/vi/Z3Shyt4zLvM/maxresdefault.jpg" width="1280" height="720" alt="Video: Salesforce Nonprofit Cloud partner TwinStack" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Z3Shyt4zLvM/hqdefault.jpg'"><button type="button" aria-label="Play video: TwinStack, your Nonprofit Cloud partner"><span class="imp-pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" /></svg></span></button></div><p class="imp-np-vnote">Product screens in this video are illustrations with sample data. <a href="https://youtu.be/Z3Shyt4zLvM" target="_blank" rel="noopener">Watch on YouTube</a></p></div><div><h2>See how we work, in two minutes</h2><p class="imp-intro">How we connect donations, finance and donor service in one Salesforce org.</p><ol class="imp-np-ch" aria-label="Video chapters"><li><button type="button" data-t="0"><time>0:00</time><span>The problem: donations typed in by hand</span></button></li><li><button type="button" data-t="9"><time>0:09</time><span>Meet TwinStack</span></button></li><li><button type="button" data-t="28"><time>0:28</time><span>Integrations: Stripe, Shopify, Mailchimp, QuickBooks, Yardi, Clever</span></button></li><li><button type="button" data-t="50"><time>0:50</time><span>Nonprofit Cloud, programs, Grantmaking and NPSP migration</span></button></li><li><button type="button" data-t="73"><time>1:13</time><span>Donor service: Service Cloud Voice, Agentforce, Digital Engagement</span></button></li><li><button type="button" data-t="100"><time>1:40</time><span>What our clients say</span></button></li><li><button type="button" data-t="110"><time>1:50</time><span>Book a free health check</span></button></li></ol></div></div></section>
 <section class="imp-sec" id="services"><div class="imp-w imp-np-svc"><div class="imp-hd"><h2>What we do</h2><p class="imp-intro">From first setup to ongoing support, we handle the whole Salesforce journey so your team can stay focused on its work.</p></div><ul><li><h3>Nonprofit Cloud implementation</h3><p>Set up Salesforce's current nonprofit product, with person accounts and households, fundraising, programme management and outcomes configured around how your team works.</p></li><li><h3>NPSP to Nonprofit Cloud migration</h3><p>Plan and run the move from NPSP: data model mapping, migration of donors, gifts and programme records, rebuilt automation, and testing before you switch over.</p></li><li><h3>NPSP setup and clean-up</h3><p>Already on NPSP? We fix households and affiliations, gift processing, duplicate contacts and old automation so the org you have works properly.</p></li><li><h3>Donor and fundraising CRM</h3><p>Track every donor relationship, automate stewardship and gift acknowledgements, and run fundraising campaigns with clear reporting.</p></li><li><h3>Volunteer management</h3><p>Recruit and schedule volunteers in Salesforce. See how a <a href="/salesforce-volunteer-signup-form.html" style="text-decoration:underline">volunteer sign-up form</a> can handle repeat requests and shared emails.</p></li><li><h3>Impact reporting and dashboards</h3><p>Reports and dashboards in Salesforce and <a href="/services/tableau.html">Tableau</a> that show programme outcomes and funding, ready for your board and funders.</p></li><li><h3>Integrations</h3><p>Connect Salesforce to payment platforms, email tools, forms, grant portals and accounting systems through MuleSoft, Boomi or REST APIs.</p></li><li><h3>Training and support</h3><p>Hands-on training for your staff and ongoing support, so people keep using the system long after launch.</p></li></ul></div></section>
+{{> consulting-example }}
 <section class="imp-sec imp-tint" id="migration"><div class="imp-w"><h2>Moving from NPSP to Nonprofit Cloud</h2>
 <p class="imp-intro">Nonprofit Cloud is a different data model, not an upgrade of NPSP. These are the records most organisations ask about first.</p>
 <div class="imp-np-map" role="table" aria-label="How key NPSP records map to Nonprofit Cloud">
@@ -115,7 +126,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
 <button type="submit" class="imp-btn imp-bp">Send message</button>
 <p class="imp-pv">We use these details only to reply to you. See our <a href="/privacy-policy.html">privacy policy</a>.</p>
 </form></div></div></section>
-</main>
+</div>
 
 </div>
 

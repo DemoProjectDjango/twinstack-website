@@ -1,0 +1,23 @@
+<style>
+  #main .project-example { padding: clamp(2.8rem,6vw,5rem) 6%; background: #edf5ff; color: #111e32; font: 400 1rem/1.62 var(--ts-face); scroll-margin-top: var(--ts-bar); }
+  #main .project-example > div { display: grid; gap: 1.35rem 7%; max-width: 68rem; margin: auto; }
+  #main .project-example span { display: block; font-size: .93rem; font-weight: 600; color: #0057b3; }
+  #main .project-example h2 { margin: .7rem 0 0; font-size: clamp(1.8rem,3vw,2.7rem); font-weight: 620; line-height: 1.12; color: inherit; text-align: left; text-wrap: pretty; }
+  #main .project-example p { color: #33465c; margin: 0 0 1rem; font: inherit; font-size: 1.07rem; }
+  #main .project-example a { color: #0057b3; font-weight: 570; text-decoration: underline; text-underline-offset: .2em; }
+  #main .project-example a:focus-visible { outline: 2px solid; outline-offset: .25rem; }
+  @media (min-width: 48rem) { #main .project-example > div { grid-template-columns: 2fr 3fr; } }
+</style>
+<section class="project-example" id="project-example" aria-labelledby="example-question">
+  <div>
+    <div>
+      <span>Example project</span>
+      <h2 id="example-question">{{ page.projectQuestion }}</h2>
+    </div>
+    <div>
+      <p>{{ page.projectExample }}</p>
+      <p><strong>How to test it</strong><br>{{ page.projectCheck }}</p>
+      <a href="{{ page.projectLink }}">{{ page.projectLinkLabel }}</a>
+    </div>
+  </div>
+</section>
