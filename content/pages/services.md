@@ -244,6 +244,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
                         </div>
                         <div>
                             <a href="{{ url }}">{{ name }} <span aria-hidden="true">→</span></a>
+                            <a href="{{ example }}">{{ exampleLabel }}</a>
                             <a href="{{ guide }}">{{ guideLabel }}</a>
                         </div>
                     </article>

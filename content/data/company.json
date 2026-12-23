@@ -36,7 +36,11 @@
         "logo": "/assets/img/showcase/app-smart-forms-surveys.png",
         "task": "Collect volunteer applications",
         "guide": "/products/smart-forms-surveys/blogs/native-salesforce-forms.html",
-        "guideLabel": "Compare native forms and connectors"
+        "guideLabel": "Compare native forms and connectors",
+        "example": "/salesforce-volunteer-signup-form.html",
+        "exampleLabel": "Handle repeat volunteer sign-ups",
+        "listing": "https://appexchange.salesforce.com/appxListingDetail?listingId=852a8a41-e28c-4dac-a90a-9c8a16a1054d",
+        "category": "Public forms"
       },
       {
         "name": "Google Form Auto Sync",
@@ -45,7 +49,11 @@
         "logo": "/assets/img/showcase/app-google-form-auto-sync.png",
         "task": "Keep your event registration form",
         "guide": "/products/google-form-auto-sync/blogs/how-to-sync-google-forms-to-salesforce.html",
-        "guideLabel": "Set up Google Forms sync"
+        "guideLabel": "Set up Google Forms sync",
+        "example": "/google-forms-salesforce-campaign-members.html",
+        "exampleLabel": "Handle repeat registrations",
+        "listing": "https://appexchange.salesforce.com/appxListingDetail?listingId=b493b297-f6c4-41ad-b1b3-6ca48a2585bb",
+        "category": "Google Forms"
       },
       {
         "name": "Smart Lookup Data Loader",
@@ -54,7 +62,11 @@
         "logo": "/assets/img/showcase/app-smart-lookup-data-loader.png",
         "task": "Link imported contacts to accounts",
         "guide": "/products/smart-lookup-data-loader/blogs/salesforce-csv-import-with-lookups-walkthrough.html",
-        "guideLabel": "Follow a six-step CSV import"
+        "guideLabel": "Follow a six-step CSV import",
+        "example": "/import-contacts-existing-salesforce-accounts.html",
+        "exampleLabel": "Match contacts to accounts",
+        "listing": "https://appexchange.salesforce.com/appxListingDetail?listingId=f020d7cb-6467-4dcc-adda-c1ce6c620257",
+        "category": "CSV imports"
       },
       {
         "name": "Who Sees What",
@@ -63,7 +75,11 @@
         "logo": "/assets/img/showcase/app-who-sees-what.png",
         "task": "Investigate unexpected access",
         "guide": "/products/who-sees-what/blogs/how-to-run-a-salesforce-access-review.html",
-        "guideLabel": "Run a Salesforce access review"
+        "guideLabel": "Run a Salesforce access review",
+        "example": "/salesforce-same-profile-different-record-access.html",
+        "exampleLabel": "Compare access for two users",
+        "listing": "https://appexchange.salesforce.com/appxListingDetail?listingId=dc0aa216-dbed-49e5-86e0-542869f8dc26",
+        "category": "User access"
       }
     ],
     "services": [
