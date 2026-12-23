@@ -1,4 +1,4 @@
-/* Shared by the two worked examples. The sample controls are local radio groups. */
+/* Shared by the worked examples. The sample controls are local radio groups. */
 .guide {
   --accent: #005dbb;
   --pale: #e8f3ff;
@@ -9,6 +9,8 @@
   letter-spacing: -.013em;
 }
 .guide.volunteer { --accent: #006757; --pale: #e2f6ee; --wash: #c0efdf; }
+.guide.registration { --accent: #5941ae; --pale: #f1edff; --wash: #dcd4ff; }
+.guide.access { --accent: #005d83; --pale: #e2f6fc; --wash: #b9e8f7; }
 .guide .wrap { width: min(89%, 70rem); margin-inline: auto; }
 .guide a { color: var(--accent); text-decoration: underline; text-underline-offset: .19em; }
 .guide a:hover { text-decoration-thickness: .12em; }

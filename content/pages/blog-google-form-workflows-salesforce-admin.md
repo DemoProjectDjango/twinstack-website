@@ -68,6 +68,7 @@ scriptRemoved: "#navbar #mobile-menu-btn #mobile-menu #close-menu-btn .fixed .z-
                 <h2>2. Event and webinar registration</h2>
                 <p><strong>The form:</strong> registration for a webinar, workshop, or conference.</p>
                 <p><strong>On the Salesforce side:</strong> Flow gets or creates the Contact, then creates a Campaign Member against the event Campaign with status Registered. Update to Attended afterwards from your check-in list.</p>
+                <p>What if someone signs up twice? Try the <a href="/google-forms-salesforce-campaign-members.html">Google Forms campaign member example</a> to see how to preserve attendance and avoid repeat confirmations.</p>
                 <p><strong>Why it matters:</strong> organisers stop maintaining a parallel spreadsheet, and your Campaign ROI reporting actually has data in it.</p>
                 <h2>3. Job applications</h2>
                 <p><strong>The form:</strong> an application form with a Drive file upload for the CV.</p>

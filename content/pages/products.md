@@ -7,7 +7,7 @@ order: 50
 title: Free Salesforce Apps on AppExchange
 description: Free, 100% native Salesforce apps from TwinStack: Smart Forms & Surveys, Google Form Auto Sync, Smart Lookup Data Loader and Who Sees What.
 metaTitle: Free Salesforce Apps on the AppExchange | TwinStack
-metaDescription: Free Salesforce apps from TwinStack, 100% native and on the AppExchange, including Smart Forms & Surveys, Google Form Auto Sync and Who Sees What.
+metaDescription: Explore four free TwinStack apps for Salesforce forms, Google Forms sync, CSV imports and access reviews. Try a sample scenario before installing.
 focusKeyword: free Salesforce apps
 stylesheet: /assets/css/imported/products.css
 hideCta: true
@@ -35,6 +35,14 @@ scriptHtmlClass: scroll-smooth
 scriptBodyClass: font-sans antialiased text-slate-800
 ---
 
+<style>
+#main .imp-ts-grid4 .imp-ts-kicker { color:#54657b; }
+#main .imp-ts-grid4 .app-example { display:block; margin-top:1rem; line-height:1.5; color:#005dbb; text-decoration:underline; text-underline-offset:.19em; font-weight:550; }
+#main .imp-ts-grid4 .app-example:hover { color:#003c7b; }
+#main .imp-ts-grid4 a:focus-visible { outline:2px solid #005dbb; outline-offset:3px; }
+#main .imp-ts-grid4>article>.imp-p-6>h3 { white-space:normal; }
+#main .imp-ts-grid4>article { border-radius:1.4rem; }
+</style>
 <div class="imported-page imp-scroll-smooth imp-font-sans imp-antialiased imp-text-slate-800">
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 512 512"><path d="M280 96l160 160-160 160-45-45 83-83H64v-64h254l-83-83z" /></symbol><symbol id="i-times" viewBox="0 0 512 512"><path d="M312 256l142 142-56 56-142-142-142 142-56-56 142-142L58 114l56-56 142 142L398 58l56 56z" /></symbol><symbol id="i-bars" viewBox="0 0 512 512"><path d="M48 96h416v56H48zm0 132h416v56H48zm0 132h416v56H48z" /></symbol><symbol id="i-youtube" viewBox="0 0 512 512"><path d="M488 176c-6-34-26-54-60-58C376 112 256 112 256 112s-120 0-172 6c-34 4-54 24-60 58-6 40-6 80-6 80s0 40 6 80c6 34 26 54 60 58 52 6 172 6 172 6s120 0 172-6c34-4 54-24 60-58 6-40 6-80 6-80s0-40-6-80zM208 336V176l144 80z" /></symbol><symbol id="i-linkedin-in" viewBox="0 0 512 512"><path d="M56 168v312h94V168zm47-136a54 54 0 100 108 54 54 0 000-108zm139 136v312h94V318c0-48 24-72 60-72s54 24 54 72v162h94V300c0-90-48-138-118-138-54 0-78 30-92 51v-45z" /></symbol></svg>
 
@@ -46,86 +54,36 @@ scriptBodyClass: font-sans antialiased text-slate-800
             </div>
             <div class="imp-max-w-7xl imp-mx-auto imp-px-4 imp-sm:px-6 imp-lg:px-8 imp-relative imp-z-10 imp-text-center">
                 <span class="imp-inline-block imp-px-4 imp-py-1.5 imp-rounded-full imp-bg-brand-900/50 imp-border imp-border-brand-500/30 imp-text-brand-100 imp-text-sm imp-font-semibold imp-mb-6">TwinStack Products</span>
-                <h1 class="imp-text-4xl imp-md:text-6xl imp-font-extrabold imp-text-white imp-mb-6">Salesforce Products</h1>
-                <p class="imp-text-lg imp-text-slate-300 imp-max-w-2xl imp-mx-auto imp-leading-relaxed">Free, 100% native Salesforce apps on the AppExchange, built and maintained by TwinStack and running entirely inside your org.</p>
+                <h1 class="imp-text-4xl imp-md:text-6xl imp-font-extrabold imp-text-white imp-mb-6">Free Salesforce apps on AppExchange</h1>
+                <p class="imp-text-lg imp-text-slate-300 imp-max-w-2xl imp-mx-auto imp-leading-relaxed">Collect responses, import related records and check user access. Explore four apps from TwinStack Solutions and try an example for each.</p>
             </div>
         </header>
         <section class="imp-py-24 imp-bg-slate-50 imp-relative">
             <div class="imp-max-w-7xl imp-mx-auto imp-px-4 imp-sm:px-6 imp-lg:px-8">
                 <div class="imp-ts-sec-head" id="products">
                     <span class="imp-ts-kicker">AppExchange Products</span>
-                    <h2>Free, 100% Native Salesforce Apps</h2>
-                    <p>Built and maintained by TwinStack, installed from the Salesforce AppExchange, and running entirely inside your org.</p>
+                    <h2>Which app fits your task?</h2>
+                    <p>Each example uses fictional records. You can try it here without connecting your Salesforce org.</p>
                 </div>
                 <div class="imp-grid imp-grid-cols-1 imp-md:grid-cols-2 imp-gap-8 imp-ts-grid4">
-                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element">
+                    {{# each data.company.showcase.apps }}
+                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col">
                         <div class="imp-h-56 imp-overflow-hidden imp-relative imp-ts-logo-thumb">
-                            <img src="/assets/img/showcase/app-smart-forms-surveys.png" alt="Smart Forms &amp; Surveys logo" width="128" height="128" loading="lazy">
-                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">New on AppExchange</span>
+                            <img src="{{ logo }}" alt="" width="128" height="128" loading="lazy">
                         </div>
-                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
-                            <span class="imp-ts-kicker">Native forms. Real records.</span>
-                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-                                <a href="/products/smart-forms-surveys/">Smart Forms &amp; Surveys</a>
-                            </h3>
-                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Build public web forms and surveys with a drag-and-drop builder. Every submission creates or updates a Salesforce record, with no external callouts.</p>
+                        <div class="imp-p-6">
+                            <span class="imp-ts-kicker">{{ category }}</span>
+                            <h3 class="imp-font-bold imp-text-slate-900 imp-leading-tight"><a href="{{ url }}">{{ name }}</a></h3>
+                            <p class="imp-text-sm imp-leading-relaxed" style="color:#42536a">{{ summary }}
+                                <a class="app-example" href="{{ example }}">{{ exampleLabel }}&nbsp;<span aria-hidden="true">→</span></a>
+                            </p>
                             <div class="imp-ts-card-actions">
-                                <a href="/products/smart-forms-surveys/" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-hover:text-brand-800 imp-transition" aria-label="Learn more about Smart Forms and Surveys">Learn More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
-                                <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=852a8a41-e28c-4dac-a90a-9c8a16a1054d" target="_blank" rel="noopener" class="imp-ts-mini-app" aria-label="Get Smart Forms and Surveys on the Salesforce AppExchange">Get App</a>
+                                <a href="{{ url }}" class="imp-text-brand-600 imp-font-semibold imp-text-sm" aria-label="Explore {{ name }}">Explore app</a>
+                                <a href="{{ listing }}" target="_blank" rel="noopener" class="imp-ts-mini-app" aria-label="Get {{ name }} on AppExchange">Get app</a>
                             </div>
                         </div>
                     </article>
-                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element">
-                        <div class="imp-h-56 imp-overflow-hidden imp-relative imp-ts-logo-thumb">
-                            <img src="/assets/img/showcase/app-google-form-auto-sync.png" alt="Google Form Auto Sync logo" width="128" height="128" loading="lazy">
-                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Free on AppExchange</span>
-                        </div>
-                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
-                            <span class="imp-ts-kicker">Responses, straight into Salesforce.</span>
-                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-                                <a href="/products/google-form-auto-sync/">Google Form Auto Sync</a>
-                            </h3>
-                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Every Google Form response becomes a Salesforce record in real time. No Zapier, no middleware and no third-party server in the path.</p>
-                            <div class="imp-ts-card-actions">
-                                <a href="/products/google-form-auto-sync/" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-hover:text-brand-800 imp-transition" aria-label="Learn more about Google Form Auto Sync">Learn More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
-                                <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=b493b297-f6c4-41ad-b1b3-6ca48a2585bb" target="_blank" rel="noopener" class="imp-ts-mini-app" aria-label="Get Google Form Auto Sync on the Salesforce AppExchange">Get App</a>
-                            </div>
-                        </div>
-                    </article>
-                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element">
-                        <div class="imp-h-56 imp-overflow-hidden imp-relative imp-ts-logo-thumb">
-                            <img src="/assets/img/showcase/app-smart-lookup-data-loader.png" alt="Smart Lookup Data Loader logo" width="128" height="128" loading="lazy">
-                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Free on AppExchange</span>
-                        </div>
-                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
-                            <span class="imp-ts-kicker">Import smarter. Map faster.</span>
-                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-                                <a href="/products/smart-lookup-data-loader/">Smart Lookup Data Loader</a>
-                            </h3>
-                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">100% native CSV imports with upserts, dynamic lookup matching, automatic field mapping and row-level error reporting, without leaving Salesforce.</p>
-                            <div class="imp-ts-card-actions">
-                                <a href="/products/smart-lookup-data-loader/" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-hover:text-brand-800 imp-transition" aria-label="Learn more about Smart Lookup Data Loader">Learn More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
-                                <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=f020d7cb-6467-4dcc-adda-c1ce6c620257" target="_blank" rel="noopener" class="imp-ts-mini-app" aria-label="Get Smart Lookup Data Loader on the Salesforce AppExchange">Get App</a>
-                            </div>
-                        </div>
-                    </article>
-                    <article class="imp-blog-card imp-bg-white imp-rounded-xl imp-shadow-md imp-border imp-border-slate-100 imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element">
-                        <div class="imp-h-56 imp-overflow-hidden imp-relative imp-ts-logo-thumb">
-                            <img src="/assets/img/showcase/app-who-sees-what.png" alt="Who Sees What logo" width="128" height="128" loading="lazy">
-                            <span class="imp-absolute imp-top-4 imp-left-4 imp-bg-white/90 imp-backdrop-blur imp-text-brand-600 imp-text-xs imp-font-bold imp-px-3 imp-py-1 imp-rounded-full imp-shadow-sm">Free on AppExchange</span>
-                        </div>
-                        <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
-                            <span class="imp-ts-kicker">Why can this user see that?</span>
-                            <h3 class="imp-text-xl imp-font-bold imp-text-slate-900 imp-mb-3 imp-hover:text-brand-600 imp-transition imp-leading-tight">
-                                <a href="/products/who-sees-what/">Who Sees What</a>
-                            </h3>
-                            <p class="imp-text-slate-500 imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed">Pick any user and see every object, field and record they can access, with the exact profile, permission set or sharing rule that granted it. Read-only.</p>
-                            <div class="imp-ts-card-actions">
-                                <a href="/products/who-sees-what/" class="imp-text-brand-600 imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-hover:text-brand-800 imp-transition" aria-label="Learn more about Who Sees What">Learn More <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
-                                <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=dc0aa216-dbed-49e5-86e0-542869f8dc26" target="_blank" rel="noopener" class="imp-ts-mini-app" aria-label="Get Who Sees What on the Salesforce AppExchange">Get App</a>
-                            </div>
-                        </div>
-                    </article>
+                    {{/ each }}
                 </div>
             </div>
         </section>
@@ -138,4 +96,4 @@ scriptBodyClass: font-sans antialiased text-slate-800
 
 </div>
 
-<script type="application/ld+json" id="ts-schema">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://twinstack.net/products","name":"Salesforce Products","url":"https://twinstack.net/products","description":"Free, 100% native Salesforce apps from TwinStack: Smart Forms & Surveys, Google Form Auto Sync, Smart Lookup Data Loader and Who Sees What, built to run entirely inside your org.","isPartOf":{"@id":"https://twinstack.net/#website"},"publisher":{"@id":"https://twinstack.net/#organization"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://twinstack.net/products/smart-forms-surveys/","name":"Smart Forms & Surveys"},{"@type":"ListItem","position":2,"url":"https://twinstack.net/products/google-form-auto-sync/","name":"Google Form Auto Sync"},{"@type":"ListItem","position":3,"url":"https://twinstack.net/products/smart-lookup-data-loader/","name":"Smart Lookup Data Loader"},{"@type":"ListItem","position":4,"url":"https://twinstack.net/products/who-sees-what/","name":"Who Sees What"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://twinstack.net/products"}]}]}</script>
+<script type="application/ld+json" id="ts-schema">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://twinstack.net/products","name":"Free Salesforce apps on AppExchange","url":"https://twinstack.net/products","description":"Free, 100% native Salesforce apps from TwinStack: Smart Forms & Surveys, Google Form Auto Sync, Smart Lookup Data Loader and Who Sees What.","isPartOf":{"@id":"https://twinstack.net/#website"},"publisher":{"@id":"https://twinstack.net/#organization"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://twinstack.net/products/smart-forms-surveys/","name":"Smart Forms & Surveys"},{"@type":"ListItem","position":2,"url":"https://twinstack.net/products/google-form-auto-sync/","name":"Google Form Auto Sync"},{"@type":"ListItem","position":3,"url":"https://twinstack.net/products/smart-lookup-data-loader/","name":"Smart Lookup Data Loader"},{"@type":"ListItem","position":4,"url":"https://twinstack.net/products/who-sees-what/","name":"Who Sees What"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://twinstack.net/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://twinstack.net/products"}]}]}</script>

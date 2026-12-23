@@ -48,6 +48,7 @@ tags:
       <p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">“I can’t see it” is one of the most common messages an admin gets. When a Salesforce user cannot see a record, the cause is almost always in one of three layers: the object, the record or the field. Checking them in that order finds the gap faster than guessing.</p>
     </div>
     <p class="mt-8 text-lg leading-relaxed text-slate-700">Who Sees What is the free, native, read-only app we publish at TwinStack Solutions. You pick a user and see the apps, objects, fields and records they can reach, with the profile, permission set or sharing rule that grants each one. This post uses it to work through a missing-access report, layer by layer.</p>
+    <p class="mt-5 text-lg leading-relaxed text-slate-700">If a colleague can open the same account, <a class="font-medium underline underline-offset-4" href="/salesforce-same-profile-different-record-access.html">compare two users with the same Salesforce profile</a>. Try a missing account, a hidden field and a filtered list.</p>
   </div>
 </section>
 
