@@ -1,13 +1,14 @@
 ---
-title: "Google Forms to Salesforce: A Pre-Flight Checklist Before Your First Response"
+title: "Google Forms to Salesforce setup checklist"
 author: TwinStack Team
 slug: blog-google-forms-to-salesforce-setup-checklist
 url: /products/google-form-auto-sync/blogs/google-forms-to-salesforce-setup-checklist.html
 order: 50
+updated: 2026-12-23
 date: 2026-12-01
 description: "What to have ready before you connect a Google Form to Salesforce with Google Form Auto Sync, how to confirm the first test response, and the limits worth knowing."
 metaTitle: "Google Forms to Salesforce Setup Checklist | TwinStack"
-metaDescription: "Check access, setup time and limits before you connect a Google Form to Salesforce, then confirm your first test response with this short checklist."
+metaDescription: "Use this Google Forms to Salesforce setup checklist to confirm access, connect the form and find your first test response in Google Form Auto Sync."
 focusKeyword: "google forms to salesforce setup"
 ogImage: "https://res.cloudinary.com/du42kbmmn/image/upload/c_pad,w_1200,h_630,b_auto,f_jpg,q_auto/v1788951468/how_to_gfas_fvphil.png"
 ogImageAlt: "Google Form Auto Sync overview"
@@ -25,14 +26,14 @@ tags:
   <div class="relative mx-auto max-w-4xl px-5 py-16 sm:px-8 md:py-24">
     <a href="/blog.html" class="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-slate-300 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to the blog</a>
     <ul class="mt-6 flex flex-wrap gap-2" aria-label="Tags"><li class="rounded-full bg-white/10 px-3 py-1 text-sm font-medium text-slate-100 ring-1 ring-white/20">Google Form Auto Sync</li><li class="rounded-full bg-white/10 px-3 py-1 text-sm font-medium text-slate-100 ring-1 ring-white/20">setup</li><li class="rounded-full bg-white/10 px-3 py-1 text-sm font-medium text-slate-100 ring-1 ring-white/20">Google Forms</li><li class="rounded-full bg-white/10 px-3 py-1 text-sm font-medium text-slate-100 ring-1 ring-white/20">Salesforce</li></ul>
-    <h1 class="mt-6 max-w-3xl text-3xl font-semibold tracking-tight text-balance text-white sm:text-4xl md:text-5xl">Google Forms to Salesforce: A Pre-Flight Checklist Before Your First Response</h1>
+    <h1 class="mt-6 max-w-3xl text-3xl font-semibold tracking-tight text-balance text-white sm:text-4xl md:text-5xl">Google Forms to Salesforce setup checklist</h1>
     <p class="mt-8 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-300"><span>By TwinStack Team</span><span aria-hidden="true" class="text-slate-500">&middot;</span><time datetime="2026-12-01">{{ page.dateFormatted }}</time></p>
   </div>
 </section>
 
 <section class="bg-white">
   <div class="mx-auto max-w-3xl px-5 py-14 sm:px-8 md:py-20">
-    <div class="border-l-4 border-brand pl-5 sm:pl-6"><p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">Most stalled integrations stall for the same reason: someone starts the setup without the right access. A few minutes of checking first saves the back and forth.</p></div>
+    <div class="border-l-4 border-brand pl-5 sm:pl-6"><p class="text-xl leading-relaxed text-slate-800 sm:text-2xl sm:leading-relaxed">Start your Google Forms to Salesforce setup with one form and a test response you can recognise. Confirm that you can edit the form and that a Salesforce admin is available to check the connection.</p></div>
     <p class="mt-8 text-lg leading-relaxed text-slate-700">This checklist covers what <a href="/products/google-form-auto-sync/" class="font-medium underline underline-offset-4">Google Form Auto Sync</a> needs from you, what to look for after the first test response, and the limits TwinStack publishes for the app.</p>
   </div>
 </section>
@@ -61,7 +62,7 @@ tags:
 <section class="bg-white">
   <div class="mx-auto max-w-3xl px-5 py-14 sm:px-8 md:py-20">
     <h2 class="text-2xl font-semibold tracking-tight text-balance text-slate-950 sm:text-3xl">After the first response: check and route</h2>
-    <div class="mt-6 space-y-5 text-lg leading-relaxed text-slate-700"><p>The app has a dashboard showing total responses, connected forms and the last sync time. A response viewer shows each response as readable question-and-answer pairs.</p><p>From there, a record-triggered Flow or assignment rules can route responses to Leads, Contacts, Cases or Campaign Members. In Nonprofit Cloud the targets include Program Enrollments, and in NPSP with the Program Management Module they include Program Engagements.</p></div><div class="mt-8 rounded-2xl border border-teal-200 bg-teal-50 p-5 sm:p-6"><p class="text-lg leading-relaxed text-slate-800"><strong class="font-semibold text-slate-950">Worth knowing:</strong> there is no direct field mapping to Lead or Contact. Routing into those objects needs a Flow you build yourself.</p></div>
+    <div class="mt-6 space-y-5 text-lg leading-relaxed text-slate-700"><p>The app has a dashboard showing total responses, connected forms and the last sync time. A response viewer shows each response as readable question-and-answer pairs.</p><p>If Google Forms shows a submission but the dashboard count stays the same, <a href="/products/google-form-auto-sync/blogs/google-form-response-missing-salesforce.html" class="font-medium underline underline-offset-4">trace the missing response</a> before changing your Flow.</p><p>Once you can see the response in Salesforce, choose what happens next. These <a href="/products/google-form-auto-sync/blogs/google-form-workflows-salesforce-admin.html" class="font-medium underline underline-offset-4">nine Google Form workflows</a> cover lead capture, event registrations and volunteer applications.</p></div><div class="mt-8 rounded-2xl border border-teal-200 bg-teal-50 p-5 sm:p-6"><p class="text-lg leading-relaxed text-slate-800"><strong class="font-semibold text-slate-950">Worth knowing:</strong> there is no direct field mapping to Lead or Contact. Routing into those objects needs a Flow you build yourself.</p></div>
   </div>
 </section>
 

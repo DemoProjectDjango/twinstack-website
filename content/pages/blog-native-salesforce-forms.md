@@ -5,6 +5,7 @@ slug: blog-native-salesforce-forms
 url: /products/smart-forms-surveys/blogs/native-salesforce-forms.html
 order: 50
 description: Form tools plus connectors add hops between visitors and your CRM. See how Smart Forms & Surveys creates Salesforce records directly from public forms.
+updated: 2026-12-23
 date: 2026-11-11
 metaTitle: "Native Salesforce forms or an external connector?"
 metaDescription: Form tools plus connectors add hops between visitors and your CRM. See how Smart Forms & Surveys creates Salesforce records directly from public forms.
@@ -129,7 +130,8 @@ tags:
   <div class="mx-auto max-w-3xl px-5 py-12 sm:px-8 md:py-16">
     <h2 class="text-3xl font-semibold tracking-tight text-balance text-zinc-950 sm:text-4xl">When native is the right fit, and when it isn’t</h2>
     <div class="prose prose-zinc prose-lg mt-6 max-w-none prose-a:text-brand">
-      <p>Native forms suit teams who already live in Salesforce and want public forms that create records: lead capture, event sign-ups, service requests, applications, surveys stored in a custom object. They are not built for letting a visitor edit an existing record. Public forms only create records, and a submission that carries a record Id is rejected. For anything that touches existing data, that is a feature.</p>
+      <p>Use a public form in Smart Forms &amp; Surveys when each submission should create a new record, such as an event registration or a service request.</p>
+      <p>If returning applicants need to review existing details and update a Contact, compare <a href="/products/smart-forms-surveys/blogs/formassembly-in-the-real-world.html">how FormAssembly handles prefill and updates in Salesforce</a>. Test what happens when two applicants share an email address.</p>
     </div>
     <p class="mt-8 rounded-r-2xl border-l-4 border-brand bg-white px-6 py-5 text-xl font-semibold leading-snug tracking-tight text-zinc-950 shadow-sm sm:text-2xl">If your forms mostly feed Salesforce, removing the middle layer is the simplest upgrade you can make.</p>
   </div>

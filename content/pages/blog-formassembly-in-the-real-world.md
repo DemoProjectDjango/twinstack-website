@@ -1,16 +1,17 @@
 ---
-title: "FormAssembly in the Real World: Lessons from Live Salesforce Projects"
+title: "When should you use FormAssembly for Salesforce?"
 author: TwinStack Team
 ogImage: "https://res.cloudinary.com/du42kbmmn/image/upload/w_1200,f_auto,q_auto/v1795012073/formassembly-salesforce-honest-pros-and-cons_sxmxqh.png"
 ogImageAlt: "FormAssembly and Salesforce: honest pros and cons"
 slug: blog-formassembly-in-the-real-world
 url: /products/smart-forms-surveys/blogs/formassembly-in-the-real-world.html
 order: 50
-description: A practical look at FormAssembly, the form platform that connects web forms to Salesforce, with honest pros and cons from live Salesforce projects.
+description: "See how FormAssembly for Salesforce handles prefill and record updates. Test duplicate matches and compare a native form for new submissions."
+updated: 2026-12-23
 date: 2026-11-16
-metaTitle: "FormAssembly and Salesforce: Honest Pros and Cons | TwinStack"
-metaDescription: A hands-on review of FormAssembly for Salesforce: how the connector and prefill work, where it shines, where it falls short, and who should choose it.
-focusKeyword: FormAssembly Salesforce
+metaTitle: "FormAssembly for Salesforce | Prefill, updates and limits"
+metaDescription: "See how FormAssembly for Salesforce handles prefill and record updates. Test duplicate matches and compare a native form for new submissions."
+focusKeyword: "FormAssembly for Salesforce"
 tags:
   - FormAssembly
   - Salesforce integration
@@ -29,8 +30,8 @@ tags:
       {{# each page.tags }}<li class="rounded-full border border-zinc-200 bg-white px-3 py-1 text-sm font-medium text-zinc-700">{{ this }}</li>
       {{/ each }}
     </ul>
-    <h1 class="mt-6 text-4xl font-semibold tracking-tight text-balance text-zinc-950 sm:text-5xl md:text-[3.25rem] md:leading-[1.1]">FormAssembly in the Real World: Lessons from Live Salesforce Projects</h1>
-    <p class="mt-6 text-xl leading-relaxed text-zinc-700">A practical look at the form and data collection platform that connects web forms to Salesforce, written from hands-on Salesforce project work and checked against FormAssembly's own documentation.</p>
+    <h1 class="mt-6 text-4xl font-semibold tracking-tight text-balance text-zinc-950 sm:text-5xl md:text-[3.25rem] md:leading-[1.1]">When should you use FormAssembly for Salesforce?</h1>
+    <p class="mt-6 text-xl leading-relaxed text-zinc-700">FormAssembly for Salesforce is worth considering when returning applicants need to review information you already hold and update their records. If every submission creates a new record, a simpler public form may be enough.</p>
     <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-zinc-600">
       <span class="font-medium text-zinc-900">TwinStack Team</span>
       <span aria-hidden="true" class="h-1 w-1 rounded-full bg-zinc-300"></span>
@@ -259,7 +260,10 @@ tags:
     </div>
 
     <div class="prose prose-zinc prose-lg mt-8 max-w-none prose-a:text-brand">
-      <p>For most Salesforce teams, the benefits outweigh the drawbacks. Plan around the single-editor rule, design repeating sections with the connector in mind, keep custom JavaScript to a minimum, and confirm your plan and pricing early.</p>
+      <h3>Try a returning applicant before choosing a tool</h3>
+      <p>Imagine a volunteer returning for a second event. They need to correct a phone number and register for a new shift. In a test environment, use sample data to check that the old Contact gets the new number and that the first registration stays intact.</p>
+      <p>Repeat the test with two Contacts who share an email address. Decide who should review an ambiguous match before either Contact is changed. If you only need to collect new applications, try the <a href="/salesforce-volunteer-signup-form.html">volunteer sign-up example</a> instead.</p>
+      <p>For a project that also sends data to another system, agree which system owns each field. Our <a href="/services/salesforce-integrations.html">Salesforce integration team</a> can help map those decisions and plan how to handle failed submissions.</p>
       <p class="text-base text-zinc-600">Plan names, pricing and features change often, so check the official FormAssembly pages and your own account before you decide. Points marked as project experience are not confirmed by FormAssembly documentation.</p>
     </div>
   </div>
@@ -269,7 +273,7 @@ tags:
   <div class="mx-auto max-w-3xl px-5 py-12 sm:px-8 md:py-16">
     <h2 class="text-2xl font-semibold tracking-tight text-zinc-950 sm:text-3xl">Sources</h2>
     <div class="prose prose-zinc mt-6 max-w-none text-zinc-600">
-      <p><strong>FormAssembly documentation:</strong> FormAssembly and Salesforce; Get Started with Salesforce (Salesforce add-on); Salesforce configuration process (OAuth token limit); Salesforce Workflow Connector (repeated content); Repeatable Fields and Sections with Salesforce; Repeatable Fields and Sections; Formula Functions Quick Reference; Formulas for Common Uses; Prefill Through the URL; Salesforce Prefill Connector (unsafe query parameter); Prefill Related Objects and Records; Prefill Lookups Using Secure Parameters; Using a Custom URL on Your Forms; Compare Publishing Options; Form Collaboration (one editor at a time); Using JavaScript on a Form and Within Calculations; Custom CSS; Troubleshooting Your Custom CSS (embedded forms); Style an Individual Element; WordPress (page caching error); Preview, save and publish (saved forms are live); Release 5.168 (collaboration with groups, revision history).</p>
+      <p><strong>FormAssembly documentation:</strong> <a href="https://help.formassembly.com/help/formassembly-and-salesforce">FormAssembly and Salesforce</a>; Get Started with Salesforce (Salesforce add-on); Salesforce configuration process (OAuth token limit); Salesforce Workflow Connector (repeated content); Repeatable Fields and Sections with Salesforce; Repeatable Fields and Sections; Formula Functions Quick Reference; Formulas for Common Uses; Prefill Through the URL; Salesforce Prefill Connector (unsafe query parameter); Prefill Related Objects and Records; Prefill Lookups Using Secure Parameters; Using a Custom URL on Your Forms; Compare Publishing Options; Form Collaboration (one editor at a time); Using JavaScript on a Form and Within Calculations; Custom CSS; Troubleshooting Your Custom CSS (embedded forms); Style an Individual Element; WordPress (page caching error); Preview, save and publish (saved forms are live); Release 5.168 (collaboration with groups, revision history).</p>
       <p><strong>FormAssembly website:</strong> What is new with the Salesforce Workflow Connector; What is Prefill in the Salesforce Workflow Connector; How to Connect Forms to Salesforce; Form-Based Workflows to Enhance Collaboration; Integrations and document generation; Salesforce integration page; Solutions for Salesforce admins; Salesforce and FormAssembly features.</p>
       <p><strong>Reviews:</strong> Capterra; Capterra NZ (repeating section review); G2; SaaSworthy; AWS Marketplace reviews (no test to production, embedding, e-signature, email and PDF customization); Many pies (FormAssembly Salesforce connector review).</p>
       <p><strong>Pricing:</strong> Capterra; PricingSaaS (pricing plans, Explorer price hidden April 2026); Toolradar; xpay (sales-led pricing analysis).</p>
