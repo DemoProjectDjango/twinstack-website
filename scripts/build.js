@@ -290,6 +290,19 @@ function build() {
     const here = localised.get(entry.lang);
     const pageNav = here?.nav ?? nav;
     const pageLists = here?.lists ?? lists;
+    // Imported service pages live in the pages collection. Use one ordered
+    // list for both the visible directory and its structured data.
+    if (entry.consultingIndex) {
+      page.directory = collections.pages
+        .filter((item) => item.serviceLabel && !item.noindex && !item.draft)
+        .sort((a, b) => a.serviceOrder - b.serviceOrder)
+        .map((item) => ({
+          label: item.serviceLabel,
+          summary: item.serviceSummary,
+          url: here?.urls.get(item.url) ?? item.url,
+          anchor: item.directoryAnchor || item.slug,
+        }));
+    }
     if (here && page.parentUrl && here.urls.has(page.parentUrl)) page.parentUrl = here.urls.get(page.parentUrl);
 
     // FAQ entries are filtered from the one shared file by topic. An imported page shows none.
