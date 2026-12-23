@@ -47,7 +47,7 @@ tags:
 <section class="bg-white">
   <div class="mx-auto max-w-3xl px-5 py-14 sm:px-8 md:py-20">
     <h2 class="text-2xl font-semibold tracking-tight text-balance text-slate-950 sm:text-3xl">Why the preview matters</h2>
-    <div class="mt-6 space-y-5 text-lg leading-relaxed text-slate-700"><p>The preview shows what will be written before anything is. The results afterwards report each row as inserted, upserted or failed, with the error at row and field level, so you can see which cell to fix.</p></div>
+    <div class="mt-6 space-y-5 text-lg leading-relaxed text-slate-700"><p>The preview shows what will be written before anything is. The results afterwards report each row as inserted, upserted or failed, with the error at row and field level, so you can see which cell to fix.</p><p>If a company name appears twice, <a class="font-medium underline underline-offset-4" href="/import-contacts-existing-salesforce-accounts.html">try matching a contact to two accounts with the same name</a> before you run the load.</p></div>
   </div>
 </section>
 
