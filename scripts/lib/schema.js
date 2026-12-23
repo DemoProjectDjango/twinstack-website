@@ -89,10 +89,43 @@ export function buildJsonLd({ site, page, faqItems = [] }) {
 
   // Printed raw inside <script type="application/ld+json">: escape what could end the
   // tag or start a comment. \u003c etc. are still valid JSON with the same meaning.
-  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })
+  return scriptJson({ '@context': 'https://schema.org', '@graph': graph });
+}
+
+function scriptJson(data) {
+  return JSON.stringify(data)
     .replace(/</g, '\\u003c')
     .replace(/>/g, '\\u003e')
     .replace(/&/g, '\\u0026')
     .replace(/\u2028/g, '\\u2028')
     .replace(/\u2029/g, '\\u2029');
+}
+
+// Imported articles and service pages can still use an old, extensionless URL
+// in their own JSON-LD. Only resolve aliases that identify one published page.
+export function schemaUrlAliases(entries) {
+  const urls = new Set(entries.map((entry) => entry.absoluteUrl));
+  const aliases = new Map();
+  for (const url of urls) {
+    const alias = url.replace(/\.html$/, '');
+    if (alias !== url && !urls.has(alias) && !urls.has(alias + '/')) aliases.set(alias, url);
+  }
+  return aliases;
+}
+
+export function alignEmbeddedSchema(html, aliases) {
+  if (!aliases.size) return html;
+  const block = /(<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>)([\s\S]*?)(<\/script>)/gi;
+  return html.replace(block, (original, open, raw, close) => {
+    let changed = false;
+    const data = JSON.parse(raw, (key, value) => {
+      if (typeof value !== 'string' || !['@id', 'url', 'item', 'mainEntityOfPage'].includes(key)) return value;
+      const base = value.split('#', 1)[0];
+      const target = aliases.get(base);
+      if (!target) return value;
+      changed = true;
+      return target + value.slice(base.length);
+    });
+    return changed ? open + scriptJson(data) + close : original;
+  });
 }

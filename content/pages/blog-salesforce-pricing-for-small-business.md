@@ -5,8 +5,8 @@ url: /blog/salesforce-pricing-for-small-business.html
 ogImage: "https://res.cloudinary.com/du42kbmmn/image/upload/w_1200,f_jpg,q_auto/v1791362367/3.1_nmccvi.png"
 order: 50
 description: Starter Suite is $25 and Pro Suite $100 per user a month. See real year-one budgets for 5 and 10 users, and when a small team should step up to Salesforce Core.
-metaTitle: "Salesforce Pricing for Small Business: 5-10 Users"
-metaDescription: "Salesforce pricing for small business: Starter Suite is $25 and Pro Suite $100 per user a month. See 5- and 10-user budgets and when Core is worth it."
+metaTitle: "Salesforce pricing for small business | Licences and setup"
+metaDescription: "Compare Salesforce licence fees and consulting costs for 5 or 10 users. See worked budgets for setup, data migration, training and ongoing support."
 focusKeyword: Salesforce small business pricing
 stylesheet: /assets/css/imported/blog-salesforce-pricing-for-small-business.css
 hideCta: true
@@ -59,7 +59,10 @@ scriptRemoved: "#navbar #mobile-menu-btn #mobile-menu #close-menu-btn .fixed .z-
             </a>
             <img src="https://res.cloudinary.com/du42kbmmn/image/upload/w_800,f_auto,q_auto/v1791362367/3.1_nmccvi.png" alt="What a 5 to 10 person team really pays for Salesforce" width="1200" height="675" fetchpriority="high" class="imp-ts-hero-img imp-rounded-xl imp-shadow-lg imp-mb-10">
             <article>
-                <p class="imp-text-xl imp-text-slate-600 imp-font-medium imp-mb-8">Small teams hear "$25 a user" and assume Salesforce is cheap. Then the implementation quote arrives and it looks like a different product. Both numbers are real. This guide shows how they fit together for a team of 5 to 10 people.</p>
+                <p class="imp-text-xl imp-text-slate-600 imp-font-medium imp-mb-8">Salesforce licence fees depend on your edition and user count. Consulting costs depend on the work your team needs. The examples below separate those costs for teams of five and ten.</p>
+                <h2 id="consulting-costs">How much should you budget for Salesforce consulting?</h2>
+                <p>Ask for an estimate in hours for each task. Both examples below use a benchmark rate of US$65 an hour, so 120 hours of setup comes to US$7,800. Migration, training and support each have their own line in the budget.</p>
+                <p>To compare that benchmark with a quote from TwinStack, use our <a href="/pricing.html#project-cost">Salesforce consulting pricing and worked example</a>. Check which tasks the quote covers against the <a href="/services/salesforce-implementation.html">implementation process</a> before comparing totals.</p>
                 <div class="imp-ts-key"><strong class="imp-k">Key takeaways</strong>
 <ul>
 <li>Starter Suite is $25 and Pro Suite $100 per user per month. For 5 users, Starter is $1,500 a year at list.</li>

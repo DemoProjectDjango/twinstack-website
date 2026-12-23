@@ -35,6 +35,25 @@ scriptHtmlClass: scroll-smooth
 scriptBodyClass: font-sans antialiased text-slate-800
 ---
 
+<style>
+#app-guides { background:var(--ts-soft); padding:clamp(3rem,7vw,6rem) 1.5rem; font-family:var(--ts-face); scroll-margin-top:var(--ts-bar); }
+#app-guides > div { max-width:66rem; margin:auto; }
+#app-guides > div > p { color:var(--ts-blue); font-size:.9rem; font-weight:600; margin:0 0 .7rem; }
+#app-guides h2 { font-size:clamp(2rem,4vw,3.5rem); line-height:1.08; color:var(--ts-ink); font-weight:650; margin:0 0 2rem; }
+#app-guides article { border-top:1px solid var(--ts-line); padding:1.65rem 0; display:grid; grid-template-columns:auto 1fr; gap:1rem; }
+#app-guides img { width:clamp(2.5rem,6vw,4rem); height:auto; aspect-ratio:1; object-fit:contain; }
+#app-guides h3 { font-size:1.23rem; line-height:1.25; font-weight:600; color:var(--ts-ink); margin:0; }
+#app-guides article p { font-size:1rem; color:var(--ts-muted); margin:.35rem 0 0; line-height:1.5; max-width:32rem; }
+#app-guides article div:last-child { grid-column:2; display:grid; justify-items:start; gap:.65rem; }
+#app-guides a { color:var(--ts-blue); font-size:1rem; font-weight:600; line-height:1.4; }
+#app-guides a + a { font-size:.93rem; color:var(--ts-muted); font-weight:400; text-decoration:underline; text-underline-offset:.22em; }
+#app-guides a:hover, #app-guides a:focus-visible { text-decoration:underline; color:#004ca3; }
+#app-guides a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+@media (min-width:48rem) {
+  #app-guides article { grid-template-columns:auto 1fr auto; gap:1.75rem; align-items:center; }
+  #app-guides article div:last-child { grid-column:3; justify-items:end; }
+}
+</style>
 <div class="imported-page imp-scroll-smooth imp-font-sans imp-antialiased imp-text-slate-800">
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 512 512"><path d="M280 96l160 160-160 160-45-45 83-83H64v-64h254l-83-83z" /></symbol><symbol id="i-times" viewBox="0 0 512 512"><path d="M312 256l142 142-56 56-142-142-142 142-56-56 142-142L58 114l56-56 142 142L398 58l56 56z" /></symbol><symbol id="i-bars" viewBox="0 0 512 512"><path d="M48 96h416v56H48zm0 132h416v56H48zm0 132h416v56H48z" /></symbol><symbol id="i-youtube" viewBox="0 0 512 512"><path d="M488 176c-6-34-26-54-60-58C376 112 256 112 256 112s-120 0-172 6c-34 4-54 24-60 58-6 40-6 80-6 80s0 40 6 80c6 34 26 54 60 58 52 6 172 6 172 6s120 0 172-6c34-4 54-24 60-58 6-40 6-80 6-80s0-40-6-80zM208 336V176l144 80z" /></symbol><symbol id="i-linkedin-in" viewBox="0 0 512 512"><path d="M56 168v312h94V168zm47-136a54 54 0 100 108 54 54 0 000-108zm139 136v312h94V318c0-48 24-72 60-72s54 24 54 72v162h94V300c0-90-48-138-118-138-54 0-78 30-92 51v-45z" /></symbol></svg>
 
@@ -46,8 +65,8 @@ scriptBodyClass: font-sans antialiased text-slate-800
             </div>
             <div class="imp-max-w-7xl imp-mx-auto imp-px-4 imp-sm:px-6 imp-lg:px-8 imp-relative imp-z-10 imp-text-center">
                 <span class="imp-inline-block imp-px-4 imp-py-1.5 imp-rounded-full imp-bg-brand-900/50 imp-border imp-border-brand-500/30 imp-text-brand-100 imp-text-sm imp-font-semibold imp-mb-6">TwinStack Services</span>
-                <h1 class="imp-text-4xl imp-md:text-6xl imp-font-extrabold imp-text-white imp-mb-6">Salesforce Services</h1>
-                <p class="imp-text-lg imp-text-slate-300 imp-max-w-2xl imp-mx-auto imp-leading-relaxed">Consulting, implementation, nonprofit, data and development services from a certified Salesforce consulting partner.</p>
+                <h1 class="imp-text-4xl imp-md:text-6xl imp-font-extrabold imp-text-white imp-mb-6">Salesforce consulting services</h1>
+                <p class="imp-text-lg imp-text-slate-300 imp-max-w-2xl imp-mx-auto imp-leading-relaxed">TwinStack helps businesses manage sales and support, and nonprofits track donations and programmes. We set up Salesforce, migrate your data and connect the tools you already use.</p>
             </div>
         </header>
         <section class="imp-py-24 imp-bg-slate-50 imp-relative">
@@ -55,7 +74,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
                 <div class="imp-ts-sec-head" id="services">
                     <span class="imp-ts-kicker">Services</span>
                     <h2>How we can help</h2>
-                    <p>From a single implementation to a full AppExchange product, we handle the build and the Salesforce-specific hurdles along the way.</p>
+                    <p>Choose a service for your project or <a style="color:var(--ts-blue);text-decoration:underline;text-underline-offset:.2em" href="#app-guides">find a free Salesforce app for a specific task</a>.</p>
                 </div>
 <div class="imp-tsnp" id="nonprofits">
 <figure><img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&amp;fit=crop&amp;crop=faces%2Cedges&amp;q=70&amp;w=900&amp;h=700" width="900" height="700" alt="A group of people stacking their hands together" loading="lazy" decoding="async"></figure>
@@ -203,11 +222,32 @@ scriptBodyClass: font-sans antialiased text-slate-800
                     </article>
                     <article class="imp-blog-card imp-overflow-hidden imp-flex imp-flex-col imp-h-full imp-interactive-element imp-relative" style="background:#13243b;border-radius:.75rem">
                         <div class="imp-p-6 imp-flex imp-flex-col imp-flex-grow">
-                            <h3 class="imp-text-xl imp-font-bold imp-mb-3 imp-leading-tight" style="color:#fff">Simple pricing</h3>
-                            <p class="imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed" style="color:#cbd5e1">US$30 an hour, or A$47 in Australia. Hourly, fixed-price projects, monthly retainers or a dedicated developer.</p>
+                            <h3 class="imp-text-xl imp-font-bold imp-mb-3 imp-leading-tight" style="color:#fff">Salesforce consulting pricing</h3>
+                            <p class="imp-text-sm imp-mb-4 imp-flex-grow imp-leading-relaxed" style="color:#cbd5e1">US$30 an hour, or A$47 in Australia. Compare pay-as-you-go work, monthly hours and project estimates.</p>
                             <a href="/pricing.html" class="imp-font-semibold imp-text-sm imp-flex imp-items-center imp-gap-2 imp-mt-auto imp-transition" style="color:#7dd3fc">See pricing <svg class="imp-svgi imp-text-xs" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
                         </div>
                     </article>
+                </div>
+            </div>
+        </section>
+        <section id="app-guides" aria-labelledby="app-guides-title">
+            <div>
+                <p>Free AppExchange apps</p>
+                <h2 id="app-guides-title">What are you trying to do?</h2>
+                <div>
+                    {{# each data.company.showcase.apps }}
+                    <article>
+                        <img src="{{ logo }}" alt="" loading="lazy" width="64" height="64">
+                        <div>
+                            <h3>{{ task }}</h3>
+                            <p>{{ summary }}</p>
+                        </div>
+                        <div>
+                            <a href="{{ url }}">{{ name }} <span aria-hidden="true">→</span></a>
+                            <a href="{{ guide }}">{{ guideLabel }}</a>
+                        </div>
+                    </article>
+                    {{/ each }}
                 </div>
             </div>
         </section>

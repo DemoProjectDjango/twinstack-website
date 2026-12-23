@@ -15,7 +15,7 @@ import { TemplateEngine, escapeHtml } from './lib/template.js';
 import { basePath, loadSite, paths, outputPathFor, pageScripts, pick, markActive, ROOT } from './lib/content.js';
 import { renderMarkdown, excerpt } from './lib/markdown.js';
 import { feedPosts } from './lib/articles.js';
-import { buildJsonLd } from './lib/schema.js';
+import { alignEmbeddedSchema, buildJsonLd, schemaUrlAliases } from './lib/schema.js';
 import { pageSeo, seoSettings } from './lib/seo.js';
 import { buildCss } from './lib/css.js';
 import { visibleText } from './lib/agent-index.js';
@@ -205,6 +205,7 @@ function build() {
   const { site, data, collections, nav, all, pageExists, languages, translations } = model;
   // Site-wide SEO settings with their defaults, for base.html (verification tags, X handle).
   site.seo = seoSettings(site);
+  const schemaAliases = schemaUrlAliases(all);
 
   // Pages the templates link to by name, null when this site doesn't have them (a site tree
   // may replace the template's own pages): the contact page and each collection's listing.
@@ -337,6 +338,7 @@ function build() {
     let main = engine.render(layoutName, context);
     // A translated page's own links lead to the same language's pages where they exist.
     if (here) main = localiseLinks(main, here.urls);
+    main = alignEmbeddedSchema(main, schemaAliases);
     lastMain = main;
     const html = engine.render('base', {
       ...context,

@@ -33,25 +33,37 @@
         "name": "Smart Forms & Surveys",
         "summary": "Build a public form or survey. Each response creates or updates a Salesforce record.",
         "url": "/products/smart-forms-surveys/",
-        "logo": "/assets/img/showcase/app-smart-forms-surveys.png"
+        "logo": "/assets/img/showcase/app-smart-forms-surveys.png",
+        "task": "Collect volunteer applications",
+        "guide": "/products/smart-forms-surveys/blogs/native-salesforce-forms.html",
+        "guideLabel": "Compare native forms and connectors"
       },
       {
         "name": "Google Form Auto Sync",
         "summary": "Send responses from the Google Forms you already use straight into Salesforce.",
         "url": "/products/google-form-auto-sync/",
-        "logo": "/assets/img/showcase/app-google-form-auto-sync.png"
+        "logo": "/assets/img/showcase/app-google-form-auto-sync.png",
+        "task": "Keep your event registration form",
+        "guide": "/products/google-form-auto-sync/blogs/how-to-sync-google-forms-to-salesforce.html",
+        "guideLabel": "Set up Google Forms sync"
       },
       {
         "name": "Smart Lookup Data Loader",
         "summary": "Import a CSV and match related records by name without looking up Salesforce IDs.",
         "url": "/products/smart-lookup-data-loader/",
-        "logo": "/assets/img/showcase/app-smart-lookup-data-loader.png"
+        "logo": "/assets/img/showcase/app-smart-lookup-data-loader.png",
+        "task": "Link imported contacts to accounts",
+        "guide": "/products/smart-lookup-data-loader/blogs/salesforce-csv-import-with-lookups-walkthrough.html",
+        "guideLabel": "Follow a six-step CSV import"
       },
       {
         "name": "Who Sees What",
         "summary": "See which profile, permission set or sharing rule gives someone access to a record.",
         "url": "/products/who-sees-what/",
-        "logo": "/assets/img/showcase/app-who-sees-what.png"
+        "logo": "/assets/img/showcase/app-who-sees-what.png",
+        "task": "Investigate unexpected access",
+        "guide": "/products/who-sees-what/blogs/how-to-run-a-salesforce-access-review.html",
+        "guideLabel": "Run a Salesforce access review"
       }
     ],
     "services": [
