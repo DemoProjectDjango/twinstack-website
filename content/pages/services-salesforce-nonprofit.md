@@ -53,8 +53,8 @@ scriptBodyClass: font-sans antialiased text-slate-800
 
     <main class="imp-np" id="main-content">
 <section class="imp-np-hero"><div class="imp-w imp-g"><div>
-<h1>Salesforce for nonprofits, set up around the people you serve</h1>
-<p class="imp-def">TwinStack Solutions implements, migrates and supports Salesforce Nonprofit Cloud and NPSP for nonprofits and charities, from first setup to long-term support.</p>
+<h1>Salesforce consulting for nonprofits</h1>
+<p class="imp-def">We help charities track donations, manage programmes and report to funders. TwinStack can improve your existing NPSP setup, implement Salesforce Nonprofit Cloud or plan a migration between the two.</p>
 <div class="imp-ctas"><a class="imp-btn imp-bp" href="https://calendar.app.google/HP3LiuNFisCt6xLo6" target="_blank" rel="noopener">Book a free call</a><a class="imp-btn imp-bg" href="#contact">Send us a message</a></div>
 <div class="imp-facts"><span>Nonprofit Cloud</span><span>NPSP</span><span>Data migration</span><span>Free AppExchange apps</span></div>
 </div>
@@ -77,7 +77,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
 </div></div></section>
 <section class="imp-sec" id="costs" style="padding-bottom:0"><div class="imp-w imp-np-cost">
 <div class="imp-big" aria-hidden="true">10</div>
-<div><h2>What Salesforce costs a nonprofit</h2><p>Eligible nonprofits get their first 10 Nonprofit Cloud licences free through Salesforce's Power of Us programme. We help you apply, then plan licences and implementation around your budget. Read our guide to <a href="/blog/salesforce-nonprofit-pricing-power-of-us.html">Salesforce nonprofit pricing</a>.</p></div>
+<div><h2>What Salesforce costs a nonprofit</h2><p>Eligible nonprofits get their first 10 Nonprofit Cloud licences free through Salesforce's Power of Us programme. We help you apply, then plan licences and implementation around your budget. Compare <a href="/blog/salesforce-nonprofit-pricing-power-of-us.html">nonprofit licence costs</a> with our <a href="/pricing.html">Salesforce consulting fees</a> so you can budget for both.</p></div>
 <a class="imp-btn imp-bg" href="/cost-estimator.html">Estimate your total cost</a>
 </div></section>
 <section class="imp-sec" id="why"><div class="imp-w">
