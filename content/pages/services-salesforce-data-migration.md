@@ -6,6 +6,8 @@ serviceSummary: "Clean and match records from spreadsheets or another CRM before
 projectQuestion: "Which account should receive each contact?"
 projectExample: "Two companies in the source file have the same name. Agree on a customer number or another reliable identifier before loading contacts. Keep ambiguous rows separate for review."
 projectCheck: "Try one unique match, one missing account and one duplicate name. Reconcile the imported and held rows against the original file."
+projectCase: "/case-studies/brightwater-outfitters-data-migration.html"
+projectCaseLabel: "See how a team checked its migration in the Brightwater Outfitters example"
 projectLink: "/import-contacts-existing-salesforce-accounts.html"
 projectLinkLabel: "Try matching contacts to existing accounts"
 title: Salesforce Data Migration Services

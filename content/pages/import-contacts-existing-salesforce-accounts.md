@@ -18,6 +18,7 @@ stylesheet: /assets/css/solution-guide.css
         <h1>Import contacts into existing Salesforce accounts</h1>
         <p class="lead">Match each CSV row to one business account before you import it. If two accounts share a name, use a verified account ID or a unique customer code. Then check whether the contact already exists.</p>
         <a class="action" href="#match">Choose a matching field <span aria-hidden="true">↓</span></a>
+        <p><a href="#practice">Jump to the Contact import checklist</a></p>
       </div>
       <section class="sample" aria-labelledby="example">
         <header>
@@ -70,6 +71,16 @@ stylesheet: /assets/css/solution-guide.css
       <p>Try a three-row test in a sandbox. Use one new contact with a verified account code, one existing contact with a confirmed phone change and one unresolved account name. Set the third row aside. If you use Smart Lookup Data Loader, leave automatic creation of missing accounts off for this job.</p>
       <p><strong>Expected result</strong> — one new Contact, one updated Contact, no new Accounts and one row awaiting review. Open both saved contacts to check their account links. A successful write alone cannot tell you whether you picked the right company.</p>
       <p>Follow the <a href="/products/smart-lookup-data-loader/blogs/salesforce-csv-import-with-lookups-walkthrough.html">CSV import walkthrough</a> for the mapping steps. If a row fails, <a href="/products/smart-lookup-data-loader/blogs/salesforce-import-error-reporting.html">review the error report</a> and retry only the unresolved rows.</p>
+    </div>
+  </section>
+  <section class="wrap section" id="practice">
+    <h2>Try the Harbor Club import twice</h2>
+    <div>
+      <p>In a sandbox, set up two Accounts named Harbor Club and two existing Contacts using the fictional files below. Match the branch by Account Number and the person by a separate Contact key. Turn off automatic Account creation.</p>
+      <p>Of the six rows, insert Ava and Ben and update Casey’s title. Hold Dana’s missing code, Eli’s unknown code and Jordan’s proposed move from HC01 to HC02. Ask the partner to confirm the move. Run the same three approved rows again as an upsert. Expect two Accounts, four Contacts and no new Contacts on the second run. Check that Jordan is still at HC01.</p>
+      <p><a href="/assets/files/TwinStack-Contact-Import-Checklist.pdf" download>Download the Contact import checklist (fillable PDF)</a></p>
+      <p><a href="/assets/files/TwinStack-Harbor-Club-Practice-Kit.zip" download>Download the Harbor Club practice kit (ZIP with six CSV files and instructions)</a></p>
+      <p>See how a team checked its migration in the <a href="/case-studies/brightwater-outfitters-data-migration.html">Brightwater Outfitters example</a>.</p>
     </div>
   </section>
   <section class="end">

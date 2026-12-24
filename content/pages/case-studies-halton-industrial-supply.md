@@ -121,6 +121,8 @@ scriptBodyClass: font-sans antialiased text-slate-800
 <p class="imp-text-brand-800 imp-mb-4">Install it, connect one form, and watch a test submission land in your own org. No middleware, no task counter, no tiers.</p>
 <a href="https://appexchange.salesforce.com/appxListingDetail?listingId=b493b297-f6c4-41ad-b1b3-6ca48a2585bb" target="_blank" rel="noopener" class="imp-inline-block imp-px-6 imp-py-3 imp-bg-brand-600 imp-text-white imp-font-semibold imp-rounded-lg imp-hover:bg-brand-700 imp-transition">Get It Free</a>
 </div>
+                <h2>Related resources</h2>
+                <ul><li><a href="/products/google-form-auto-sync/">Google Form Auto Sync</a></li><li><a href="/google-forms-salesforce-campaign-members.html#practice">Handle repeat registrations with the workshop registration checklist</a></li><li><a href="/services/salesforce-integrations.html">Salesforce integrations</a></li></ul>
             </article>
             <div class="imp-mt-16 imp-pt-8 imp-border-t imp-border-slate-200">
                 <a href="/case-studies.html" class="imp-inline-flex imp-items-center imp-gap-2 imp-text-brand-600 imp-font-bold imp-hover:underline">

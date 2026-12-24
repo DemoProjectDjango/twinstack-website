@@ -153,6 +153,8 @@ scriptBodyClass: font-sans antialiased text-slate-800
                         Get It Now, Free
                     </a>
                 </div>
+                <h2>Related resources</h2>
+                <ul><li><a href="/products/who-sees-what/">Who Sees What</a></li><li><a href="/salesforce-same-profile-different-record-access.html#practice">Compare access for two users with the Contact access checklist</a></li><li><a href="/services/salesforce-managed-services.html">Salesforce managed services</a></li></ul>
             </article>
             <div class="imp-mt-16 imp-pt-8 imp-border-t imp-border-slate-200">
                 <a href="/case-studies.html" class="imp-inline-flex imp-items-center imp-gap-2 imp-text-brand-600 imp-font-bold imp-hover:underline">

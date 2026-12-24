@@ -280,6 +280,16 @@ function build() {
       parentLabel: entry.parentLabel || (parentOk ? parent.label : null) || null,
       parentUrl: entry.parentUrl || (parentOk ? parent.url : null),
     };
+    // Imported pages pair a blocking GA bootstrap with a page-local tracker.
+    // Use the shared, deferred tracker in base.html. Keep unrelated inline scripts.
+    if (page.scripts) {
+      const tracker = page.scripts.findIndex(item => item.src.endsWith('/ts-analytics.js'));
+      if (tracker >= 0) {
+        const paired = page.scripts[tracker - 1]?.src.endsWith('/inline-1.js');
+        page.scripts = page.scripts.filter((_, index) =>
+          index !== tracker && !(paired && index === tracker - 1));
+      }
+    }
     // Title, description, canonical, robots and social tags, with the site's defaults (lib/seo.js).
     page.seo = pageSeo(page, site);
     // A page not translated yet shows its own words: its lang is theirs.

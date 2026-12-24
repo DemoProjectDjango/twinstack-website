@@ -456,7 +456,7 @@ scriptBodyClass: font-sans antialiased text-slate-800
                                 <p>A few quick details. You will instantly see your Year-1 totals, the itemised licence and services costs, your 3-year total and the notes for your answers.</p>
                                 <form id="leadform" class="imp-ce-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&amp;orgId=00DdN00000roILE" method="POST" target="w2l" novalidate>
                                     <input type="hidden" name="oid" value="00DdN00000roILE">
-                                    <input type="hidden" name="retURL" value="https://twinstack.net/cost-estimator?submitted=1">
+                                    <input type="hidden" name="retURL" value="https://twinstack.net/cost-estimator.html?submitted=1">
                                     <input type="hidden" name="lead_source" value="sf-cost">
                                     <input type="hidden" name="description" id="w2l-desc">
                                     <div class="imp-fg">

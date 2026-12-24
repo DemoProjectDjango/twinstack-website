@@ -6,6 +6,8 @@ serviceSummary: "Connect payments, accounting, forms or telephony to Salesforce 
 projectQuestion: "What happens if a payment arrives twice?"
 projectExample: "A payment provider might resend a notification after a timeout. Keep its transaction reference with the Salesforce payment so the integration can recognise a repeat. Route unmatched payments to a review list."
 projectCheck: "Replay a sample notification, then send a separate payment for the same amount. The report should show two payments with different references."
+projectCase: "/case-studies/riverside-community-trust.html"
+projectCaseLabel: "See how a team moved form responses into Salesforce in the Riverside Community Trust example"
 projectLink: "/google-forms-salesforce-campaign-members.html"
 projectLinkLabel: "Try another example with repeat registrations"
 title: Salesforce Integration Services

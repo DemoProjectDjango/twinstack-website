@@ -18,6 +18,7 @@ stylesheet: /assets/css/solution-guide.css
         <h1>From Google Forms to Salesforce campaign members</h1>
         <p class="lead">Keep your event registration form. Google Form Auto Sync saves each response in Salesforce. Your admin can then use Flow to match the person, find the event and update the right campaign member.</p>
         <a class="action" href="#setup">Plan the Flow <span aria-hidden="true">↓</span></a>
+        <p><a href="#practice">Jump to the workshop registration checklist</a></p>
       </div>
       <section class="sample" aria-labelledby="example">
         <header>
@@ -69,6 +70,15 @@ stylesheet: /assets/css/solution-guide.css
       <p>Try this in a sandbox with one existing Contact. Register Lin twice for Thursday and once for Friday. Expect three form responses, two campaign memberships and one confirmation per workshop.</p>
       <p>Mark Thursday as Attended and submit the Thursday form again. The response count should rise to four. Thursday should still show Attended and Friday should still show Registered.</p>
       <p>Missing a submission? <a href="/products/google-form-auto-sync/blogs/google-form-response-missing-salesforce.html">Check whether the response arrived</a> before investigating the Flow.</p>
+    </div>
+  </section>
+  <section class="wrap section" id="practice">
+    <h2>Four responses, two seats</h2>
+    <div>
+      <p>Sam signs up for Résumé Writing and Interview Practice, then repeats the first form. Jo signs up using Sam’s participant number. Google Form Auto Sync saves four responses. Each workshop has its own Campaign.</p>
+      <p>Have an admin configure a separate Salesforce Flow to check identity and membership. Give Sam one membership per workshop. Keep the original status on a repeat, even if it is already Attended. Ask the coordinator to check Jo’s details before adding anyone else to the roster.</p>
+      <p><a href="/assets/files/TwinStack-Google-Form-Auto-Sync-Checklist.pdf" download>Download the workshop registration checklist (fillable PDF)</a></p>
+      <p>See how a team moved form responses into Salesforce in the <a href="/case-studies/riverside-community-trust.html">Riverside Community Trust example</a>.</p>
     </div>
   </section>
   <section class="end">

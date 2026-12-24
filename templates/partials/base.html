@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="/assets/css/main.css">
 {{# each page.fonts }}<link rel="stylesheet" href="{{ this }}">{{/ each }}
 {{# if page.stylesheet }}<link rel="stylesheet" href="{{ page.stylesheet }}">{{/ if }}
+{{# unless page.notFound }}<script src="/assets/js/ts-analytics.js" defer></script>{{/ unless }}
 {{# if page.scripts }}<script src="/assets/js/imported-page.js" data-html-class="{{ page.scriptHtmlClass }}" data-body-class="{{ page.scriptBodyClass }}" data-removed="{{ page.scriptRemoved }}"></script>
 {{# each page.scripts }}{{# if head }}<script src="{{ src }}"{{# if module }} type="module"{{/ if }}{{# if nomodule }} nomodule{{/ if }}{{# if defer }} defer{{/ if }}{{# if async }} async{{/ if }}></script>{{/ if }}{{/ each }}{{/ if }}
 

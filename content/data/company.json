@@ -32,7 +32,7 @@
     "apps": [
       {
         "name": "Smart Forms & Surveys",
-        "summary": "Build a public form or survey. Each response creates or updates a Salesforce record.",
+        "summary": "Build a public form or survey. Each response creates a new Salesforce record.",
         "url": "/products/smart-forms-surveys/",
         "logo": "/assets/img/showcase/app-smart-forms-surveys.png",
         "task": "Collect volunteer applications",

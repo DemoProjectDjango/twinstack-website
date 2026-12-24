@@ -17,6 +17,7 @@
     <div>
       <p>{{ page.projectExample }}</p>
       <p><strong>How to test it</strong><br>{{ page.projectCheck }}</p>
+      {{# if page.projectCase }}<p><a href="{{ page.projectCase }}">{{ page.projectCaseLabel }}</a></p>{{/ if }}
       <a href="{{ page.projectLink }}">{{ page.projectLinkLabel }}</a>
     </div>
   </div>

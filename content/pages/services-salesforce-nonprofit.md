@@ -7,6 +7,8 @@ serviceSummary: "Plan fundraising, grant and programme reporting around the peop
 projectQuestion: "Can the team trace a gift back to the right donor?"
 projectExample: "Two people in one household share an email address. Before importing gifts, decide how to identify each donor, which gifts belong to the household and who can resolve a doubtful match."
 projectCheck: "Import sample gifts for both people. Compare the household total with the individual histories and check the names on the acknowledgements."
+projectCase: "/case-studies/evergreen-valley-youth-alliance.html"
+projectCaseLabel: "See how a scholarship team reviewed applications in the Evergreen Valley Youth Alliance example"
 projectLink: "/blog/nonprofit-cloud-gift-entry.html"
 projectLinkLabel: "Explore gift entry in Nonprofit Cloud"
 title: Salesforce Nonprofit Consulting

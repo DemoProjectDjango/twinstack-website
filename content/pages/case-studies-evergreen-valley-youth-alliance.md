@@ -208,11 +208,12 @@ image: /assets/img/uploads/sfs-case-hero.png
   <div class="pointer-events-none absolute -bottom-32 left-1/2 h-80 w-[40rem] max-w-full -translate-x-1/2 rounded-full bg-teal-500/20 blur-3xl" aria-hidden="true"></div>
   <div class="relative mx-auto flex max-w-5xl flex-col items-start gap-6 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between md:py-20">
     <div>
-      <h2 class="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Want results like these?</h2>
-      <p class="mt-3 text-lg text-zinc-300">Explore Smart Forms &amp; Surveys.</p>
+      <h2 class="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Planning a public form?</h2>
+      <p class="mt-3 text-lg text-zinc-300">Explore <a class="underline" href="/products/smart-forms-surveys/">Smart Forms &amp; Surveys</a> or <a class="underline" href="/salesforce-volunteer-signup-form.html#practice">try the volunteer form checklist</a>.</p>
+      <p class="mt-3 text-lg text-zinc-300">Need help with setup? <a class="underline" href="/services/salesforce-nonprofit.html#contact">Talk to a nonprofit consultant</a>.</p>
     </div>
-    <a href="/contact.html" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-teal-400 px-6 py-3 text-base font-semibold text-zinc-950 shadow-lg shadow-teal-500/20 transition hover:-translate-y-0.5 hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-300">
-      Get Smart Forms &amp; Surveys
+    <a href="{{ data.company.showcase.apps.0.listing }}" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-teal-400 px-6 py-3 text-base font-semibold text-zinc-950 shadow-lg shadow-teal-500/20 transition hover:-translate-y-0.5 hover:bg-teal-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-300">
+      Get Smart Forms &amp; Surveys on AppExchange
       <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
     </a>
   </div>

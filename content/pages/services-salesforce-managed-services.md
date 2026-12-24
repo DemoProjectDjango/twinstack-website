@@ -6,6 +6,8 @@ serviceSummary: "Get ongoing help with admin requests, broken workflows, user ac
 projectQuestion: "Why can one rep see an account and another cannot?"
 projectExample: "Two reps have the same profile but work in different territories. Collect a sample record and check the access each person needs before changing a permission or sharing rule."
 projectCheck: "Compare the account with a second record that should stay private. Verify both users can do their jobs without giving them wider access than intended."
+projectCase: "/case-studies/kestrel-analytics.html"
+projectCaseLabel: "See how a team reviewed overlapping permissions in the Kestrel Analytics example"
 projectLink: "/salesforce-same-profile-different-record-access.html"
 projectLinkLabel: "Investigate a sample access issue"
 slug: services-salesforce-managed-services

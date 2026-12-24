@@ -18,6 +18,7 @@ stylesheet: /assets/css/solution-guide.css
         <h1>Build a Salesforce volunteer sign-up form</h1>
         <p class="lead">A returning volunteer wants a second shift. A family shares one email address. Save each application first, then decide which person it belongs to. That keeps the shift request intact while your team checks for duplicates.</p>
         <a class="action" href="#choose">Choose a form <span aria-hidden="true">↓</span></a>
+        <p><a href="#practice">Jump to the volunteer form checklist</a></p>
       </div>
       <section class="sample" aria-labelledby="example">
         <header>
@@ -70,6 +71,15 @@ stylesheet: /assets/css/solution-guide.css
     <div>
       <p>In a sandbox, submit Maya’s Saturday request twice and then apply for Sunday. After review, expect one person and two distinct shift requests. Keep the repeated submission available for the coordinator to check.</p>
       <p>Then try a second person using the same email. Check that the first person’s details stay unchanged. Verify that the coordinator can review the application and that unrelated staff cannot see it. <a href="/products/who-sees-what/">Who Sees What</a> helps you trace the access a staff member has. Test the public form separately while signed out.</p>
+    </div>
+  </section>
+  <section class="wrap section" id="practice">
+    <h2>Who owns the first reply?</h2>
+    <div>
+      <p>For a first enquiry, create a Case for each submission. Ask for a name, a reply email address, how the volunteer wants to help and when they are available. Map those answers to the Case name and email fields, Subject and Description. Make Subject required and check that a blank answer stops submission.</p>
+      <p>Route new Cases to the volunteer queue. A coordinator takes ownership before replying. If two people share an email address, keep both Cases open until the coordinator confirms who applied and which shifts they want.</p>
+      <p><a href="/assets/files/TwinStack-Volunteer-Form-Checklist.pdf" download>Download the volunteer form checklist (fillable PDF)</a></p>
+      <p>See how a scholarship team reviewed applications in the <a href="/case-studies/evergreen-valley-youth-alliance.html">Evergreen Valley Youth Alliance example</a>.</p>
     </div>
   </section>
   <section class="end">

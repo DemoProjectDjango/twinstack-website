@@ -18,6 +18,7 @@ stylesheet: /assets/css/solution-guide.css
         <h1>Why do Salesforce users with the same profile see different records?</h1>
         <p class="lead">Two sales reps can share a profile and still have different permission sets, roles and account team memberships. Start with one account and compare what each person can open.</p>
         <a class="action" href="#compare">Compare access <span aria-hidden="true">↓</span></a>
+        <p><a href="#practice">Jump to the Contact access checklist</a></p>
       </div>
       <section class="sample" aria-labelledby="example">
         <header>
@@ -68,6 +69,16 @@ stylesheet: /assets/css/solution-guide.css
     <div>
       <p>Suppose Ana joined the Harbour Studio account team during a temporary assignment. The assignment ended, but the team membership remained. Sam’s restricted view may be correct.</p>
       <p>Ask the owner to confirm the assignment. If an admin removes the old membership, check Ana’s access again. A second grant can still apply. Use the <a href="/products/who-sees-what/blogs/which-rule-granted-salesforce-access.html">guide to identifying the grant</a> or plan a <a href="/products/who-sees-what/blogs/how-to-run-a-salesforce-access-review.html">wider Salesforce access review</a>.</p>
+    </div>
+  </section>
+  <section class="wrap section" id="practice">
+    <h2>Can a coordinator still delete Contacts?</h2>
+    <div>
+      <p>After a fundraiser, Riley still needs to correct phone numbers on assigned Contacts. The admin removed a temporary permission set. Did that also remove the ability to delete Contacts?</p>
+      <p>In Who Sees What, open Access by Object, choose Contact and filter Effective permissions by Can delete. If Riley still appears, open View sources. In this example, a second permission set called Legacy Imports also grants Delete. Check who else needs it before making a change.</p>
+      <p>Check access to individual records separately. In a sandbox, retest the phone edit, the deletion restriction and an unrelated Contact after the approved change. Use fictional records.</p>
+      <p><a href="/assets/files/TwinStack-Contact-Access-Checklist.pdf" download>Download the Contact access checklist (fillable PDF)</a></p>
+      <p>See how a team reviewed overlapping permissions in the <a href="/case-studies/kestrel-analytics.html">Kestrel Analytics example</a>.</p>
     </div>
   </section>
   <section class="end">
