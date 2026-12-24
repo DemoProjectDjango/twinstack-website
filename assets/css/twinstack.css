@@ -101,5 +101,13 @@
   .ts-bar:has(#primary-nav:not([data-ready])) { position: relative; }
   .ts-bar:has(#primary-nav:not([data-ready])) + main .ts-home { padding-top: 0; }
 }
+/* Reserve the collapsed menu height before the deferred navigation script runs.
+   With scripting disabled the full list stays in the document flow. */
+@media (max-width: 60rem) and (scripting: enabled) {
+  .ts-bar:has(#primary-nav:not([data-ready])) { position: fixed; }
+  .ts-bar:has(#primary-nav:not([data-ready])) + main .ts-home { padding-top: var(--ts-bar); }
+  #primary-nav:not([data-ready]) { display: none; }
+  .ts-bar #primary-nav:not([data-ready]) ~ button { display: block; visibility: hidden; width: 2.75rem; margin-right: -.55rem; }
+}
 /* Imported templates already include the clearance for a fixed masthead. */
 .ts-bar + #main:not(:has(> .imported-page, > .ts-home)) { padding-top: var(--ts-bar); }

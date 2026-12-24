@@ -28,3 +28,18 @@ test('video metadata identifies the embedded demo and includes its publication d
   }
   assert.ok(count > 0, 'expected demo videos in the published site');
 });
+
+test('each watch page has a visible player, matching metadata and a link from its parent', () => {
+  const { all, byUrl } = loadSite();
+  const videos = all.filter(page => page.url.startsWith('/videos/'));
+  assert.ok(videos.length >= 2);
+  for (const page of videos) {
+    const player = page.body.match(/<iframe\b[^>]*src="([^"]+)"/);
+    const video = JSON.parse(page.body.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1]);
+    assert.equal(video['@type'], 'VideoObject');
+    assert.equal(video.embedUrl, player[1]);
+    assert.equal(video.url, 'https://twinstack.net' + page.url);
+    assert.ok(video.thumbnailUrl.some(url => url.includes('/' + player[1].split('/').pop() + '/')));
+    assert.ok(byUrl.get(page.parentUrl).body.includes('href="' + page.url + '"'));
+  }
+});

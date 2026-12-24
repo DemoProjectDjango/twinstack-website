@@ -66,3 +66,7 @@
   .guide .intro .wrap { grid-template-columns: 1.16fr 1fr; gap: 6%; }
   .guide .results { min-height: 8rem; }
 }
+
+.guide #practice { scroll-margin-top: var(--ts-bar); }
+.guide #practice a[download] { display: inline-block; padding-block: .6rem; font-weight: 600; }
+.guide .intro a[href="#practice"] { display: inline-block; padding-block: .75rem; }
